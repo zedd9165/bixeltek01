@@ -31,7 +31,7 @@ import croImg from '@/assets/cro-overview.png';
 import customAppImg from '@/assets/web-application-overview.webp';
 import contentImg from '@/assets/content-overview.webp';
 import aiAutomationImg from '@/assets/ai-automation-overview.jpg';
-export const Whiteheader = () => {
+export const Whiteheader = ({ onTalkClick }: { onTalkClick?: () => void } = {}) => {
 
     const locations = {
         canada: {
@@ -534,11 +534,21 @@ export const Whiteheader = () => {
                                 </li>
                             </ul>
                             <div className="hidden md:flex justify-center items-center gap-5 py-4 z-50">
-                                <a href="tel:+919100032301">
-                                    <button className="bg-black border text-white font-normal text-sm py-2 px-4 rounded-lg ">
+                                {onTalkClick ? (
+                                    <button
+                                        type="button"
+                                        onClick={onTalkClick}
+                                        className="bg-black border text-white font-normal text-sm py-2 px-4 rounded-lg cursor-pointer"
+                                    >
                                         <span>Talk to a Specialist</span>
                                     </button>
-                                </a>
+                                ) : (
+                                    <a href="tel:+919100032301">
+                                        <button className="bg-black border text-white font-normal text-sm py-2 px-4 rounded-lg ">
+                                            <span>Talk to a Specialist</span>
+                                        </button>
+                                    </a>
+                                )}
                             </div>
                         </nav>
 
@@ -766,11 +776,24 @@ export const Whiteheader = () => {
                         {/* <li><Link href="/about-us" className="block py-2 px-4 hover:bg-purple-600 rounded">About Us</Link></li> */}
                     </ul>
                     <div className=" justify-center  items-center gap-5 py-4">
-                        <a href="tel:+919100032301">
-                            <button className="bg-gradient-to-t  from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-normal text-sm py-2 px-4 rounded-lg shadow-custom">
+                        {onTalkClick ? (
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    toggleMenu();
+                                    onTalkClick();
+                                }}
+                                className="bg-gradient-to-t  from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-normal text-sm py-2 px-4 rounded-lg shadow-custom"
+                            >
                                 <span>Talk to a Specialist</span>
                             </button>
-                        </a>
+                        ) : (
+                            <a href="tel:+919100032301">
+                                <button className="bg-gradient-to-t  from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-normal text-sm py-2 px-4 rounded-lg shadow-custom">
+                                    <span>Talk to a Specialist</span>
+                                </button>
+                            </a>
+                        )}
                     </div>
 
                 </nav>
