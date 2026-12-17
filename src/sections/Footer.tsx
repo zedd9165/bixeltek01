@@ -5,7 +5,7 @@ import { Phone, PhoneCall } from 'lucide-react';
 import { Mail } from 'lucide-react';
 
 
-export const Footer = () => {
+export const Footer = ({ hidePhoneNumbers = false }: { hidePhoneNumbers?: boolean } = {}) => {
   return (
     <footer className="w-full pt-0 pb-16 bg-black">
       <div className="mx-auto max-w-[97%] px-4 sm:px-6 lg:px-8">
@@ -33,15 +33,19 @@ export const Footer = () => {
               </address>
             </div> */}
             <div className="text-white mb-4 flex flex-col gap-3 mt-4">
-               <a href="tel:+14375252301">
-                <p className="text-white text-lg hover:text-purple-500 flex gap-3">
-                  <PhoneCall className="text-blue-500" />
-                  Canada & USA : +1 437 525 2301
-                </p>
-              </a>
-              <a href="tel:+919100032301">
-                <p className="text-white text-lg hover:text-purple-500 flex gap-3"><PhoneCall className="text-blue-500" />India : +91 9100032301</p>
-              </a>
+              {!hidePhoneNumbers && (
+                <>
+                  <a href="tel:+14375252301">
+                    <p className="text-white text-lg hover:text-purple-500 flex gap-3">
+                      <PhoneCall className="text-blue-500" />
+                      Canada & USA : +1 437 525 2301
+                    </p>
+                  </a>
+                  <a href="tel:+919100032301">
+                    <p className="text-white text-lg hover:text-purple-500 flex gap-3"><PhoneCall className="text-blue-500" />India : +91 9100032301</p>
+                  </a>
+                </>
+              )}
               {/* <a href="tel:+914035095538">
                 <p className="text-white text-lg hover:text-purple-500 flex gap-3"><PhoneCall className="text-blue-500" /> +91 40-35095538</p>
               </a> */}
