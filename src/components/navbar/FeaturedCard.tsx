@@ -31,12 +31,14 @@ export const FeaturedCard = ({ data }: FeaturedCardProps) => {
             <Image src={data.image} alt={data.title} fill className="object-cover" />
           </div>
         ) : null}
-        <Link
-          href={data.ctaLink}
-          className="inline-flex items-center gap-1 text-sm font-semibold text-[#670ef7] hover:text-black transition"
-        >
-          {data.ctaLabel} →
-        </Link>
+        {data.ctaLink && data.ctaLabel && (
+          <Link
+            href={data.ctaLink}
+            className="inline-flex items-center gap-1 text-sm font-semibold text-[#670ef7] hover:text-black transition"
+          >
+            {data.ctaLabel} →
+          </Link>
+        )}
       </div>
     </div>
   );

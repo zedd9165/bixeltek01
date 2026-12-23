@@ -107,7 +107,7 @@ const RiyadhWebDesignWorkflow = () => {
                 </div>
                 {idx === webDesignSteps.length - 1 && (
                   <div className="mt-auto absolute -bottom-[20px] flex justify-center w-full">
-                    <a href={"mailto:zee@bixeltek.com"}>
+                    <a href={"mailto:hello@bixeltek.com"}>
                       <button className="px-7 py-3 rounded-2xl bg-gradient-to-tr from-green-500 via-green-700 to-green-950 hover:bg-gradient-to-tr hover:from-green-950 hover:via-green-700 hover:to-green-500 text-white font-semibold text-sm shadow-lg transition">
                         Talk To Web Design Expert
                       </button>

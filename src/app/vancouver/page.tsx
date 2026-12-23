@@ -208,7 +208,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
 

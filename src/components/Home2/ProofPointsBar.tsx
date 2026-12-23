@@ -4,8 +4,11 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Award, TrendingUp, Target, Layers3, ArrowUpRight } from 'lucide-react';
 
-interface ProofPoint {
-  icon: React.ElementType;
+export type ProofPointIconName = 'target' | 'award' | 'trending' | 'layers';
+
+export interface ProofPoint {
+  icon?: React.ElementType;
+  iconName?: ProofPointIconName;
   num: string;
   value: string;
   label: string;
@@ -15,50 +18,73 @@ interface ProofPoint {
   accent?: boolean;
 }
 
+export interface ProofPointsBarProps {
+  eyebrow?: string;
+  heading?: React.ReactNode;
+  description?: string;
+  items?: ProofPoint[];
+}
+
+const ICON_MAP: Record<ProofPointIconName, React.ElementType> = {
+  target: Target,
+  award: Award,
+  trending: TrendingUp,
+  layers: Layers3,
+};
+
 const proofPoints: ProofPoint[] = [
   {
-    icon: Award,
+    icon: Target,
     num: '01',
-    value: '100+',
-    label: 'Practices Scaled',
-    badgeText: 'PRACTICES SCALED • MULTI-MARKET • ',
-    detail: 'Dental practices and businesses supported with digital infrastructure since 2021.',
-    phase: 'EXPERIENCE',
+    value: '2021',
+    label: 'Since 2021',
+    badgeText: 'ESTABLISHED • CONTINUOUS GROWTH • ',
+    detail: 'Engineering digital transformation, growth systems, and connected platforms since 2021.',
+    phase: 'SINCE',
     accent: false,
   },
   {
-    icon: TrendingUp,
+    icon: Award,
     num: '02',
-    value: '$380K',
-    label: 'Peak Monthly Record',
-    badgeText: 'GROWTH RECORD • MONTHLY REVENUE • ',
-    detail: 'Peak monthly sales documented across client acquisition and growth systems.',
-    phase: 'GROWTH',
+    value: 'Google',
+    label: 'Google Partner',
+    badgeText: 'CERTIFIED • GOOGLE PARTNER • ',
+    detail: 'Certified Google Partner delivering measurable search, paid media, and analytics.',
+    phase: 'PARTNER',
     accent: true,
   },
   {
-    icon: Target,
+    icon: TrendingUp,
     num: '03',
-    value: '2021',
-    label: 'Engineered Since',
-    badgeText: 'FOUNDED • CONTINUOUS MOMENTUM • ',
-    detail: 'Building high-performance conversion funnels, custom web apps, and SEO engines.',
-    phase: 'SINCE',
+    value: '5+',
+    label: '5+ Countries',
+    badgeText: 'GLOBAL • MULTI-MARKET DELIVERY • ',
+    detail: 'Serving organizations across Saudi Arabia, Germany, the USA, the UAE, Canada, and India.',
+    phase: 'COUNTRIES',
     accent: false,
   },
   {
     icon: Layers3,
     num: '04',
-    value: '6+',
-    label: 'Core Capabilities',
-    badgeText: 'OMNICHANNEL • DIGITAL ECOSYSTEM • ',
-    detail: 'Unified digital capabilities across web, marketing, ecommerce, apps, and analytics.',
-    phase: 'CAPABILITIES',
+    value: '360°',
+    label: 'End-to-End Delivery',
+    badgeText: 'BUILD • INTEGRATE • SECURE • GROW • ',
+    detail: 'Unified delivery across web, ERP/CRM integrations, security infrastructure, and growth.',
+    phase: 'DELIVERY',
     accent: false,
   },
 ];
 
-export default function ProofPointsBar() {
+export default function ProofPointsBar({
+  eyebrow = 'VERIFIED POSITIONING',
+  heading = (
+    <>
+      Built for <br /> global delivery
+    </>
+  ),
+  description = 'End-to-end digital transformation, ERP/CRM integrations, security, and growth since 2021.',
+  items = proofPoints,
+}: ProofPointsBarProps) {
   return (
     <section className="relative w-full bg-[#070709] text-white py-20 sm:py-24 lg:py-28 overflow-hidden border-b border-white/[0.08]">
       
@@ -103,7 +129,7 @@ export default function ProofPointsBar() {
             >
               <span className="w-2 h-2 rounded-full bg-[#670EF7] shadow-[0_0_8px_#670EF7]" />
               <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-neutral-300">
-                PROVEN BENCHMARKS
+                {eyebrow}
               </span>
             </div>
 
@@ -113,7 +139,7 @@ export default function ProofPointsBar() {
               style={{ fontFamily: "'Inter', sans-serif" }}
             >
               <span className="bg-gradient-to-r from-white via-[#D8C5FF] to-[#8B45FF] bg-clip-text text-transparent">
-                Numbers from <br/> the work we do
+                {heading}
               </span>
             </h2>
 
@@ -122,13 +148,13 @@ export default function ProofPointsBar() {
               className="text-sm sm:text-base text-neutral-400 font-normal leading-relaxed max-w-lg mb-8"
               style={{ fontFamily: "'Poppins', sans-serif" }}
             >
-              Figures from client accounts we manage.
+              {description}
             </p>
           </div>
           <div className="lg:col-span-8 xl:col-span-7">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-6 lg:gap-4 xl:gap-6">
-              {proofPoints.map((point, idx) => {
-                const Icon = point.icon;
+              {items.map((point, idx) => {
+                const Icon = point.icon ?? (point.iconName ? ICON_MAP[point.iconName] : Target);
                 const pathId = `circlePath-${point.num}`;
 
                 return (

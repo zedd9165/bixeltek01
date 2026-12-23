@@ -1,7 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Header } from "@/sections/Header";
 import { Footer } from "@/sections/Footer";
 import CityServiceClientPage from "@/mobile-app-development/CityServiceClientPage";
 import {
@@ -18,7 +17,7 @@ import {
   ECOMMERCE_CITY_ROUTES,
   findEcommerceCityRoute,
 } from "@/ecommerce-development/data/registry";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 
 interface RouteParams {
   country: string;
@@ -117,7 +116,7 @@ export default function DynamicCityServicePage({
   if (cityServiceEntry) {
     return (
       <>
-        <Whiteheader />
+        <Header />
         <CityServiceClientPage
           data={cityServiceEntry.data}
           template={cityServiceEntry.template}
@@ -132,8 +131,8 @@ export default function DynamicCityServicePage({
   if (metaAdsEntry) {
     return (
       <>
-        <Whiteheader />
-        <MetaAdsCityClientPage data={metaAdsEntry.data} />
+        <Header />
+        <MetaAdsCityClientPage data={metaAdsEntry.data} country={metaAdsEntry.country} />
         <Footer />
       </>
     );
@@ -144,7 +143,7 @@ export default function DynamicCityServicePage({
   if (ecommerceEntry) {
     return (
       <>
-        <Whiteheader />
+        <Header />
         <EcommerceCityClientPage data={ecommerceEntry.data} />
         <Footer />
       </>

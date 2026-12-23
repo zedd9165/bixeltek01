@@ -10,13 +10,13 @@ export default function MetaCityTrust({ data }: { data: MetaAdsCityPageData["tru
   return (
     <section id="trust" className="relative border-t border-gray-200 bg-white py-16 text-[#08080C] md:py-20">
       <div className={CONTAINER}>
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-2xl">
+        <div className="mx-auto max-w-4xl text-center">
+          <div className="flex justify-center">
             <Eyebrow>{data.eyebrow}</Eyebrow>
-            <h2 className="mt-5 font-inter text-2xl font-bold leading-tight tracking-tight md:text-3xl lg:text-4xl">
-              {data.title}
-            </h2>
           </div>
+          <h2 className="mt-5 font-inter text-3xl font-extrabold leading-[1.14] tracking-tight sm:text-4xl md:text-5xl lg:text-[54px]">
+            {data.title}
+          </h2>
         </div>
 
         {/* stat rail */}

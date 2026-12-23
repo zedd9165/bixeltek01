@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import CityServicePage from "@/mobile-app-development/CityServicePage";
 import type { PageData } from "@/mobile-app-development/data/types";
 import GrowthAuditModal from "@/components/Home2/GrowthAuditModal";
-import ClientTrustMarquee from "@/components/Home2/ClientLogo";
+import ClientPartners from "@/country-page/sections/ClientPartners";
 import {
   ServiceRelatedServices,
   ServiceFAQ,
@@ -77,7 +77,7 @@ export default function CityServiceClientPage({
         template={template}
         onBook={() => setIsBookingOpen(true)}
         slots={{
-          "slot:logos": <ClientTrustMarquee />,
+          "slot:logos": <ClientPartners />,
           connected: (
             <ServiceRelatedServices
               id="related-services"

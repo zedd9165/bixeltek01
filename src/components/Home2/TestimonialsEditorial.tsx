@@ -22,10 +22,10 @@ interface TestimonialCard {
   imageSide: 'left' | 'right';
 }
 
-const statsSummary = [
-  { value: '100', sup: '+', label: 'Practices & Brands Scaled' },
-  { value: '$380K', sup: '', label: 'Peak Monthly Sales Documented' },
-  { value: '4.9/5', sup: '', label: 'Avg. Client Satisfaction', hasStar: true },
+const statsSummary: { value: string; sup: string; label: string; hasStar?: boolean }[] = [
+  { value: 'Since 2021', sup: '', label: 'Digital Transformation & Growth' },
+  { value: '5', sup: '+', label: 'Countries Served Globally' },
+  { value: 'Google Partner', sup: '', label: 'End-to-End Delivery' },
 ];
 
 const testimonials: TestimonialCard[] = [
@@ -190,7 +190,7 @@ export default function TestimonialsEditorial() {
           className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#08080C] tracking-tight leading-[1.12] mb-12"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
-          Trusted by teams at the world’s leading brands and ambitious businesses
+          Clients across 5+ countries
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 max-w-4xl mx-auto gap-8 md:gap-0 md:divide-x divide-neutral-200">

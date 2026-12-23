@@ -227,7 +227,7 @@ export default function MetaCityProcess({
           <div className="flex justify-center">
             <Eyebrow>{data.eyebrow}</Eyebrow>
           </div>
-          <h2 className="mt-5 font-inter text-3xl font-bold leading-[1.12] tracking-tight md:text-4xl lg:text-5xl">{data.h2}</h2>
+          <h2 className="mt-5 font-inter text-3xl font-extrabold leading-[1.14] tracking-tight sm:text-4xl md:text-5xl lg:text-[54px]">{data.h2}</h2>
         </div>
 
         {/*

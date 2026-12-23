@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ChevronDown, Sparkles, ArrowRight, ShieldCheck } from 'lucide-react';
 import engineeringImg from '@/assets/tumblewash.jpg'; // or your preferred agency/technical asset
 
@@ -145,8 +145,11 @@ export default function FAQAccordion() {
                   )}
 
                   <button
+                    type="button"
+                    id={`home-faq-header-${index}`}
                     onClick={() => toggleOpen(index)}
                     aria-expanded={isOpen}
+                    aria-controls={`home-faq-answer-${index}`}
                     className="w-full p-5 sm:p-6 flex items-center justify-between gap-4 text-left cursor-pointer focus:outline-none"
                   >
                     <h3 
@@ -167,26 +170,26 @@ export default function FAQAccordion() {
                     </div>
                   </button>
 
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: 'auto', opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.28, ease: 'easeInOut' }}
-                        className="overflow-hidden"
+                  {/* Always keep answer mounted in DOM for crawlers and SSR while animating height */}
+                  <motion.div
+                    id={`home-faq-answer-${index}`}
+                    role="region"
+                    aria-labelledby={`home-faq-header-${index}`}
+                    aria-hidden={!isOpen}
+                    initial={false}
+                    animate={isOpen ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
+                    transition={{ duration: 0.28, ease: 'easeInOut' }}
+                    className={`overflow-hidden ${isOpen ? '' : 'pointer-events-none'}`}
+                  >
+                    <div className="px-5 sm:px-6 pb-6 pt-1 border-t border-neutral-100">
+                      <p 
+                        className="text-sm sm:text-base text-neutral-600 font-normal leading-relaxed"
+                        style={{ fontFamily: "'Poppins', sans-serif" }}
                       >
-                        <div className="px-5 sm:px-6 pb-6 pt-1 border-t border-neutral-100">
-                          <p 
-                            className="text-sm sm:text-base text-neutral-600 font-normal leading-relaxed"
-                            style={{ fontFamily: "'Poppins', sans-serif" }}
-                          >
-                            {faq.answer}
-                          </p>
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                        {faq.answer}
+                      </p>
+                    </div>
+                  </motion.div>
                 </motion.div>
               );
             })}

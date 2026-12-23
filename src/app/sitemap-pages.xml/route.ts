@@ -3,6 +3,11 @@ import path from "path";
 import { client } from "@/lib/graphql-client";
 import { gql } from "graphql-request";
 import { getCanonicalIndustrySlugs } from "@/data/industries";
+import { COUNTRY_ROUTES } from "@/country-page/data/registry";
+import { CITY_PAGE_REGISTRY } from "@/data/locations/registry";
+import { CITY_SERVICE_ROUTES } from "@/mobile-app-development/data/registry";
+import { META_ADS_CITY_ROUTES } from "@/data/meta-ads-city/registry";
+import { ECOMMERCE_CITY_ROUTES } from "@/ecommerce-development/data/registry";
 
 const baseUrl = "https://bixeltek.com";
 
@@ -37,6 +42,25 @@ async function getCategoryRoutes(): Promise<SitemapUrlEntry[]> {
   }
 }
 
+const EXCLUDED_ROUTE_PATHS = new Set([
+  "/temp",
+  "/temp2",
+  "/sisco",
+  "/hyd-2",
+  "/riyadh-2",
+  "/pricing",
+  "/digital-marketing-full-system",
+  "/google-ads-free-audit",
+  "/services/pdpl-consulting",
+  "/services/mobile-app-development",
+  "/services/custom-app-development/flutter",
+  "/services/custom-app-development/react-native",
+  "/services/custom-app-development/mobile-application",
+  "/services/custom-app-development/web-application-development",
+  "/services/web-applications",
+  "/dental-marketing",
+]);
+
 function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
   if (!existsSync(dirPath)) return [];
 
@@ -64,6 +88,7 @@ function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
 
       // Exclude dedicated paid marketing landing pages, playbook, preview & redirected duplicate routes from the sitemap
       if (
+        EXCLUDED_ROUTE_PATHS.has(routePath) ||
         entry.name === 'home-2'||
         entry.name.includes("preview") ||
         routePath.includes("preview") ||
@@ -84,9 +109,11 @@ function getAppRoutes(dirPath: string, prefix = ""): SitemapUrlEntry[] {
         continue;
       }
 
-      urls.push({
-        url: `${baseUrl}${routePath}`,
-      });
+      if (existsSync(path.join(fullPath, "page.tsx"))) {
+        urls.push({
+          url: `${baseUrl}${routePath}`,
+        });
+      }
 
       urls.push(...getAppRoutes(fullPath, routePath));
     }
@@ -106,7 +133,45 @@ export async function GET() {
     url: `${baseUrl}/industries/${slug}`,
   }));
 
-  const allPages = [...homePage, ...staticRoutes, ...categoryRoutes, ...industryRoutes];
+  const countryRoutes: SitemapUrlEntry[] = COUNTRY_ROUTES.map((entry) => ({
+    url: `${baseUrl}/${entry.slug}`,
+  }));
+
+  const cityRoutes: SitemapUrlEntry[] = CITY_PAGE_REGISTRY.map((entry) => ({
+    url: `${baseUrl}/${entry.slug.country}/${entry.slug.city}`,
+  }));
+
+  const mobileAppCityRoutes: SitemapUrlEntry[] = CITY_SERVICE_ROUTES
+    .filter((entry) => entry.city !== "banglore")
+    .map((entry) => ({
+      url: `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`,
+    }));
+
+  const metaAdsCityRoutes: SitemapUrlEntry[] = META_ADS_CITY_ROUTES
+    .filter((entry) => entry.city !== "banglore")
+    .map((entry) => ({
+      url: `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`,
+    }));
+
+  const ecommerceCityRoutes: SitemapUrlEntry[] = ECOMMERCE_CITY_ROUTES.map((entry) => ({
+    url: `${baseUrl}/${entry.country}/${entry.city}/${entry.service}`,
+  }));
+
+  const allPages = Array.from(
+    new Map(
+      [
+        ...homePage,
+        ...staticRoutes,
+        ...categoryRoutes,
+        ...industryRoutes,
+        ...countryRoutes,
+        ...cityRoutes,
+        ...mobileAppCityRoutes,
+        ...metaAdsCityRoutes,
+        ...ecommerceCityRoutes,
+      ].map((entry) => [entry.url, entry])
+    ).values()
+  );
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
   <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>

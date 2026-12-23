@@ -28,7 +28,7 @@ export function AudienceSection() {
                     <p className="text-base md:text-lg text-gray-700">
                         At Bixeltek, we help Riyadh businesses turn social channels into predictable lead engines — with creative built for impact and strategy grounded in data.
                     </p>
-                    <a href="mailto:zee@bixeltek.com">
+                    <a href="mailto:hello@bixeltek.com">
                         <button
 
                             className="px-6 py-3 rounded-full bg-gradient-to-tr shadow-2xl border-2 border-sky-400 shadow-sky-500 hover:shadow-none bg-blue-500 text-white font-medium hover:bg-blue-600 transition duration-300"

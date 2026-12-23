@@ -300,7 +300,7 @@ export default function ConversionHero({
   description = "From concept to conversion — manage thousands of successful influencers ads seamlessly.",
   buttons = DEFAULT_BUTTONS,
   phoneImage = { src: "/images/hero/phone-center.jpg", alt: "Creator smiling on a live stream" },
-  phoneUser = { name: "Wade Warren" },
+  phoneUser = { name: "Campaign Lead" },
   phoneBadge = "Live",
   cards = DEFAULT_CARDS,
   logos = DEFAULT_LOGOS,

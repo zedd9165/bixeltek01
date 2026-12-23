@@ -12,6 +12,7 @@ import analyticsBadge from "@/assets/google-analytics-badge.png";
 
 export interface CertificateBadgeItem {
   title: string;
+  description?: string;
   image?: StaticImageData | string;
 }
 
@@ -27,18 +28,22 @@ export interface GoogleAdsCertificatesProps {
 const DEFAULT_BADGES: CertificateBadgeItem[] = [
   {
     title: "Google Ads Search Certification",
+    description: "Verified expertise in building and optimizing high-intent Google Search campaigns.",
     image: searchBadge,
   },
   {
     title: "Google Ads Display Certification",
+    description: "Certified in visual reach, remarketing audiences, and Display campaign strategy.",
     image: displayBadge,
   },
   {
     title: "Google Ads Shopping Certification",
+    description: "Certified in Merchant Center feeds, Shopping campaigns, and Performance Max retail.",
     image: shoppingBadge,
   },
   {
     title: "Google Analytics Certification",
+    description: "Verified proficiency in GA4 conversion tracking, attribution, and reporting.",
     image: analyticsBadge,
   },
 ];
@@ -101,10 +106,15 @@ export default function GoogleAdsCertificates({
                   />
                 </div>
 
-                {/* Badge Title Only */}
+                {/* Badge Title & 1-Line Description */}
                 <h3 className="text-base sm:text-lg font-bold font-inter text-[#08080C] group-hover:text-blue-600 transition-colors leading-snug">
                   {badge.title}
                 </h3>
+                {badge.description && (
+                  <p className="mt-2 text-xs sm:text-sm text-gray-600 font-poppins leading-relaxed">
+                    {badge.description}
+                  </p>
+                )}
               </motion.div>
             );
           })}

@@ -55,7 +55,6 @@ import type { TechnologyItem } from "@/components/services/common/ServiceTechnol
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 
 // Global Layout & Trust Shell Components
-import { Header } from "@/sections/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
@@ -115,7 +114,7 @@ import ConversionHero, {
   type HeroButton,
   type HeroLogo,
 } from "@/components/services/meta-ads/HeroSection";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import CampaignShowcaseSection, {
   type CampaignItem,
 } from "@/components/services/meta-ads/Campaignshowcasesection";
@@ -425,7 +424,7 @@ export default function MetaAdsPage() {
   return (
     <main className="bg-[#08080C] min-h-screen">
       {/* 01 Global Header */}
-      <Whiteheader />
+      <Header />
 
       {/* 02 Conversion Hero */}
       <ConversionHero
@@ -445,7 +444,7 @@ export default function MetaAdsPage() {
           src: instaPhoneImg.src,
           alt: "Bixeltek Meta Facebook and Instagram Ads mobile feed mockup",
         }}
-        phoneUser={{ name: "Wade Warren" }}
+        phoneUser={{ name: "Campaign Lead" }}
         phoneBadge="Sponsored"
         cards={metaHeroCards}
         logos={metaHeroLogos}

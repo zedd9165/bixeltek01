@@ -13,8 +13,7 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Dental Clinics", link: "/industries/dental-marketing-agency", badge: "Popular" },
       { name: "Medical Clinics", link: "/industries/medical-clinics" },
-      { name: "Aesthetic Clinics", link: "/industries/aesthetic-clinics" },
-      { name: "Physiotherapy", link: "/industries/physiotherapy" },
+      { name: "Physiotherapy", link: "/industries/physiotherapy-clinics" },
       { name: "Pharma & Healthcare", link: "/industries/pharma-healthcare" },
     ],
   },
@@ -23,8 +22,6 @@ export const industriesColumns: NavColumn[] = [
     title: "Home & Local Services",
     icon: <HiOutlineHome size={20} />,
     items: [
-      { name: "Roofing", link: "/industries/roofing" },
-      { name: "Cleaning", link: "/industries/cleaning" },
       { name: "HVAC", link: "/industries/hvac" },
       { name: "Plumbing", link: "/industries/plumbing" },
       { name: "Landscaping", link: "/industries/landscaping" },
@@ -37,8 +34,6 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Real Estate", link: "/industries/real-estate" },
       { name: "Construction", link: "/industries/construction" },
-      { name: "Consulting", link: "/industries/consulting" },
-      { name: "Accounting", link: "/industries/accounting" },
       { name: "Legal", link: "/industries/legal" },
     ],
   },
@@ -48,7 +43,6 @@ export const industriesColumns: NavColumn[] = [
     icon: <AiOutlineShoppingCart size={20} />,
     items: [
       { name: "Retail", link: "/industries/retail" },
-      { name: "Education", link: "/industries/education" },
       { name: "Fashion & Apparel", link: "/industries/fashion-apparel" },
       { name: "Food & Beverage", link: "/industries/food-beverage" },
     ],
@@ -62,7 +56,8 @@ export const industriesColumns: NavColumn[] = [
       { name: "Manufacturing", link: "/industries/manufacturing" },
       { name: "Oil, Gas & Energy", link: "/industries/oil-gas-energy" },
       { name: "Automotive", link: "/industries/automotive" },
-      { name: "Telecom", link: "/industries/telecom" },
+      { name: "Telecom", link: "/industries" },
+
     ],
   },
   {
@@ -72,7 +67,6 @@ export const industriesColumns: NavColumn[] = [
     items: [
       { name: "Hospitality", link: "/industries/hospitality" },
       { name: "Travel & Tourism", link: "/industries/travel-tourism" },
-      { name: "Entertainment", link: "/industries/entertainment" },
       { name: "Non-profit", link: "/industries/non-profit" },
       { name: "Government", link: "/industries/government" },
     ],
@@ -84,7 +78,7 @@ export const industriesFooter: FooterBarData = {
   title: "Need help finding the right solution for your industry?",
   desc: "Talk to our team and get a customized digital strategy.",
   ctaLabel: "Talk to Us",
-  ctaLink: "/contact-us",
+  ctaAction: "booking",
   viewAllLabel: "View All Industries",
   viewAllLink: "/industries",
 };

@@ -5,11 +5,13 @@ import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaGlobe } from 'react-icons/fa'
 import { useRouter } from 'next/navigation';
 import ContactFrom from '@/components/ContactFrom'
 import ContactFromNew from './ContactFormNew';
-import { PhoneCall } from 'lucide-react';
+import { PhoneCall, Calendar } from 'lucide-react';
+import { useOptionalBookingModal } from '@/components/Common/BookingModalContext';
 
 
 export const ContactSection: React.FC = () => {
     const router = useRouter();
+    const bookingModal = useOptionalBookingModal();
     const [formData, setFormData] = useState({
         firstName: '',
         lastName: '',
@@ -158,7 +160,27 @@ export const ContactSection: React.FC = () => {
             }}>
 
                 <div className="absolute inset-0 bg-black opacity-50 z-0"></div>
-                <div className="flex flex-col relative lg:flex-row gap-20">
+                <div className="relative z-10 mb-12 max-w-3xl space-y-4">
+                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white">
+                        Contact Bixeltek — Tell us what you&apos;re building
+                    </h1>
+                    <p className="text-base md:text-lg text-gray-200">
+                        We reply within 1 business day. Share your goals in the form below or book a call directly with our team.
+                    </p>
+                    {bookingModal && (
+                        <div className="pt-2">
+                            <button
+                                type="button"
+                                onClick={bookingModal.openBooking}
+                                className="inline-flex items-center gap-2 rounded-lg bg-[#670ef7] px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[#5b0cd1] focus:outline-none focus:ring-2 focus:ring-white/60"
+                            >
+                                <Calendar className="h-4 w-4" />
+                                Book a Consultation
+                            </button>
+                        </div>
+                    )}
+                </div>
+                <div className="flex flex-col relative z-10 lg:flex-row gap-20">
                     {/* Left Side: Info */}
 
 

@@ -1,29 +1,29 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { SiShopify, SiWoocommerce, SiMedusa, SiRazorpay, SiWhatsapp, SiGoogleanalytics } from "react-icons/si";
-import "@/mobile-app-development/theme.css"; // shared bx-* brand tokens
+import { SiShopify, SiWoo, SiMedusa, SiRazorpay, SiWhatsapp, SiGoogleanalytics } from "react-icons/si";
+//@ts-ignore
+import "@/mobile-app-development/theme.css";
 import type { EcommerceCityPage } from "./types";
 import HeroStoreGlow from "./sections/HeroStoreGlow";
 import AbandonmentStat from "./sections/AbandonmentStat";
-import RebuildSignalsBento from "./sections/RebuildSignalsBento";
-import PlatformSwitcher from "./sections/PlatformSwitcher";
 import ScopeBlueprint from "./sections/ScopeBlueprint";
 import IndiaCheckoutSim from "./sections/IndiaCheckoutSim";
 import LocalCollections from "./sections/LocalCollections";
+import PersonaBoard from "@/country-page/sections/PersonaBoard";
 import ProcessPath from "./sections/ProcessPath";
 import MeasureDashboard from "./sections/MeasureDashboard";
-import CostReceipt from "./sections/CostReceipt";
 import WhyRoof from "./sections/WhyRoof";
 import ProofCaseStudy from "./sections/ProofCaseStudy";
 import GrowthAuditModal from "@/components/Home2/GrowthAuditModal";
-import ClientTrustMarquee from "@/components/Home2/ClientLogo";
-import { ServiceFAQ, ServiceFinalCTA } from "@/components/services/common";
+import { ServiceFAQ, ServiceFinalCTA, ServiceWhyChooseUs } from "@/components/services/common";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import ClientPartners from "@/country-page/sections/ClientPartners";
+import whyEcomImg from "@/assets/bixeltek-team.jpeg";
 
 const ecommerceStack: TechStackItem[] = [
   { name: "Shopify", category: "Managed commerce", description: "Fast-to-launch stores on a managed platform, with themes and apps chosen for your catalogue.", icon: <SiShopify className="h-5 w-5 text-white" /> },
-  { name: "WooCommerce", category: "WordPress commerce", description: "Content-led stores you fully own, kept fast by disciplined hosting and plugin choices.", icon: <SiWoocommerce className="h-5 w-5 text-white" /> },
+  { name: "WooCommerce", category: "WordPress commerce", description: "Content-led stores you fully own, kept fast by disciplined hosting and plugin choices.", icon: <SiWoo className="h-5 w-5 text-white" /> },
   { name: "Custom & headless", category: "Medusa and APIs", description: "One commerce backend serving web, app and admin when the rules outgrow a theme.", icon: <SiMedusa className="h-5 w-5 text-white" /> },
   { name: "Payments", category: "UPI, cards, COD", description: "Gateways such as Razorpay with retry paths and COD controls built into checkout.", icon: <SiRazorpay className="h-5 w-5 text-white" /> },
   { name: "Order updates", category: "Email, SMS, WhatsApp", description: "Confirmation and tracking messages on the channels your buyers already use.", icon: <SiWhatsapp className="h-5 w-5 text-white" /> },
@@ -51,17 +51,34 @@ export default function EcommerceCityClientPage({ data }: EcommerceCityClientPag
     <>
       <main className="bg-white font-poppins antialiased">
         <HeroStoreGlow data={data.hero} breadcrumb={data.seo.breadcrumb} onBook={handleBook} />
-        <ClientTrustMarquee />
+        {data.why && !("trustStats" in data.why) && data.why.pillars.length > 0 && (
+          <ServiceWhyChooseUs
+            id="why-us"
+            direction="left"
+            defaultImage={whyEcomImg}
+            data={{
+              eyebrow: data.why.eyebrow,
+              h2: data.why.h2,
+              intro: data.why.intro,
+              points: data.why.pillars.map((p) => ({
+                title: p.title,
+                description: p.text,
+              })),
+              closingCopy: data.why.closingNote,
+            }}
+          />
+        )}
         <AbandonmentStat data={data.underperform} onBook={handleBook} />
-        <RebuildSignalsBento data={data.signals} onBook={handleBook} />
-        <PlatformSwitcher data={data.platform} />
-        <ScopeBlueprint data={data.scope} onBook={handleBook} />
+        {data.local && <LocalCollections data={data.local} />}
+        {data.personas && data.personas.items.length > 0 && (
+          <PersonaBoard data={data.personas} ctaHref="#plan-store" />
+        )}
         <IndiaCheckoutSim data={data.india} />
-        <LocalCollections data={data.local} />
+        <ScopeBlueprint data={data.scope} onBook={handleBook} />
         <ProcessPath data={data.process} onBook={handleBook} />
-        <MeasureDashboard data={data.measure} />
-        <CostReceipt data={data.cost} onBook={handleBook} />
-        <WhyRoof data={data.why} />
+        {data.measure && <MeasureDashboard data={data.measure} />}
+        {data.why && "trustStats" in data.why && <WhyRoof data={data.why} />}
+        <ClientPartners/>
         <ProofCaseStudy data={data.proof} />
         <ServiceFAQ
           id="faqs"

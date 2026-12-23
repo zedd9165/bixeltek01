@@ -107,7 +107,7 @@ const GoogleAdsProcessSection = () => {
                 {/* CTA Button on Last Step */}
                 {idx === steps.length - 1 && (
                   <div className="mt-auto absolute -bottom-[20px] flex justify-center w-full">
-                    <a href="mailto:zee@bixeltek.com">
+                    <a href="mailto:hello@bixeltek.com">
                       <button className="px-7 py-3 rounded-full bg-gradient-to-tr from-green-500 via-green-700 to-green-950 text-white font-semibold text-sm shadow-lg hover:bg-[#d6ae3f] transition">
                         Talk To Our Google Ads Expert
                       </button>

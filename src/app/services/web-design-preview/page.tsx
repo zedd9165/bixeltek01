@@ -48,7 +48,7 @@ import whyChooseImg from "@/assets/campaign-creators-gMsnXqILjp4-unsplash.jpg";
 import weboverview from '@/assets/webdev-overview.webp'
 
 // Global Layout & Trust Shell Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

@@ -36,7 +36,7 @@ export default function FreeAuditBanner() {
 
         {/* ✅ CTA Button */}
         <div className="mt-10">
-          <a href="mailto:zee@bixeltek.com">
+          <a href="mailto:hello@bixeltek.com">
           <button className="px-8 py-3 bg-gradient-to-tr from-green-600 via-green-700 to-green-950 text-white font-medium text-sm font-inter rounded-full shadow-lg 
                   ring-offset-2 ring-offset-transparent 
                    hover:bg-green-700 transition-all uppercase ">

@@ -73,7 +73,7 @@ const WDChallenges = () =>{
                                 <h3 className="text-5xl font-sofiasanscondensed font-bold text-purple-600 mb-2">15+</h3>
                                 <p className="text-lg font-semibold text-black mb-3">Years of Industry Expertise</p>
                                 <p className="text-gray-500 text-sm">
-                                    Since 2009, Our founders have empowered 150+ brands globally through performance-driven websites, ongoing maintenance, and conversion-optimized user experiences.
+                                    Since 2021, Bixeltek has partnered with businesses globally through performance-driven websites, ongoing maintenance, and conversion-optimized user experiences.
                                 </p>
                             </div>
                         </div>

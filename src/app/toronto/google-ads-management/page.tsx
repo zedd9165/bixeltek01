@@ -181,7 +181,7 @@ export default function page() {
       secondaryCTA={{
         text: 'Speak to a Specialist',
         variant: 'secondary',
-        action: { type: 'link', href: 'mailto:zee@bixeltek.com' },
+        action: { type: 'link', href: 'mailto:hello@bixeltek.com' },
       }}
     />
       {/* <section className="relative w-full h-[80vh] md:h-[90vh] flex flex-col items-center justify-end lg:justify-center overflow-hidden">
@@ -201,7 +201,7 @@ export default function page() {
                 Get Your Free Google Ads Audit
               </button>
             </Link>
-            <a href="mailto:zee@bixeltek.com">
+            <a href="mailto:hello@bixeltek.com">
               <button className="px-6 py-3 bg-white hover:bg-gray-100 text-gray-900 font-semibold rounded-full shadow-lg transition">
                 Speak to a Specialist
               </button>
@@ -234,7 +234,7 @@ export default function page() {
         steps={steps}
         cta={{
         text: 'Talk To Our Ads Specialist',
-        href: 'mailto:zee@bixeltek.com',
+        href: 'mailto:hello@bixeltek.com',
       }}
       footerText="This structured approach ensures your Google Ads campaigns are launched fast, optimized daily, and built to maximize ROI."
 

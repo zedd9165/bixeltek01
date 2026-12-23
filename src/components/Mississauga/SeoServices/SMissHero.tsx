@@ -59,7 +59,7 @@ export default function HeroSEOMiss() {
               >
                 Get a Free SEO Audit
               </button>
-              <a href="mailto:zee@bixeltek.com">
+              <a href="mailto:hello@bixeltek.com">
                 <button className="px-6 py-3 rounded-full border border-white text-white font-medium hover:bg-white hover:text-black transition">
                   Book a Strategy Call
                 </button>

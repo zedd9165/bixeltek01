@@ -152,7 +152,7 @@ export default function HeroGrowthSystem({
           >
             <span className="w-2 h-2 rounded-full bg-[#670EF7] shadow-[0_0_8px_#670EF7]" />
             <span className="text-[10px] md:text-sm font-semibold tracking-wider uppercase text-neutral-300">
-              Websites · Software · Growth Marketing · AI Automation
+              Digital Transformation &amp; Growth · Since 2021
             </span>
           </motion.div>
 
@@ -178,7 +178,7 @@ export default function HeroGrowthSystem({
             className="text-base sm:text-lg md:text-xl text-neutral-300 font-normal leading-relaxed mb-9 max-w-4xl"
             style={{ fontFamily: "'Poppins', sans-serif" }}
           >
-            Bixeltek is one team for your website or app, your Google and Meta advertising, and the automation behind every enquiry. Trusted by businesses across India, the US, Canada and Saudi Arabia.
+            Bixeltek is a Digital Transformation and Growth Company active since 2021—one team for your website or app, ERP and CRM integrations, security and infrastructure, and Google and Meta growth marketing. Serving businesses across Saudi Arabia, Germany, the USA, the UAE, Canada, and India.
           </motion.p>
 
           {/* Conversion CTA Group */}

@@ -71,7 +71,7 @@ export default function WhyGoogleAdsMississauga() {
 
                     {/* CTA */}
                     <motion.div>
-                        <Link href={"mailto:zee@bixeltek.com"}>
+                        <Link href={"mailto:hello@bixeltek.com"}>
                             <button className="px-7 py-3 rounded-2xl bg-blue-600 text-white font-semibold text-sm shadow-lg hover:bg-blue-700 transition">
                                 Talk To Our Consultant
                             </button>

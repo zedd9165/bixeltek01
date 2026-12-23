@@ -42,7 +42,7 @@ import type { TechnologyItem } from "@/components/services/common/ServiceTechnol
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 
 // Global Layout & Shell Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

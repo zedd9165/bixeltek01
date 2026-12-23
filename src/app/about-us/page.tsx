@@ -1,12 +1,12 @@
 export const metadata = {
-  title: "About Bixeltek | Web, Google Ads, SEO & Automation Agency",
+  title: "About Bixeltek | Digital Transformation & Growth Company",
   description:
-    "Bixeltek is a Google Partner agency in Hyderabad. We build websites and apps, run Google Ads and SEO, and automate the systems behind them.",
-  keywords: "Google Ads, Marketing, SEO, PPC, Bixeltek, Automation, Web Design",
+    "Bixeltek is a Digital Transformation and Growth Company and Google Partner active since 2021, serving Saudi Arabia, Germany, the USA, the UAE, Canada, and India.",
+  keywords: "Google Ads, Marketing, SEO, PPC, Bixeltek, Automation, Web Design, Digital Transformation",
   openGraph: {
-    title: "About Bixeltek | Web, Ads, SEO & Automation Agency",
+    title: "About Bixeltek | Digital Transformation & Growth Company",
     description:
-      "Bixeltek is a Google Partner agency in Hyderabad. We build websites and apps, run Google Ads and SEO, and automate the systems behind them.",
+      "Bixeltek is a Digital Transformation and Growth Company and Google Partner active since 2021, serving Saudi Arabia, Germany, the USA, the UAE, Canada, and India.",
     type: "website",
     url: "https://bixeltek.com/about-us",
     images: [
@@ -20,9 +20,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Bixeltek | Web, Ads, SEO & Automation Agency",
+    title: "About Bixeltek | Digital Transformation & Growth Company",
     description:
-      "Bixeltek is a Google Partner agency in Hyderabad. We build websites and apps, run Google Ads and SEO, and automate the systems behind them.",
+      "Bixeltek is a Digital Transformation and Growth Company and Google Partner active since 2021, serving Saudi Arabia, Germany, the USA, the UAE, Canada, and India.",
     images: ["https://bixeltek.com/BIXELTEKLOGO.png"],
   },
   alternates: {
@@ -38,6 +38,8 @@ import storyimg2 from "@/assets/bixeltek-team-3.jpeg";
 import { PhoneCall, MessageCircle, CalendarDays } from "lucide-react";
 import Link from "next/link";
 import ContactFromNew from "@/components/ContactFormNew";
+import { BookingModalProvider } from "@/components/Common/BookingModalContext";
+import BookNowModalButton from "@/components/Common/BookNowModalButton";
 
 export default function AboutPage() {
   const timelineEvents = [
@@ -56,7 +58,7 @@ export default function AboutPage() {
   ];
 
   return (
-    <>
+    <BookingModalProvider>
       <div className="bg-black text-white">
         <section>
           <div className="relative isolate mt-[-60px] md:mt-[-120px] mb-[-70px] overflow-hidden bg-black h-[100vh] flex items-center justify-center">
@@ -95,7 +97,7 @@ export default function AboutPage() {
                 One Team for Your Website, Your Marketing and the Systems Behind Them
               </h1>
               <p className="mt-10 text-sm lg:text-lg md:leading-8 text-gray-300">
-                Bixeltek is a Hyderabad-based agency and Google Partner. We build websites, online stores and apps, run Google Ads, SEO and Meta Ads, and automate the systems behind them for businesses in India, Canada, the US and Saudi Arabia. We started running Google Ads and SEO for dental clinics in North America and grew into a team that handles the whole digital stack.
+                Bixeltek is a Digital Transformation and Growth Company and Google Partner active since 2021. Across our four core pillars—Build, Integrate, Secure, and Grow—we engineer websites, platforms, ERP/CRM integrations, and performance marketing for organizations across Saudi Arabia, Germany, the USA, the UAE, Canada, and India, including pharma, healthcare, oil &amp; gas, and manufacturing.
               </p>
               <Link href={'/contact-us'}>
                 <button className="backdrop-blur-3xl border border-white text-white font-normal text-sm py-2 px-4 md:px-6 md:py-3 md:text-md rounded-lg mt-14 md:mt-16 shadow-custom">
@@ -111,7 +113,7 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-4 md:gap-8 xl:gap-20 md:items-center">
               <div>
                 <p className="px-4 py-1 text-sm w-fit border rounded-lg">Who We Are</p>
-                <h2 className="block text-xl mt-4 font-bold lg:leading-tight text-white">Bixeltek is a Hyderabad-based agency and Google Partner built for businesses that are ready to grow. From healthcare practices to established clinics and online brands, we build digital infrastructure, run paid media and SEO, and connect the systems that turn demand into measurable revenue.</h2>
+                <h2 className="block text-xl mt-4 font-bold lg:leading-tight text-white">Bixeltek is a Digital Transformation and Growth Company and Google Partner built for organizations ready to scale. Across pharma, healthcare, oil &amp; gas, manufacturing, and modern service brands, we Build digital infrastructure, Integrate core business systems, Secure operations, and Grow demand into measurable revenue.</h2>
                 <p className="mt-3 text-lg text-neutral-400">We&apos;re not your typical agency. No cookie-cutter strategies. No vanity metrics. Just connected web, growth, and automation systems that deliver real results.</p>
 
                 <div className="mt-7 grid gap-3 w-full sm:inline-flex">
@@ -164,10 +166,10 @@ export default function AboutPage() {
               <div
                 className="w-full justify-center items-start gap-6 grid sm:grid-cols-2 grid-cols-1 lg:order-first order-last">
                 <div className="pt-28 lg:justify-center sm:justify-end justify-start items-start gap-2.5 flex">
-                  <Image className=" rounded-xl object-cover" src={storyimg1} alt="about Us image" />
+                  <Image className=" rounded-xl object-cover" src={storyimg1} alt="Bixeltek digital transformation and engineering team" />
                 </div>
                 <Image className="sm:ml-0 ml-auto rounded-xl object-cover" src={storyimg2}
-                  alt="about Us image" />
+                  alt="Bixeltek strategy and growth specialists collaborating" />
               </div>
               <div className="w-full flex-col justify-center lg:items-start items-center gap-10 inline-flex">
                 <div className="w-full flex-col justify-center items-start gap-8 flex">
@@ -177,20 +179,20 @@ export default function AboutPage() {
                       className="text-gray-50 text-4xl font-bold font-manrope font-sofiasanscondensed tracking-wide lg:text-start text-center">
                       We started Bixeltek with one goal: to bridge the gap between creative thinking and measurable performance.</h2>
                     <p className="text-gray-100 text-base font-normal leading-relaxed lg:text-start text-center">
-                      With years of experience in running successful Google Ads and SEO campaigns for dental clinics across North America, we expanded our reach to serve clients in India, the GCC, and beyond. What began as a small performance marketing team evolved into a full-service growth partner for dozens of brands globally.</p>
+                      Active since 2021, we began by running Google Ads and SEO campaigns for healthcare practices in North America and expanded into a full-stack Digital Transformation and Growth Company. Today, we serve clients across Saudi Arabia, Germany, the USA, the UAE, Canada, and India—supporting industries including pharma, healthcare, oil &amp; gas, and manufacturing through Build, Integrate, Secure, and Grow.</p>
                   </div>
-                  <div className="w-full lg:justify-start justify-center items-center sm:gap-10 gap-5 inline-flex">
+                  <div className="w-full lg:justify-start justify-center items-center sm:gap-10 gap-5 inline-flex flex-wrap">
                     <div className="flex-col justify-start items-start inline-flex">
-                      <h3 className="text-white text-4xl font-bold font-manrope leading-normal">5+</h3>
-                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Years in Business</h4>
+                      <h3 className="text-white text-3xl md:text-4xl font-bold font-manrope leading-normal">Since 2021</h3>
+                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Active &amp; Growing</h4>
                     </div>
                     <div className="flex-col justify-start items-start inline-flex">
-                      <h3 className="text-white text-4xl font-bold font-manrope leading-normal">100+</h3>
-                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Projects Delivered</h4>
+                      <h3 className="text-white text-3xl md:text-4xl font-bold font-manrope leading-normal">5+ Countries</h3>
+                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Global Delivery</h4>
                     </div>
                     <div className="flex-col justify-start items-start inline-flex">
-                      <h3 className="text-white text-4xl font-bold font-manrope leading-normal">30+</h3>
-                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Brands Scaled</h4>
+                      <h3 className="text-white text-3xl md:text-4xl font-bold font-manrope leading-normal">Google Partner</h3>
+                      <h4 className="text-gray-100 text-base font-normal leading-relaxed">Certified Agency</h4>
                     </div>
                   </div>
                 </div>
@@ -270,12 +272,12 @@ export default function AboutPage() {
                   Let&apos;s Grow Together
                 </h2>
                 <p className="text-base md:text-xl text-indigo-100">
-                  If you&apos;re tired of marketing that doesn&apos;t move the needle, you&apos;re in the right place.Let Bixeltek help you turn clicks into conversions, and campaigns into growth.
+                  If you&apos;re tired of marketing that doesn&apos;t move the needle, you&apos;re in the right place. Let Bixeltek help you turn clicks into conversions, and campaigns into growth.
                 </p>
               </div>
               <div className="w-full lg:w-1/5 flex justify-center items-center">
-                <a
-                  href="contact-us"
+                <Link
+                  href="/contact-us"
                   className="flex items-center gap-2 bg-white rounded-full shadow-sm text-lg text-indigo-600 font-semibold py-4 px-8 transition-all duration-500"
                 >Get In Touch
                   <svg
@@ -288,12 +290,12 @@ export default function AboutPage() {
                     <path
                       d="M1.75 7L16.4167 7M11.8333 12.5L16.6852 7.64818C16.9907 7.34263 17.1435 7.18985 17.1435 7C17.1435 6.81015 16.9907 6.65737 16.6852 6.35182L11.8333 1.5"
                       stroke="#4F46E5"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
+                      strokeWidth="2.4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
                     />
                   </svg>
-                </a>
+                </Link>
 
               </div>
 
@@ -312,10 +314,10 @@ export default function AboutPage() {
                 A business rarely needs just marketing or just a website. When your online presence, advertising, and operational workflows are connected, growth becomes predictable.
               </p>
               <p className="text-white font-poppins text-base leading-relaxed">
-                Book a consultation with our Hyderabad-based team. We’ll look at your website, paid campaigns, and lead flow, and give you a straightforward plan of what to prioritize first.
+                Book a consultation with our team. We’ll look at your website, paid campaigns, ERP/CRM integrations, and lead flow, and give you a straightforward plan of what to prioritize first.
               </p>
               <p className="text-white font-poppins text-base leading-relaxed">
-                Whether you need a high-converting website, measurable Google Ads management, or integrated CRM and automation workflows, <span className="font-semibold">Bixeltek</span> is your growth partner in Hyderabad.
+                Whether you need a high-converting website, measurable Google Ads management, or integrated CRM, ERP, and automation workflows, <span className="font-semibold">Bixeltek</span> is your Digital Transformation and Growth Partner.
               </p>
 
               <div className="space-y-3 pt-3">
@@ -326,20 +328,20 @@ export default function AboutPage() {
                   </div>
                 </Link>
 
-                <div className="flex items-center gap-2">
+                <a
+                  href="https://wa.me/919100032301"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 hover:text-purple-400 transition-colors w-fit"
+                >
                   <MessageCircle size={20} />
-                  <span className="text-white text-sm">WhatsApp: Start a Chat</span>
-                </div>
+                  <span className="text-white text-sm hover:text-purple-400 transition-colors">WhatsApp: Start a Chat</span>
+                </a>
                 <div className="flex items-center gap-2">
                   <CalendarDays size={20} />
                   <span className="text-white text-sm">
                     Schedule a Free Consultation:{' '}
-                    <button
-
-                      className="underline underline-offset-2 text-blue-300 hover:text-blue-400"
-                    >
-                      Book Now
-                    </button>
+                    <BookNowModalButton />
                   </span>
                 </div>
               </div>
@@ -350,6 +352,6 @@ export default function AboutPage() {
           </div>
         </section>
       </div>
-    </>
+    </BookingModalProvider>
   );
 }

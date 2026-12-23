@@ -370,6 +370,36 @@ const nextConfig = {
         source: '/services/ccase-study/',
         destination: '/case-studies',
         permanent: true
+      },
+      {
+        source: '/services/pdpl-consulting',
+        destination: '/services',
+        statusCode: 301,
+      },
+      {
+        source: '/services/pdpl-consulting/',
+        destination: '/services',
+        statusCode: 301,
+      },
+      {
+        source: '/services/custom-app-development/flutter',
+        destination: '/services/custom-app-development/mobile-app-development/flutter',
+        statusCode: 301,
+      },
+      {
+        source: '/services/custom-app-development/flutter/',
+        destination: '/services/custom-app-development/mobile-app-development/flutter',
+        statusCode: 301,
+      },
+      {
+        source: '/services/custom-app-development/react-native',
+        destination: '/services/custom-app-development/mobile-app-development/react-native',
+        statusCode: 301,
+      },
+      {
+        source: '/services/custom-app-development/react-native/',
+        destination: '/services/custom-app-development/mobile-app-development/react-native',
+        statusCode: 301,
       }
     ];
   },

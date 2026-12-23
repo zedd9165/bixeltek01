@@ -9,6 +9,7 @@ import {
   automateCapabilities,
   automateSelectedWork,
   automateConnectedSystems,
+  automateExampleWorkflows,
   automatePrinciples,
   automateProcess,
   automateEngagementOptions,
@@ -24,6 +25,7 @@ import {
   PillarOverview,
   PillarCapabilities,
   PillarConnected,
+  AutomateExampleWorkflows,
   PillarProcess,
   PillarEngagement,
   PillarWhy,
@@ -35,7 +37,7 @@ import {
 import { ServiceFAQ } from "@/components/services/common";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
-import { Whiteheader } from "@/components/Whiteheader";
+import { Header } from "@/components/navbar/Header";
 import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 
 import automateHeroImg from "@/assets/automate-hero.png";
@@ -97,7 +99,7 @@ export default function AutomatePillarPage() {
   return (
     <PillarModalProvider>
       <main className="min-h-screen bg-white">
-        <Whiteheader />
+        <Header />
 
         {/* 01. Hero */}
         <PillarHero
@@ -115,18 +117,68 @@ export default function AutomatePillarPage() {
           image={overviewImg}
         />
 
-        <ProofPointsBar />
+        <ProofPointsBar
+          eyebrow="AUTOMATION TRACK RECORD"
+          heading={
+            <>
+              Automation <br /> built for reliability
+            </>
+          }
+          description="Connecting CRMs, ERPs, WhatsApp, and AI workflows for 100+ businesses and running our own SalesGrid stack internally."
+          items={[
+            {
+              iconName: "target",
+              num: "a1",
+              value: "2021",
+              label: "Since 2021",
+              badgeText: "ESTABLISHED • WORKFLOW SYSTEMS • ",
+              detail: "Building CRM, API, and workflow automations since 2021.",
+              phase: "SINCE",
+              accent: false,
+            },
+            {
+              iconName: "award",
+              num: "a2",
+              value: "100+",
+              label: "Businesses Scaled",
+              badgeText: "VERIFIED • CLIENT SYSTEMS • ",
+              detail: "100+ businesses and practices supported across 5+ markets.",
+              phase: "CLIENTS",
+              accent: true,
+            },
+            {
+              iconName: "layers",
+              num: "a3",
+              value: "SalesGrid",
+              label: "Internal Stack",
+              badgeText: "WE RUN WHAT WE BUILD • ",
+              detail: "Our own SalesGrid CRM & lead-routing workflow runs daily.",
+              phase: "INTERNAL",
+              accent: false,
+            },
+            {
+              iconName: "trending",
+              num: "a4",
+              value: "<60s",
+              label: "Lead Routing",
+              badgeText: "INSTANT • WHATSAPP & CRM • ",
+              detail: "Automated ad-to-CRM and WhatsApp response in under a minute.",
+              phase: "RESPONSE",
+              accent: false,
+            },
+          ]}
+        />
 
         {/* 03. Capabilities: What We Automate */}
         <PillarCapabilities
           id="capabilities"
-          eyebrow="WHAT WE AUTOMATE"
-          h2="Six Areas Where We Connect Systems & Remove Friction"
-          intro="Explore each automation area to see how we connect platforms, eliminate manual handoffs, and keep business workflows moving reliably."
+          eyebrow="OUR AUTOMATION SERVICES"
+          h2="Our Automation Services"
+          intro="Explore each automation area to see the systems we connect, how we eliminate manual handoffs, and where each workflow links."
           capabilities={capabilities}
         />
 
-        {/* 04. Connected Systems: The Systems We Connect */}
+        {/* 04. Connected Systems: Systems We Connect */}
         <PillarConnected
           id="connected-systems"
           eyebrow={automateConnectedSystems.eyebrow}
@@ -137,19 +189,25 @@ export default function AutomatePillarPage() {
           centerSub="Connected Systems"
         />
 
+        {/* 04b. Example Workflows, Security & Pricing */}
+        <AutomateExampleWorkflows
+          workflows={automateExampleWorkflows.workflows}
+          reliability={automateExampleWorkflows.reliability}
+        />
+
         {/* 05. Process: How We Build Automation */}
         <PillarProcess
           id="process"
           eyebrow="HOW WE BUILD AUTOMATION"
-          h2="A Disciplined Process for Designing Reliable Workflows"
+          h2="How We Build an Automation"
           intro="We document current operations and identify exception cases before connecting systems, ensuring every workflow remains dependable in production."
           stages={processStages}
         />
         {/* 07. Ways to Work Together */}
         <PillarEngagement
           id="engagement"
-          eyebrow="WAYS TO WORK TOGETHER"
-          h2="Choose the Engagement Model That Fits Your Automation Goals"
+          eyebrow="WAYS TO WORK WITH US"
+          h2="Ways to Work With Us"
           intro="From fixing a single broken workflow to orchestrating cross-platform integrations and designing full operational roadmaps."
           models={engagementModels}
         />

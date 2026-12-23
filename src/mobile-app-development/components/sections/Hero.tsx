@@ -59,7 +59,7 @@ export default function Hero({ data }: { data: HeroData; breadcrumb?: { label: s
         </motion.h1>
 
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
-          className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-bx-muted sm:text-lg">{data.intro}</motion.p>
+          className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-bx-muted sm:text-lg">{data.intro}</motion.p>
 
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}
           className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">

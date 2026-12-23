@@ -47,7 +47,7 @@ export default function VancouverSocialCitySection() {
                         Social media isn’t about posting often — it’s about posting with purpose.
                     </p>
                     <div className="mt-10 flex flex-wrap gap-4">
-                        <a href="mailto:zee@bixeltek.com">
+                        <a href="mailto:hello@bixeltek.com">
                             <button className="px-6 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition">
                                 Talk With Our Social Media Consultant
                             </button>

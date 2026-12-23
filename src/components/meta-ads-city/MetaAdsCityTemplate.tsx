@@ -23,6 +23,7 @@ const EXTERNAL: ExternalSection[] = ["logoStrip", "related", "faq", "finalCta"];
 
 export interface MetaAdsCityTemplateProps {
   data: MetaAdsCityPageData;
+  country?: string;
   /**
    * Your existing sections from /services/meta-ads, keyed by slot name.
    * Each is rendered where `layout` places it. Header/footer stay in your layout.
@@ -30,8 +31,14 @@ export interface MetaAdsCityTemplateProps {
   external?: Partial<Record<ExternalSection, React.ReactNode>>;
 }
 
-export default function MetaAdsCityTemplate({ data, external = {} }: MetaAdsCityTemplateProps) {
+const COUNTRY_ACCENT: Record<string, "blue" | "sa-green" | "ca-red"> = {
+  "saudi-arabia": "sa-green",
+  canada: "ca-red",
+};
+
+export default function MetaAdsCityTemplate({ data, country, external = {} }: MetaAdsCityTemplateProps) {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
+  const accent = (country && COUNTRY_ACCENT[country.toLowerCase()]) || "blue";
 
   useEffect(() => {
     const handleOpen = () => setIsBookingOpen(true);
@@ -50,13 +57,13 @@ export default function MetaAdsCityTemplate({ data, external = {} }: MetaAdsCity
       case "scope":
         return <MetaCityScope data={data.scope} variant={variant} />;
       case "useCases":
-        return <MetaCityUseCases data={data.useCases} />;
+        return <MetaCityUseCases data={data.useCases} accent={accent} />;
       case "process":
         return <MetaCityProcess data={data.process} variant={variant} />;
       case "measurement":
-        return <MetaCityMeasurement data={data.measurement} />;
+        return <MetaCityMeasurement data={data.measurement} accent={accent} />;
       case "why":
-        return <MetaCityWhy data={data.why} />;
+        return <MetaCityWhy data={data.why} accent={accent} />;
       case "testimonials":
         return <MetaCityTestimonials data={data.testimonials} />;
       default:

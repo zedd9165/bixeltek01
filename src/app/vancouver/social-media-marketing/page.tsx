@@ -248,7 +248,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
             />
@@ -272,7 +272,7 @@ export default function page() {
               steps={steps}
               cta={{
               text: 'Talk to a Social Media Expert',
-              href: 'mailto:zee@bixeltek.com',
+              href: 'mailto:hello@bixeltek.com',
             }}
             footerText="This proven strategy helps Vancouver businesses grow beyond vanity metrics — turning engagement into conversions, and followers into loyal customers."
 

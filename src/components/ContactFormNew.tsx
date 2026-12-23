@@ -97,8 +97,7 @@ export default function ContactFromNew() {
             !formData.phone ||
             !formData.company ||
             !formData.services ||
-            !formData.message ||
-            !formData.website
+            !formData.message
         ) {
 
             toast.error("Please fill in all required fields.")
@@ -108,7 +107,7 @@ export default function ContactFromNew() {
         }
 
         // Google Ads follow-up validation
-        if (formData.services === 'Google Ads and PPC') {
+        if (formData.services === 'Google Ads') {
             if (!formData.googleAdsStatus) {
                 toast.error("Please tell us if you are currently running Google Ads.");
                 return;
@@ -259,7 +258,7 @@ export default function ContactFromNew() {
                         />
                     </div>
                     <div className="w-full md:w-1/2">
-                        <label htmlFor="website" className="text-sm font-medium text-gray-700">Website <span className='text-red-600'>*</span></label>
+                        <label htmlFor="website" className="text-sm font-medium text-gray-700">Website <span className="text-gray-400 font-normal">(Optional)</span></label>
                         <input
                             type="text"
                             id="website"
@@ -332,17 +331,18 @@ export default function ContactFromNew() {
                     </button>
 
                     {isOpen && (
-                        <div className="absolute left-0 z-10 mt-2 w-full origin-top rounded-md bg-white border border-gray-300 shadow-lg ring-1 ring-black ring-opacity-5">
+                        <div className="absolute left-0 z-10 mt-2 max-h-60 overflow-y-auto w-full origin-top rounded-md bg-white border border-gray-300 shadow-lg ring-1 ring-black ring-opacity-5">
                             {[
-                                "Google Ads and PPC",
-                                "Search Engine Optimization",
+                                "Web & App Development",
+                                "Mobile App Development",
+                                "Ecommerce",
+                                "Google Ads",
+                                "SEO",
+                                "Meta Ads",
+                                "ERP/CRM Integrations",
+                                "Security & Server Management",
                                 "Social Media Management",
-                                "Web Design and Development",
-                                "E-commerce Solutions",
-                                "Content Marketing",
-                                "Graphic Designing and Branding",
                                 "Conversions, Analytics and Reporting",
-                                "Google Advertiser Verifications, GMB Verifications",
                                 "Other"
                             ].map((option) => (
                                 <div
@@ -360,7 +360,7 @@ export default function ContactFromNew() {
                     )}
                 </div>
                 {/* Conditional Inputs Based on Selected Service */}
-                {formData.services === 'Web Design and Development' && (
+                {formData.services === 'Web & App Development' && (
                     <>
 
                         <div className="w-full">
@@ -438,7 +438,7 @@ export default function ContactFromNew() {
                 )}
 
                 {/* Google Ads follow-up: running status + current spend */}
-                {formData.services === 'Google Ads and PPC' && (
+                {formData.services === 'Google Ads' && (
                     <div className="w-full space-y-4">
                         <div>
                             <label className="text-sm font-medium text-gray-700">
@@ -490,14 +490,20 @@ export default function ContactFromNew() {
 
 
                 {/* Message box */}
-                <textarea
-                    name="message"
-                    rows={5}
-                    value={formData.message}
-                    onChange={handleInputChange}
-                    placeholder="What are your current marketing challenges?"
-                    className="w-full p-3 border border-gray-300 bg-white text-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#670ef7]"
-                ></textarea>
+                <div>
+                    <label htmlFor="message" className="text-sm font-medium text-gray-700">
+                        Project Description / Message<span className='text-red-600'>*</span>
+                    </label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows={5}
+                        value={formData.message}
+                        onChange={handleInputChange}
+                        placeholder="Tell us about your project, goals, or challenges..."
+                        className="w-full mt-2 p-3 border border-gray-300 bg-white text-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#670ef7]"
+                    ></textarea>
+                </div>
 
                 {/* Submit Button */}
                 <button
@@ -508,7 +514,13 @@ export default function ContactFromNew() {
                 </button>
                 <p className='text-black text-xs text-center'>In a hurry? Give us a call now at <Link href={'tel:+919100032301'}><span className='text-purple-500 font-bold'>+91-9100032301</span></Link></p>
             </form>
-            <p className='text-black text-center mt-5 text-xs' >By submitting the form above, you consent to receive informational SMS and SMS-based appointment reminders from Bixeltek at the phone number provided. Msg & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP. Reply HELP for help. <Link href={'privacy-policy'}><span className='underline underline-offset-2'>Privacy Policy & Terms.</span></Link> </p>
+            <p className='text-gray-600 text-center mt-5 text-xs'>
+                By submitting this form, you agree that Bixeltek may contact you via email or phone regarding your project enquiry, in accordance with our{' '}
+                <Link href="/privacy-policy" className="underline underline-offset-2 text-gray-800 hover:text-[#670ef7]">
+                    Privacy Policy
+                </Link>
+                .
+            </p>
         </div>
 
     )

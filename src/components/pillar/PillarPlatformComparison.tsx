@@ -1,10 +1,12 @@
 import React from "react";
+import Link from "next/link";
 import Eyebrow from "./Eyebrow";
 
 export interface PlatformComparisonRow {
   need: string;
   platform: string;
   reason: string;
+  href?: string;
 }
 
 export interface PillarPlatformComparisonProps {
@@ -70,9 +72,18 @@ export default function PillarPlatformComparison({
 
                   {/* Platform */}
                   <td className="py-5 px-6 lg:px-8 align-middle">
-                    <span className="inline-flex items-center gap-1.5 rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-[#1B3BD9] ring-1 ring-inset ring-blue-600/10">
-                      {row.platform}
-                    </span>
+                    {row.href ? (
+                      <Link
+                        href={row.href}
+                        className="inline-flex items-center gap-1.5 rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-[#1B3BD9] ring-1 ring-inset ring-blue-600/10 transition-colors hover:bg-blue-100"
+                      >
+                        {row.platform}
+                      </Link>
+                    ) : (
+                      <span className="inline-flex items-center gap-1.5 rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-[#1B3BD9] ring-1 ring-inset ring-blue-600/10">
+                        {row.platform}
+                      </span>
+                    )}
                   </td>
 
                   {/* Reason */}

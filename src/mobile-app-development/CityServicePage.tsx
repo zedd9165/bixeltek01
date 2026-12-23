@@ -71,7 +71,8 @@ export default function CityServicePage({ data, template = DEFAULT_TEMPLATE, onB
   }
 
   const isSaudi = data.service.country === 'SA'
-  const greenSections = new Set<SectionKey>(['hero', 'why', 'launch'])
+  const isCanada = data.service.country === 'CA'
+  const themedSections = new Set<SectionKey>(['hero', 'why', 'launch'])
 
   return (
     <PageCtx.Provider value={ctx}>
@@ -80,7 +81,8 @@ export default function CityServicePage({ data, template = DEFAULT_TEMPLATE, onB
         {t.order.map((k) => (
           <div
             key={k}
-            data-sa-green={isSaudi && greenSections.has(k) ? 'true' : undefined}
+            data-sa-green={isSaudi && themedSections.has(k) ? 'true' : undefined}
+            data-ca-red={isCanada && themedSections.has(k) ? 'true' : undefined}
           >
             {render(k)}
           </div>

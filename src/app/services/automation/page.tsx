@@ -49,7 +49,7 @@ import {
 import AutomationSystemsSection from "@/components/services/automation/AutomationSystemsSection";
 
 // Global Layout & Trust Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

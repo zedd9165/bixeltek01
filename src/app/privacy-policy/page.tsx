@@ -1,5 +1,13 @@
-// app/privacy-policy/page.tsx (for Next.js App Router)
-// or pages/privacy-policy.tsx (for Pages Router)
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy | Bixeltek",
+  description:
+    "Read Bixeltek's Privacy Policy to learn how we collect, use, share, and protect your personal information.",
+  alternates: {
+    canonical: "https://bixeltek.com/privacy-policy",
+  },
+};
 
 export default function PrivacyPolicy() {
   return (
@@ -65,7 +73,7 @@ export default function PrivacyPolicy() {
             <li>Sponsors</li>
             <li>Marketing agencies</li>
             <li>Analytics</li>
-            <li>Data collection & process</li>
+            <li>Data collection and processing</li>
           </ul>
           <p>
             We require such third parties to use the personal information only
@@ -117,7 +125,10 @@ export default function PrivacyPolicy() {
           </ul>
           <p>
             You can exercise these rights by writing to us at{" "}
-            <span className="underline">privacy@bixeltek.com</span>. We may need
+            <a href="mailto:privacy@bixeltek.com" className="underline hover:text-blue-600">
+              privacy@bixeltek.com
+            </a>
+            . We may need
             to verify your identity before fulfilling such requests.
           </p>
 

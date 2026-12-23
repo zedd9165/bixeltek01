@@ -205,7 +205,7 @@ export const automateHero: AutomateHeroData = {
     "AUTOMATE · CRM · INTEGRATIONS · WORKFLOWS · AI",
 
   h1:
-    "Connect the Work Behind Your Business So Fewer Opportunities Get Lost",
+    "Business Automation Services: CRM, WhatsApp and AI Workflows",
 
   p1:
     "Your website, advertising, CRM, WhatsApp, ecommerce store and internal tools all create information. The problem starts when that information has to be copied, chased, checked or moved manually between people and systems.",
@@ -236,7 +236,7 @@ export const automateHero: AutomateHeroData = {
 
 export const automateOverview: AutomateOverviewData = {
   eyebrow:
-    "THE AUTOMATION LAYER",
+    "WHAT BUSINESS AUTOMATION MEANS",
 
   h2:
     "Automation Should Connect the Work, Not Just Add More Tools",
@@ -262,18 +262,18 @@ export const automateCapabilities: AutomateCapability[] = [
   {
     number: "01",
 
-    label: "CRM",
+    label: "CRM & WORKFLOWS",
 
     title:
-      "CRM Integration & Sales Workflows",
+      "CRM and Workflow Automation",
 
     description:
-      "Connect your CRM with the systems that create, qualify and move opportunities so customer information and next steps do not depend on manual updates.",
+      "Connect Frappe CRM, HubSpot, or Zoho with your website forms and ad campaigns so new leads, pipeline stages, and follow-up tasks update automatically.",
 
     items: [
-      "CRM integration",
+      "Frappe CRM, HubSpot & Zoho setup",
       "Lead creation and enrichment",
-      "Pipeline automation",
+      "Pipeline stage automation",
       "Task and ownership assignment",
       "Lead status workflows",
       "Sales notifications and follow-ups",
@@ -281,13 +281,13 @@ export const automateCapabilities: AutomateCapability[] = [
 
     links: [
       {
-        label: "Workflow & CRM Automation",
+        label: "CRM & Workflow Automation",
         href: "/services/automation",
       },
     ],
 
     ctaText:
-      "Explore Workflow Automation",
+      "CRM & Workflow Automation",
 
     ctaHref:
       "/services/automation",
@@ -296,65 +296,65 @@ export const automateCapabilities: AutomateCapability[] = [
   {
     number: "02",
 
-    label: "INTEGRATIONS",
+    label: "ERP & INTEGRATIONS",
 
     title:
-      "Connect the Tools Your Business Already Uses",
+      "ERP and System Integrations",
 
     description:
-      "Move important information between platforms through APIs, webhooks and integration tools instead of making your team repeatedly transfer the same data.",
+      "Connect ERPNext, SAP, Oracle NetSuite, and internal tools via APIs, webhooks, n8n, and Zapier so your team never transfers the same data twice.",
 
     items: [
-      "API integrations",
-      "Webhooks",
-      "Data synchronization",
+      "ERPNext, SAP & API integrations",
+      "n8n & Zapier workflows",
+      "Webhook event routing",
+      "Bi-directional data sync",
       "Third-party platform connections",
-      "n8n workflows",
-      "Zapier integrations",
+      "Custom middleware endpoints",
     ],
 
     links: [
       {
-        label: "Explore Automation Services",
-        href: "/services/automation",
+        label: "ERP & CRM Integrations",
+        href: "/services/erp-crm-integrations",
       },
     ],
 
     ctaText:
-      "Map My Integrations",
+      "ERP & CRM Integrations",
 
     ctaHref:
-      "/services/automation",
+      "/services/erp-crm-integrations",
   },
   {
     number: "03",
 
-    label: "CUSTOMER COMMUNICATION",
+    label: "WHATSAPP",
 
     title:
-      "WhatsApp, Email & Notification Workflows",
+      "WhatsApp Automation",
 
     description:
-      "Automate useful customer communications around real business events while keeping the right points for human conversations and decisions.",
+      "Connect WhatsApp Business API and Twilio to real business events—sending instant lead acknowledgements, appointment reminders, and order updates while routing replies to your team.",
 
     items: [
-      "WhatsApp integrations",
-      "Email workflows",
-      "Lead acknowledgements",
-      "Appointment reminders",
+      "WhatsApp Business API & Twilio",
+      "Instant lead acknowledgements",
+      "Appointment & booking reminders",
       "Order and status notifications",
-      "Internal alerts",
+      "Consent-tracked broadcasts",
+      "Agent handoff & internal alerts",
     ],
 
     links: [
       {
-        label: "WhatsApp Marketing & Automation",
+        label: "WhatsApp Automation",
         href: "/services/automation/whatsapp-marketing",
       },
     ],
 
     ctaText:
-      "Explore WhatsApp Marketing",
+      "Explore WhatsApp Automation",
 
     ctaHref:
       "/services/automation/whatsapp-marketing",
@@ -363,60 +363,26 @@ export const automateCapabilities: AutomateCapability[] = [
   {
     number: "04",
 
-    label: "ECOMMERCE",
+    label: "AI AUTOMATION",
 
     title:
-      "Automate What Happens Around Orders",
+      "AI Automation",
 
     description:
-      "Connect ecommerce events with fulfilment, customer communication, internal operations and reporting so important order activity moves without unnecessary manual coordination.",
+      "Apply AI to practical, repeatable tasks—lead qualification, enquiry classification, document extraction, and internal knowledge workflows—with human review built in.",
 
     items: [
-      "Order workflows",
-      "Customer notifications",
-      "Inventory and data synchronization",
-      "Fulfilment workflows",
-      "Abandoned-cart processes",
-      "Operational reporting",
-    ],
-
-    links: [
-      {
-        label: "Ecommerce Development Services",
-        href: "/services/ecommerce-development",
-      },
-    ],
-
-    ctaText:
-      "Explore Ecommerce Development",
-
-    ctaHref:
-      "/services/ecommerce-development",
-  },
-
-  {
-    number: "05",
-
-    label: "AI WORKFLOWS",
-
-    title:
-      "Use AI Where It Actually Helps",
-
-    description:
-      "Apply AI to practical, repeatable tasks where it can reduce manual work or improve information handling without turning the entire business process into an experiment.",
-
-    items: [
-      "AI-assisted content workflows",
-      "Information extraction",
       "Lead and enquiry classification",
-      "Internal knowledge workflows",
+      "Information & invoice extraction",
+      "AI-assisted content workflows",
+      "Internal knowledge assistants",
       "AI-assisted reporting",
       "Human review and approval flows",
     ],
 
     links: [
       {
-        label: "AI Automation Services",
+        label: "AI Automation",
         href: "/services/automation/ai-automation",
       },
     ],
@@ -429,23 +395,57 @@ export const automateCapabilities: AutomateCapability[] = [
   },
 
   {
+    number: "05",
+
+    label: "ECOMMERCE",
+
+    title:
+      "Ecommerce Order Automation",
+
+    description:
+      "Connect Shopify, WooCommerce, or Medusa order events with fulfilment, ERP inventory sync, payment webhooks, and customer notifications without manual coordination.",
+
+    items: [
+      "Order-to-ERP synchronization",
+      "Customer WhatsApp & email updates",
+      "Inventory & stock level alerts",
+      "Fulfilment & shipping webhooks",
+      "Abandoned-cart recovery flows",
+      "Operational order reporting",
+    ],
+
+    links: [
+      {
+        label: "Ecommerce Development",
+        href: "/services/ecommerce-development",
+      },
+    ],
+
+    ctaText:
+      "Explore Ecommerce Development",
+
+    ctaHref:
+      "/services/ecommerce-development",
+  },
+
+  {
     number: "06",
 
     label: "REPORTING",
 
     title:
-      "Reporting & Operational Visibility",
+      "Reporting Dashboards",
 
     description:
-      "Bring information from relevant systems into clearer reporting workflows so teams can see what is happening without manually collecting data from multiple tools.",
+      "Pull lead, ad spend, CRM pipeline, and revenue data into automated reporting dashboards so teams see what is working without manual spreadsheets.",
 
     items: [
-      "Reporting dashboards",
-      "Data aggregation",
-      "Lead and pipeline reporting",
-      "Marketing performance data",
-      "Operational metrics",
-      "Automated reporting workflows",
+      "Executive reporting dashboards",
+      "Google & Meta Ads data sync",
+      "Lead and pipeline attribution",
+      "Automated weekly summaries",
+      "Operational SLA metrics",
+      "Cross-system data aggregation",
     ],
 
     links: [],
@@ -476,63 +476,112 @@ export const automateSelectedWork: AutomateCaseStudy[] = [
 
 export const automateConnectedSystems = {
   eyebrow:
-    "THE SYSTEMS WE CONNECT",
+    "SYSTEMS WE CONNECT",
 
   h2:
-    "Your Business Does Not Run Inside One Tool",
+    "Systems We Connect",
 
   intro:
-    "Automation becomes useful when the systems involved in the customer and operational journey can exchange the right information at the right time.",
+    "We connect the CRMs, ERPs, messaging APIs, ad platforms, and automation engines your business already relies on—without forcing you to replace working software.",
 
   points: [
     {
       title:
-        "Marketing & Lead Sources",
+        "Frappe CRM, HubSpot & Zoho",
 
       description:
-        "Connect Google Ads, Meta Ads, website forms, landing pages and other enquiry sources so new opportunities can move into the right workflow automatically.",
+        "Sync leads, deal stages, call logs, and owner assignments across Frappe CRM, HubSpot, Zoho CRM, and custom sales pipelines.",
     },
 
     {
       title:
-        "CRM & Sales Systems",
+        "ERPNext, SAP & Oracle NetSuite",
 
       description:
-        "Synchronize customer information, pipeline stages, tasks, ownership and follow-up actions so sales teams have a clearer view of what needs to happen next.",
+        "Connect invoices, stock levels, purchase orders, and customer records between your storefront or portal and ERPNext, SAP, or NetSuite.",
     },
 
     {
       title:
-        "WhatsApp & Communication",
+        "WhatsApp Business API & Twilio",
 
       description:
-        "Connect approved WhatsApp and communication workflows to meaningful customer events such as enquiries, reminders, updates and follow-ups.",
+        "Automate instant lead replies, OTPs, appointment reminders, and order updates through WhatsApp Business API and Twilio.",
     },
 
     {
       title:
-        "Ecommerce & Commerce Systems",
+        "n8n, Zapier & Custom Webhooks",
 
       description:
-        "Connect orders, customers, products and operational events with communication, reporting and downstream business workflows.",
+        "Orchestrate reliable multi-step workflows using self-hosted n8n, Zapier, REST APIs, and custom webhook listeners.",
     },
 
     {
       title:
-        "Business & Internal Tools",
+        "Google Ads, Meta Ads & Forms",
 
       description:
-        "Connect spreadsheets, internal applications, dashboards and operational tools where information currently has to be moved or updated manually.",
+        "Capture leads from Google Ads, Meta Lead Forms, and website forms in real time with source attribution preserved.",
     },
 
     {
       title:
-        "APIs, n8n & Integration Platforms",
+        "Shopify, WooCommerce & Gateways",
 
       description:
-        "Use APIs, webhooks, n8n, Zapier and other appropriate integration methods to connect systems without forcing unnecessary platform changes.",
+        "Connect orders and payment events from Shopify, WooCommerce, Stripe, Razorpay, mada, and Tabby straight into fulfilment and accounting.",
     },
   ] as AutomateSystemPoint[],
+};
+
+export const automateExampleWorkflows = {
+  workflows: [
+    {
+      tag: "INTERNAL PROOF · SALESGRID",
+      title: "Bixeltek's Own SalesGrid Lead & CRM Setup",
+      before:
+        "Enquiries from website forms, WhatsApp, and ad campaigns arrived in separate inboxes and had to be logged manually into spreadsheets.",
+      after:
+        "Our internal SalesGrid workflow captures every enquiry, enriches company details, assigns an owner in our CRM, and sends an instant acknowledgement.",
+      outcome: "Zero missed enquiries and sub-60-second lead routing across regions",
+    },
+    {
+      tag: "ADS → WHATSAPP → CRM",
+      title: "Google & Meta Ads Lead Follow-Up",
+      before:
+        "Ad leads waited hours for a manual callback, causing high drop-off before the sales team ever reached them.",
+      after:
+        "An n8n webhook triggers a WhatsApp Business API greeting within seconds, creates a HubSpot/Zoho deal, and alerts the assigned rep.",
+      outcome: "Faster first response (< 60s) and 4–6 hours saved per week per rep",
+    },
+    {
+      tag: "ECOMMERCE → ERPNEXT",
+      title: "Order-to-ERP & Customer Notification Sync",
+      before:
+        "Staff manually copied paid Shopify/WooCommerce orders into ERPNext and sent tracking updates one by one.",
+      after:
+        "Paid order webhooks create the sales invoice in ERPNext, update inventory, and trigger automated WhatsApp dispatch updates via Twilio.",
+      outcome: "Eliminates manual order entry and cuts fulfilment handoff delays",
+    },
+  ],
+  reliability: [
+    {
+      title: "Client-Owned Credentials & Security",
+      description:
+        "All API keys, OAuth tokens, and self-hosted n8n or cloud accounts are stored in your own environment under your credentials—never locked behind proprietary agency accounts.",
+    },
+    {
+      title: "Failure Handling & Error Alerts",
+      description:
+        "Every workflow includes retry queues, dead-letter logging, and instant Slack/email alerts if an external API times out or returns malformed data.",
+    },
+    {
+      title: "Clear Pricing & Ongoing Monitoring",
+      description:
+        "Fixed-scope pricing for initial workflow builds and integrations, with optional monthly monitoring retainers for error checks, API version updates, and new workflow additions.",
+    },
+  ],
 };
 
 
@@ -757,10 +806,10 @@ export const automateEngagementOptions: AutomateEngagementOption[] = [
 export const automateWhyChoose: AutomateWhyChoosePoint[] = [
   {
     title:
-      "5+ Years Architecting Workflows for 30+ Businesses",
+      "100+ Businesses & Practices Scaled Since 2021",
 
     description:
-      "Half a decade of practical systems integration, API connectivity, and marketing operations streamlining mission-critical workflows for 30+ growing companies.",
+      "Practical systems integration, API connectivity, and marketing operations streamlining mission-critical workflows for 100+ growing businesses and practices.",
   },
 
   {
@@ -840,16 +889,16 @@ export const automateRelatedServices: AutomateRelatedService[] = [
 
   {
     title:
-      "Go Deeper Into Business Automation",
+      "Connect ERP, CRM & Custom APIs",
 
     description:
-      "Explore our dedicated automation service for workflow mapping, CRM automation, integrations, lead routing and practical process automation.",
+      "Explore our dedicated ERP, CRM, and API integration service for connecting ERPNext, SAP, Oracle NetSuite, HubSpot, and custom internal systems.",
 
     href:
-      "/services/automation",
+      "/services/erp-crm-integrations",
 
     ctaText:
-      "Explore Automation Services",
+      "Explore ERP & CRM Integrations",
   },
 ];
 

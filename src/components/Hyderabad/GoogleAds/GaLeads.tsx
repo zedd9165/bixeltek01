@@ -17,8 +17,8 @@ const GaLeads = ()=>{
                     <div className="w-full py-10 flex justify-center">
                         <HoverDevCards />
                     </div>
-                    <Link href='#'>
-                        <p className='font-semibold text-lg text-center group'>Read Our Case-Studies (Coming Soon) <i className="fa fa-arrow-right ml-1 rotate-[-45deg] group-hover:rotate-[0deg] transition-all" aria-hidden="true"></i></p>
+                    <Link href='/case-studies'>
+                        <p className='font-semibold text-lg text-center group'>Read Our Case Studies <i className="fa fa-arrow-right ml-1 rotate-[-45deg] group-hover:rotate-[0deg] transition-all" aria-hidden="true"></i></p>
                     </Link>
                 </div>
             </section>

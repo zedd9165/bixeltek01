@@ -40,7 +40,7 @@ const data: PageData = {
   },
   breadcrumb: [
     { label: 'Home', href: '/' },
-    { label: 'Hyderabad', href: '/hyderabad' },
+    { label: 'Hyderabad', href: '/india/hyderabad' },
     { label: 'Mobile App Development', href: '/india/hyderabad/mobile-app-development' },
   ],
 
@@ -285,7 +285,7 @@ const data: PageData = {
       heading: 'Businesses we serve across',
       city: 'Hyderabad',
       areas: ['Hitech City', 'Gachibowli', 'Banjara Hills', 'Kukatpally', 'Secunderabad'],
-      link: { label: 'our Hyderabad services', href: '/hyderabad' },
+      link: { label: 'our Hyderabad services', href: '/india/hyderabad' },
       mapImage: hyderabadMapImg.src,
     },
     cta: { label: 'Book a Discovery Call', kind: 'book', source: 'why-pillars' },
@@ -359,16 +359,22 @@ const data: PageData = {
     intro: 'Mobile apps rarely work alone. These services cover the web applications, website, search, advertising and automation around your app.',
     cards: [
       {
-        title: 'Web Application Development',
-        description: 'Browser-based dashboards, customer portals, and admin panels connected to your mobile app.',
-        linkText: 'Explore Web Application Development',
-        destination: '/services/custom-app-development/web-applications',
-      },
-      {
-        title: 'Web Design in Hyderabad',
+        title: 'Web Design & Development in Hyderabad',
         description: 'A high-converting website that explains and promotes your app to turn visitors into users.',
         linkText: 'Explore Web Design in Hyderabad',
         destination: '/web-design-services-hyderabad',
+      },
+      {
+        title: 'Google Ads Management in Hyderabad',
+        description: 'Capture high-intent search demand and drive qualified app installs or enquiries.',
+        linkText: 'Explore Google Ads in Hyderabad',
+        destination: '/google-ads-agency-hyderabad',
+      },
+      {
+        title: 'Meta Ads Management in Hyderabad',
+        description: 'Paid social campaigns on Facebook and Instagram to introduce your app and scale user acquisition.',
+        linkText: 'Explore Meta Ads in Hyderabad',
+        destination: '/india/hyderabad/meta-ads',
       },
       {
         title: 'SEO Services in Hyderabad',
@@ -377,22 +383,10 @@ const data: PageData = {
         destination: '/seo-agency-hyderabad',
       },
       {
-        title: 'Google Ads Management',
-        description: 'Capture high-intent search demand and drive qualified app installs or enquiries.',
-        linkText: 'Explore Google Ads Management',
-        destination: '/services/google-ads',
-      },
-      {
-        title: 'Meta Ads Management',
-        description: 'Paid social campaigns on Facebook and Instagram to introduce your app and scale user acquisition.',
-        linkText: 'Explore Meta Ads Management',
-        destination: '/services/meta-ads',
-      },
-      {
-        title: 'CRM & Workflow Automation',
-        description: 'Automated follow-up, lead routing, and connected workflows after an in-app enquiry.',
-        linkText: 'Explore CRM & Workflow Automation',
-        destination: '/services/automation',
+        title: 'Ecommerce Development in Hyderabad',
+        description: 'Connect your mobile shopping experience with a fast storefront, catalogue, and checkout.',
+        linkText: 'Explore Ecommerce in Hyderabad',
+        destination: '/india/hyderabad/ecommerce-development',
       },
     ],
   },

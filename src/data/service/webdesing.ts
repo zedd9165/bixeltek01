@@ -163,13 +163,13 @@ export const webDesignNavigationData = {
 export const webDesignHeroData = {
   eyebrow: "WEB DESIGN · DEVELOPMENT · DIGITAL GROWTH",
 
-  h1: "Build a Website People Can Find, Trust & Choose",
+  h1: "Web Design and Development Services for Growing Businesses",
 
   p1:
-    "Your website is often the first serious interaction someone has with your business. We design and develop websites that make it easier for the right people to understand what you offer, trust your business and take the next step.",
+    "Your website is often the first serious interaction someone has with your business. Since 2021, we have built 230+ websites that make it easier for the right people to understand what you offer, trust your business, and take the next step.",
 
   p2:
-    "From service businesses and growing companies to ecommerce brands and custom digital platforms, we combine strategy, UX, design, development and conversion thinking around the way your business actually needs to work.",
+    "We combine strategy, UX, visual design, and modern development around the way your business actually works—delivering five-page custom-coded sites in 14 days, WordPress sites in 21+ days, and full ecommerce builds in 45 days.",
         primaryButtonText: "Talk to An Expert",
         primaryButtonHref: "#website-project",
 
@@ -180,9 +180,9 @@ export const webDesignHeroData = {
     "Starting from scratch? Rebuilding an existing website? We can assess what you have before recommending what should change.",
 
   trustStrip: [
-    "Websites for Growing Businesses",
-    "Strategy · Design · Development",
-    "Built for SEO, Conversion & Growth",
+    "230+ Websites Built Since 2021",
+    "14-Day Custom Sites · 21+ Days WordPress",
+    "SSL · 30-Day Bug Fixes · Full Ownership",
   ],
 };
 
@@ -264,42 +264,42 @@ h2: "A Website Can Look Good and Still Fail to Drive Business",
   cards: [
     {
       title: "Visitors Do Not Understand What You Actually Do",
-
+      badgeText: "Unclear Positioning",
       description:
         "A website can contain all the right information and still communicate poorly. We look at the positioning, page hierarchy and messaging to make the value of the business easier to understand without forcing visitors to work it out themselves.",
     },
 
     {
       title: "The Website Gets Traffic but Not Enough Enquiries",
-
+      badgeText: "Conversion Friction",
       description:
         "Traffic alone does not make a website commercially useful. We examine the journey from landing page to action, including calls to action, forms, trust signals, mobile usability and the information people need before they are ready to contact you.",
     },
 
     {
       title: "Every Service Is Fighting for the Same Page",
-
+      badgeText: "Navigation & Structure",
       description:
         "Businesses often grow faster than their website structure. New services, locations and offers get added until navigation becomes confusing. We organise content around how customers actually look for and evaluate those services.",
     },
 
     {
       title: "The Website Was Built Without the Next Stage in Mind",
-
+      badgeText: "Scalability Limit",
       description:
         "A site may work today but become difficult to expand when new pages, integrations, campaigns or ecommerce requirements appear. We consider the underlying structure so future changes do not always require starting again.",
     },
 
     {
       title: "The Design Looks Modern but Does Not Feel Like the Business",
-
+      badgeText: "Brand Disconnect",
       description:
         "A collection of visual trends is not a brand experience. We use design to communicate the positioning, credibility and personality of the business while keeping the interface clear enough for people to navigate and act.",
     },
 
     {
       title: "Nobody Knows What Should Actually Be Rebuilt",
-
+      badgeText: "Audit & Scope",
       description:
         "A slow or outdated website does not always need a complete rebuild. We assess the existing site first and separate problems that can be improved from problems that require a new structure, design or technical foundation.",
     },
@@ -870,7 +870,7 @@ export const webBusinessMarketsData = {
       ],
       image: dentalImg,
       imageAlt: "Dental practice website shown on a laptop",
-      link: "#website-project",
+      link: "/industries/dental-practices",
       linkText: "Healthcare Web Design →",
     },
     {
@@ -885,7 +885,7 @@ export const webBusinessMarketsData = {
       ],
       image: roofingImg,
       imageAlt: "Roofing and home contractor website design",
-      link: "#website-project",
+      link: "/industries/hvac",
       linkText: "Contractor Web Design →",
     },
     {
@@ -900,7 +900,7 @@ export const webBusinessMarketsData = {
       ],
       image: localImg,
       imageAlt: "Local business website with service area pages",
-      link: "#website-project",
+      link: "/local-seo",
       linkText: "Local Services Web Design →",
     },
     {
@@ -915,7 +915,7 @@ export const webBusinessMarketsData = {
       ],
       image: realEstateImg,
       imageAlt: "Real estate and property development website design",
-      link: "#website-project",
+      link: "/industries/real-estate",
       linkText: "Real Estate Web Design →",
     },
     {
@@ -930,7 +930,7 @@ export const webBusinessMarketsData = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce storefront with product collections",
-      link: "#website-project",
+      link: "/services/ecommerce-development",
       linkText: "Ecommerce Web Design →",
     },
     {
@@ -945,7 +945,7 @@ export const webBusinessMarketsData = {
       ],
       image: corporateLegalImg,
       imageAlt: "Professional services team reviewing a case study",
-      link: "#website-project",
+      link: "/industries/legal",
       linkText: "Corporate & Legal Web Design →",
     },
     {
@@ -960,7 +960,7 @@ export const webBusinessMarketsData = {
       ],
       image: technologyImg,
       imageAlt: "Technology product dashboard and website",
-      link: "#website-project",
+      link: "/industries/technology-saas",
       linkText: "Tech & SaaS Web Design →",
     },
     {
@@ -975,7 +975,7 @@ export const webBusinessMarketsData = {
       ],
       image: carImg,
       imageAlt: "Automotive dealership and detailer website UX",
-      link: "#website-project",
+      link: "/industries/automotive",
       linkText: "Automotive Web Design →",
     },
     {
@@ -990,8 +990,8 @@ export const webBusinessMarketsData = {
       ],
       image: schoolImg,
       imageAlt: "Education academy and school website platform",
-      link: "#website-project",
-      linkText: "Education Web Design →",
+      link: "/industries",
+      linkText: "Explore All Industries →",
     },
   ],
 };
@@ -1311,7 +1311,7 @@ export const webDesignFinalOfferData = {
    ========================================================= */
 
 export const webDesignOverviewData = {
-  eyebrow: "WHAT WEB DESIGN & DEVELOPMENT?",
+  eyebrow: "WHAT IS WEB DESIGN & DEVELOPMENT?",
   h2: "Engineering High-Performance Digital Experiences That Turn Visitors Into Pipeline",
   intro:
     "A commercial website is not an online business card or a cosmetic brochure. It is an active conversion engine designed to articulate your positioning, rank for high-intent search queries, and guide prospective clients seamlessly toward booking or purchasing.",

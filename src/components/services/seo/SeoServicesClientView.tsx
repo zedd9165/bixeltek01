@@ -19,7 +19,7 @@ import {
   ServiceFAQ,
   ServiceFinalCTA,
 } from "@/components/services/common";
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

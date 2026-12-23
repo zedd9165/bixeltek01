@@ -2,7 +2,6 @@ import type { IndustryPageData } from '@/types/industry';
 
 import { medicalClinicsPage, medicalClinicsPageV2, medicalClinicsV2Data } from './medical-clinics';
 import { physiotherapyClinicsPage, physiotherapyClinicsPageV2, physiotherapyClinicsV2Data } from './physiotherapy-clinic';
-import { aestheticClinicsPage, aestheticClinicsPageV2, aestheticClinicsV2Data } from './aesthetic-clinics';
 import { pharmaHealthcarePage, pharmaHealthcarePageV2, pharmaHealthcareV2Data } from './pharma-healthcare';
 import { roofingPage, roofingPageV2, roofingV2Data } from './roofing';
 import { cleaningPage, cleaningPageV2, cleaningV2Data } from './cleaning';
@@ -36,9 +35,6 @@ export {
   physiotherapyClinicsPage,
   physiotherapyClinicsPageV2,
   physiotherapyClinicsV2Data,
-  aestheticClinicsPage,
-  aestheticClinicsPageV2,
-  aestheticClinicsV2Data,
   pharmaHealthcarePage,
   pharmaHealthcarePageV2,
   pharmaHealthcareV2Data,
@@ -120,7 +116,6 @@ export {
 export const canonicalIndustryPages: Record<string, IndustryPageData> = {
   'medical-clinics': medicalClinicsPage,
   'physiotherapy-clinics': physiotherapyClinicsPage,
-  'aesthetic-clinics': aestheticClinicsPage,
   'pharma-healthcare': pharmaHealthcarePage,
   'roofing': roofingPage,
   'cleaning-services': cleaningPage,
@@ -156,9 +151,6 @@ export const industryPages: Record<string, IndustryPageData> = {
   ...canonicalIndustryPages,
   'physiotherapy': physiotherapyClinicsPage,
   'physiotherapy-clinic': physiotherapyClinicsPage,
-  'aesthetic-clinic': aestheticClinicsPage,
-  'aesthetics': aestheticClinicsPage,
-  'medical-aesthetics': aestheticClinicsPage,
   'pharma': pharmaHealthcarePage,
   'healthcare': pharmaHealthcarePage,
   'pharmaceuticals': pharmaHealthcarePage,

@@ -13,7 +13,7 @@ export const Bento = () => {
                 <div className="flex flex-col justify-start items-start">
                     <p className="px-4 py-1 text-sm w-fit border rounded-lg">Our Services</p>
                     <h2 className="mt-4 max-w-lg text-balance text-start text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-                        What we do?
+                        What We Do
                     </h2>
                     <p className='mt-2'>We craft data-driven, conversion-focused digital strategies that drive measurable results.</p>
                 </div>
@@ -32,8 +32,8 @@ export const Bento = () => {
                                 <p className="mt-2 max-w-lg text-sm/6 text-gray-200 max-lg:text-center">
                                     Our team of experts understands the importance of Social Media Marketing. We can help you build your brand using various social media platforms.
                                 </p>
-                                <Link href={'/social-media-marketing-agency-hyderabad'}>
-                                <p className='text-white mt-4 '>Learn More <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
+                                <Link href={'/services/meta-ads'}>
+                                <p className='text-white mt-4 '>Explore Meta Ads &amp; Social Media <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
                                 </Link>
                             </div>
                             <div className="relative min-h-[30rem] w-full grow overflow-y-hidden [container-type:inline-size] max-lg:mx-auto max-lg:max-w-sm">
@@ -57,8 +57,8 @@ export const Bento = () => {
                                 <p className="mt-2 max-w-lg text-sm/6 text-gray-200 max-lg:text-center">
                                     Boost your visibility with keyword optimization and on-page strategies for better search rankings.
                                 </p>
-                                <Link href={'/seo-agency-hyderabad'}>
-                                <p className='text-white mt-4 '>Learn More <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
+                                <Link href={'/services/seo-services'}>
+                                <p className='text-white mt-4 '>Explore SEO Services <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
                                 </Link>
                             </div>
                             <div className="flex flex-1 items-center justify-center px-8 max-lg:pb-12 max-lg:pt-10 sm:px-10 lg:pb-2">
@@ -80,8 +80,8 @@ export const Bento = () => {
                                 <p className="mt-2 max-w-lg text-sm/6 text-gray-200 max-lg:text-center">
                                     With researched search and performance campaigns, we ensure qualified customers find your business when they are ready to act.
                                 </p>
-                                <Link href={'/google-ads-agency-hyderabad'}>
-                                <p className='text-white mt-4 '>Learn More <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
+                                <Link href={'/services/google-ads'}>
+                                <p className='text-white mt-4 '>Explore Google Ads Management <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
                                 </Link>
                             </div>
                             <div className="flex flex-1 items-center [container-type:inline-size] max-lg:py-6 lg:pb-2">
@@ -104,20 +104,12 @@ export const Bento = () => {
                                 <p className="mt-2 max-w-lg text-sm/6 text-gray-200 max-lg:text-center">
                                     Our web design team has ample years of experience in the core areas of design to build a website that you need.
                                 </p>
-                                <Link href={'/web-design-services-hyderabad'}>
-                                <p className='text-white mt-4 '>Learn More <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
+                                <Link href={'/services/web-design'}>
+                                <p className='text-white mt-4 '>Explore Web Design &amp; Development <MdKeyboardArrowRight className=' inline mb-[2px] text-lg' /></p>
                                 </Link>
                             </div>
                             <div className="relative min-h-[30rem] w-full grow">
                                 <div className="absolute bottom-0 left-10 top-10 right-0 overflow-hidden rounded-tl-xl bg-gray-900 shadow-2xl">
-                                    <div className="flex bg-gray-800/40 ring-1 ring-white/5">
-                                        <div className="-mb-px flex text-sm font-medium text-gray-400">
-                                            <div className="border-b border-r border-b-white/20 border-r-white/10 bg-white/5 px-4 py-2 text-white">
-                                                src/app/page.tsx
-                                            </div>
-                                            <div className="border-r border-gray-600/10 px-4 py-2">types/index.ts</div>
-                                        </div>
-                                    </div>
                                     <div className="relative h-full w-full overflow-x-auto">
                                         <div className="absolute inset-0 h-full w-[250%]  transform">
                                             <Image

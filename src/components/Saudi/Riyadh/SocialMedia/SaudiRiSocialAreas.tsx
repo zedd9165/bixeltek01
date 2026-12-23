@@ -25,7 +25,7 @@ export default function SaudiRiAreasWeServe() {
             <span className="text-blue-500 font-semibold">Bixeltek</span>{" "}
             advantage.
           </p>
-          <a href="mailto:zee@bixeltek.com">
+          <a href="mailto:hello@bixeltek.com">
             <button className="px-7 py-3 mt-7 rounded-2xl bg-gradient-to-tr from-blue-600 via-blue-700 to-blue-900 hover:bg-gradient-to-tr hover:from-blue-900 hover:via-blue-700 hover:to-blue-600 text-white font-semibold text-sm shadow-lg transition-all duration-300">
               Let’s Talk Growth →
             </button>

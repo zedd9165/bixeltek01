@@ -6,13 +6,14 @@ import resultsDetailImg from "@/assets/meta-results/results-detail.jpg";
 /**
  * Meta Ads Agency – Hyderabad
  * Source: Bixeltek_Hyderabad_Meta_Ads_Page_Copy_Revised.docx
+ * Revision: first/second-person voice, problem-solving framing, Hyderabad local relevance, keyword targeting.
  *
  * ⚠️  PLACEHOLDER MARKERS
  *   `// PLACEHOLDER`  → invented temp value, replace before publishing
  *   `// VERIFY`       → taken from bixeltek.com, confirm it's still accurate
  *   `isPlaceholder`   → shows an amber "PLACEHOLDER" tag in dev builds only
  *
- * Everything else is verbatim from the copy doc.
+ * Voice rule: "we / our" = Bixeltek, "you / your" = the reader. No third-person "Bixeltek does…" in body copy.
  */
 export const hyderabadMetaAds: MetaAdsCityPageData = {
   slug: "meta-ads-agency-hyderabad",
@@ -20,17 +21,23 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
 
   seo: {
     url: "https://bixeltek.com/meta-ads-agency-hyderabad",
-    metaTitle: "Meta Ads For Growing Businesses | Meta Ads For Ecommerce | Meta Ads Agency Hyderabad",
+    // ≈ 62 chars – primary keyword first
+    metaTitle: "Meta Ads Agency Hyderabad | Facebook & Instagram Ads | Bixeltek",
+    // ≈ 155 chars
     metaDescription:
-      "If Your Looking For Meta Ads Agnecy For Your Ecommerce BUsiness, For Your Dental Clinics, For Your D2C Brand, For Your Service Business, For Your Local Business, For Your International Business, Bixeltek Is The Best Meta Ads Agency In Hyderabad. We Help You To Grow Your Business With Meta Ads Management.",
+      "Bixeltek is a Hyderabad Meta Ads agency managing Facebook and Instagram campaigns for ecommerce, dental clinics, D2C brands and local businesses. Talk to us.",
     primaryKeyword: "Meta Ads agency Hyderabad",
     supportingTerms: [
       "Meta Ads management Hyderabad",
-      "Meta Ads for ecommerce Business",
-      "Meta Ads for Dental Clinics",
-      "Meta Ads for D2C Brands",
       "Facebook Ads agency Hyderabad",
       "Instagram Ads agency Hyderabad",
+      "Meta Ads for ecommerce Hyderabad",
+      "Meta Ads for dental clinics Hyderabad",
+      "Meta Ads for D2C brands Hyderabad",
+      "Meta Ads for real estate Hyderabad",
+      "lead generation ads Hyderabad",
+      "performance marketing agency Hyderabad",
+      "social media advertising Hyderabad",
       "Facebook and Instagram advertising",
       "paid social campaign management",
     ],
@@ -43,7 +50,6 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
    */
   layout: [
     { section: "hero" },
-    { section: "logoStrip" }, // external – your existing client-logo marquee
     { section: "trust" },
     { section: "journey" },
     { section: "why" },
@@ -51,6 +57,7 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
     { section: "useCases" },
     { section: "process", variant: "stack" }, // "stack" | "timeline"
     { section: "measurement" },
+    { section: "logoStrip" }, // ClientPartners marquee
     { section: "testimonials" },
     { section: "related" }, // external
     { section: "faq" }, // external
@@ -59,32 +66,32 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
 
   /* ───────────── 1 · HERO ───────────── */
   hero: {
-    eyebrow: "Meta Ads Management · Hyderabad",
+    eyebrow: "Meta Ads Agency · Hyderabad",
     h1: {
-      before: "Meta Ads management for ",
+      before: "Meta Ads agency in ",
       highlight: "Hyderabad",
-      after: " businesses",
+      after: " for businesses that want real enquiries",
     },
     body: [
-      "Reach the people most likely to care about what you offer. Bixeltek plans and manages Facebook and Instagram campaigns around your business objective, from message and creative to campaign setup, conversion path and performance review.",
+      "Getting clicks in Hyderabad is easy. Getting the right people in Banjara Hills, HITEC City, Kukatpally or Secunderabad to enquire, book or buy is the hard part. We plan and manage your Facebook and Instagram campaigns around the result you need, from message and creative to campaign setup, conversion path and performance review.",
     ],
     cta: { label: "Discuss Your Meta Ads" },
     secondaryLink: { label: "See what we manage", href: "#scope" },
     proofPoints: [
       {
         icon: "target",
-        title: "Objective-first planning",
-        description: "We start with the action your business needs.",
+        title: "We start with your objective",
+        description: "We plan around the action your business needs, not around vanity metrics.",
       },
       {
         icon: "link",
-        title: "Ad to conversion path",
-        description: "Message, creative, page and follow-up reviewed together.",
+        title: "We fix the whole path",
+        description: "We review your message, creative, page and follow-up together, so leads don't leak.",
       },
       {
         icon: "chart",
-        title: "Evidence-led reporting",
-        description: "What changed, what we learned, what to test next.",
+        title: "You get evidence, not noise",
+        description: "You see what changed, what we learned and what we'll test next.",
       },
     ],
     // PLACEHOLDER – decorative phone + cards. Numbers are illustrative, not client results.
@@ -113,136 +120,137 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
 
   /* ───────────── TRUST (new – not in doc) ───────────── */
   trust: {
-    eyebrow: "Why teams trust Bixeltek",
-    title: "Hyderabad-based. Clear on scope. Honest about outcomes.",
+    eyebrow: "Why Hyderabad teams trust Bixeltek",
+    title: "Based in Hyderabad. Clear on scope. Honest about outcomes.",
     stats: [
-      { value: "5+", label: "Years of instagram and Facebook ads experience" }, 
-      { value: "7-10X", label: "ROAS achieved for DTDC, E-commerce, Dental Clinics and More across the Industries" },
-      { value: "4.9/5", label: "Average client rating" }, 
-      { value: "3", label: "Markets: India, North America, Saudi Arabia" },
+      { value: "5+", label: "Years running Instagram and Facebook ads" }, // VERIFY
+      // VERIFY – needs documented proof; see disclaimer in the "why" section. Avoid pairing with any guarantee wording.
+      { value: "7-10X", label: "ROAS achieved for DTDC, ecommerce, dental clinics and more across industries" },
+      { value: "4.9/5", label: "Average client rating" }, // VERIFY source of rating
+      { value: "3", label: "Markets we run ads in: India, North America, Saudi Arabia" },
     ],
     factors: [
       {
         icon: "pin",
-        title: "Based in Hyderabad",
-        description: "A local team that works with businesses across India and international markets.",
+        title: "We're based in Hyderabad",
+        description:
+          "We know how Hyderabad buys, from IT professionals in HITEC City to families in Secunderabad, and we also run campaigns for businesses across India and abroad.",
       },
       {
         icon: "file",
-        title: "Scope before work begins",
-        description: "Deliverables, dependencies and measurement limits are agreed up front, not discovered later.",
+        title: "We agree scope before work begins",
+        description: "You'll know the deliverables, dependencies and measurement limits up front, not after the first invoice.",
       },
       {
         icon: "chart",
-        title: "Transparent reporting",
-        description: "Clear reporting on what changed, what we learned and what to test next.",
+        title: "We report in plain language",
+        description: "Every report tells you what changed, what we learned and what we'll test next.",
       },
       {
         icon: "shield",
-        title: "No fixed-result promises",
-        description: "We don't guarantee leads, sales or ROAS. We focus on evidence-led improvement.",
+        title: "We don't promise fixed results",
+        description: "We won't guarantee leads, sales or ROAS. We commit to evidence-led improvement you can check.",
       },
     ],
   },
 
   /* ───────────── 2 · WHY THE WHOLE JOURNEY MATTERS ───────────── */
   journey: {
-  eyebrow: "Why Meta Ads, and why the whole journey matters",
-  h2: "An ad can earn attention. What happens next decides its value.",
-  body: [
-    "A campaign can generate views, clicks and form submissions and still miss what the business needs. The offer may be unclear, the creative may attract the wrong interest, the landing page may leave key questions unanswered, or the sales team may not be able to follow up quickly.",
-    "That's why we look beyond the ad. We connect the campaign objective to the audience, message, destination and conversion data, so you can see what happens between someone seeing your ad and taking a real next step. Not every click or lead is worth the same, and we don't treat them as if it is.",
-  ],
-  localNote:
-    "For Hyderabad businesses, that might mean promoting a service to a defined catchment area, introducing a new offer, or helping an online brand reach customers beyond its existing audience. The right approach depends on your business model and the action you want people to take.",
-  cta: { label: "Talk Through Your Campaign Goals" },
+    eyebrow: "Why Meta Ads, and why the whole journey matters",
+    h2: "Your ad can earn attention in Hyderabad. What happens next decides its value.",
+    body: [
+      "A campaign can generate views, clicks and form submissions and still miss what your business needs. Your offer may be unclear, your creative may attract the wrong interest, your landing page may leave key questions unanswered, or your team may not be able to follow up while the lead is still warm.",
+      "That's why we look beyond the ad. We connect your campaign objective to the audience, message, destination and conversion data, so you can see what happens between someone seeing your ad and taking a real next step. Not every click or lead is worth the same, and we don't treat them as if they are.",
+    ],
+    localNote:
+      "In Hyderabad, that might mean a dental clinic in Kondapur reaching families within a realistic travel radius, a real estate brand in Kokapet qualifying serious buyers before site visits, or a D2C brand reaching shoppers beyond its existing followers. We shape the approach around your business model, your catchment and the action you want people to take.",
+    cta: { label: "Talk Through Your Campaign Goals" },
 
     board: {
-    hubLabel: "Ad → real next step",
-    labels: { stage: "Stage", leak: "Where it can leak", check: "What we check" },
-    // Stages + leak/check lines are distilled from the paragraph above.
-    stages: [
-      {
-        title: "Creative & offer",
-        icon: "pen",
-        leak: "The creative attracts the wrong interest, or the offer is unclear, so people click without knowing what they'd get.",
-        check: "Message-to-audience fit, and how clearly the offer and next step are stated.",
-      },
-      {
-        title: "Destination",
-        icon: "file",
-        leak: "The landing page leaves key questions unanswered.",
-        check: "Whether the page continues the ad's message and makes the next action easy.",
-      },
-      {
-        title: "Conversion data",
-        icon: "database",
-        leak: "Clicks and form fills are counted, but not all of them are worth the same.",
-        check: "Which events are tracked, and how reliable the data behind them is.",
-      },
-      {
-        title: "Follow-up",
-        icon: "phone",
-        leak: "The sales team can't follow up quickly.",
-        check: "Where leads wait, and how relevance is fed back to the campaign.",
-      },
-    ],
+      hubLabel: "Ad → real next step",
+      labels: { stage: "Stage", leak: "Where it can leak", check: "What we check" },
+      stages: [
+        {
+          title: "Creative & offer",
+          icon: "pen",
+          leak: "Your creative attracts the wrong interest, or the offer is unclear, so people click without knowing what they'd get.",
+          check: "We test message-to-audience fit, including language and local context, and how clearly your offer and next step are stated.",
+        },
+        {
+          title: "Destination",
+          icon: "file",
+          leak: "Your landing page leaves key questions unanswered, or loads slowly on mobile.",
+          check: "We check whether the page continues the ad's message and makes the next action easy on a phone.",
+        },
+        {
+          title: "Conversion data",
+          icon: "database",
+          leak: "Clicks and form fills are counted, but not all of them are worth the same to you.",
+          check: "We review which events are tracked and how reliable the data behind them is.",
+        },
+        {
+          title: "Follow-up",
+          icon: "phone",
+          leak: "Your team can't call back quickly, so interested leads go cold.",
+          check: "We find where leads wait and how lead relevance can be fed back to the campaign.",
+        },
+      ],
+    },
   },
-},
 
   /* ───────────── 3 · WHAT BIXELTEK MANAGES ───────────── */
   scope: {
-    eyebrow: "What Bixeltek manages",
-    h2: "A practical scope, shaped around your facebook and instagram account",
+    eyebrow: "What we manage",
+    h2: "A practical Meta Ads scope, shaped around your Facebook and Instagram account",
     intro:
-      "We establish what the campaign needs to achieve, review what's already in place and agree the work required. Depending on your needs, the scope can include:",
+      "We establish what your campaign needs to achieve, review what's already in place and agree the work required. Depending on your needs, our Meta Ads management in Hyderabad can include:",
     items: [
       {
         icon: "compass",
         title: "Campaign strategy and account structure",
         description:
-          "Set the campaign objective, audience approach and budget context, then structure the account around your offer, buying cycle and conversion data.",
+          "Problem: spend is spread across campaigns with no clear job. Our fix: we set the objective, audience approach and budget context, then structure your account around your offer, buying cycle and conversion data.",
         tags: ["Objective", "Audience approach", "Budget context"],
       },
       {
         icon: "users",
         title: "Audience and offer strategy",
         description:
-          "Identify the customer groups and messages worth testing, drawing on customer insight and campaign learning. The narrowest audience isn't automatically the best one.",
-        tags: ["Customer groups", "Message testing"],
+          "Problem: ads reach people who will never buy. Our fix: we identify the customer groups and messages worth testing, such as a defined Hyderabad catchment, drawing on your customer insight and campaign learning. The narrowest audience isn't automatically the best one.",
+        tags: ["Customer groups", "Hyderabad catchment", "Message testing"],
       },
       {
         icon: "pen",
         title: "Ad copy and creative direction",
         description:
-          "Develop messaging angles and creative briefs built around customer needs, the value of your product or service, likely objections and the action you want next. Video, photography and high-volume asset production are confirmed separately in scope.",
-        tags: ["Messaging angles", "Creative briefs"],
+          "Problem: your ads look like everyone else's. Our fix: we develop messaging angles and creative briefs built around your customers' needs, the value of your product or service, likely objections and the action you want next, including English, Telugu or Hindi where it fits your audience. Video, photography and high-volume asset production are confirmed separately in scope.",
+        tags: ["Messaging angles", "Creative briefs", "Telugu / Hindi / English"],
       },
       {
         icon: "sliders",
         title: "Campaign setup and management",
         description:
-          "Configure the agreed campaigns, placements, budgets, ads and conversion objectives. We monitor delivery and adjust based on performance, data quality and the stage of learning.",
+          "Problem: budgets drift and winning ads get paused too early. Our fix: we configure the agreed campaigns, placements, budgets, ads and conversion objectives, then monitor delivery and adjust based on performance, data quality and the stage of learning.",
         tags: ["Placements", "Budgets", "Monitoring"],
       },
       {
         icon: "scan",
         title: "Conversion tracking review",
         description:
-          "Review your Meta Pixel and event setup where applicable, and flag measurement gaps before they influence optimisation decisions.",
+          "Problem: you can't tell which leads or sales came from your ads. Our fix: we review your Meta Pixel and event setup where applicable, and flag measurement gaps before they influence optimisation decisions.",
         tags: ["Meta Pixel", "Events"],
       },
       {
         icon: "chart",
         title: "Reporting and improvement",
         description:
-          "Review spend, delivery, conversion performance and agreed business indicators, then use the findings to prioritise the next campaign, creative, measurement or post-click improvements.",
+          "Problem: reports full of numbers but no decisions. Our fix: we review spend, delivery, conversion performance and your agreed business indicators, then use the findings to prioritise the next campaign, creative, measurement or post-click improvements.",
         tags: ["Spend & delivery", "Conversions", "Next priorities"],
       },
     ],
     note: {
       label: "Scope note",
-      text: "Landing-page development, new creative production, Pixel or Conversions API implementation, CRM integrations and automated follow-up may need separate scoping. We confirm deliverables before work begins.",
+      text: "Landing-page development, new creative production, Pixel or Conversions API implementation, CRM integrations and automated follow-up may need separate scoping. We confirm deliverables with you before work begins.",
       separate: [
         "Landing pages",
         "Creative production",
@@ -256,32 +264,32 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
   /* ───────────── 4 · WHEN META ADS MAY BE THE RIGHT MOVE ───────────── */
   useCases: {
     eyebrow: "When Meta Ads may be the right move",
-    h2: "Build the campaign around the decision your customer needs to make",
+    h2: "Build your campaign around the decision your Hyderabad customer needs to make",
     intro:
-      "Meta Ads can support different business objectives. Campaign structure should follow your offer, customer journey and measurement setup, not a one-size-fits-all formula.",
+      "Meta Ads can support different business objectives. We structure campaigns around your offer, customer journey and measurement setup, not a one-size-fits-all formula.",
     items: [
       {
         icon: "phone",
-        kicker: "Service & appointment-led",
-        title: "You need more relevant enquiries",
+        kicker: "Clinics, services & appointment-led",
+        title: "You need more relevant enquiries, not just more form fills",
         description:
-          "For service businesses and appointment-led organisations, campaigns can send prospects to an instant form, website enquiry, call or another agreed contact path. The message and form should set expectations and make the next step clear.",
-        tags: ["Instant form", "Website enquiry", "Call"],
+          "If you run a dental clinic, salon, coaching institute or other appointment-led service in Hyderabad, we can send prospects to an instant form, website enquiry, call or another agreed contact path. We help your message and form set expectations on treatment, fees or timing and make the next step clear, so your team spends time on people who are ready to book.",
+        tags: ["Dental clinics", "Instant form", "Website enquiry", "Call"],
       },
       {
         icon: "bag",
-        kicker: "Ecommerce & consumer brands",
-        title: "You're selling a product or offer",
+        kicker: "Ecommerce & D2C brands",
+        title: "You're selling a product or offer online",
         description:
-          "For ecommerce and consumer brands, creative can explain the product's value and give new audiences a reason to explore it. When judging performance, purchase tracking, product-page clarity, stock and the economics of each sale all matter.",
+          "If you run an ecommerce or D2C brand, we use creative that explains your product's value and gives new audiences in Hyderabad and beyond a reason to explore it. When we judge performance, purchase tracking, product-page clarity, stock and the economics of each sale all matter, especially around festive peaks like Dasara, Diwali and Sankranti.",
         tags: ["Purchase tracking", "Product page", "Stock", "Sale economics"],
       },
       {
         icon: "refresh",
-        kicker: "Retargeting",
-        title: "You want to reconnect or do brand awareness with interested audiences",
+        kicker: "Retargeting & awareness",
+        title: "You want to reconnect with interested people or build brand awareness",
         description:
-          "Where audience size, consent and platform rules allow, retargeting can give eligible site visitors, or people who engaged with your content, a relevant next message. It should reflect what they did, not repeat the same ad to everyone.",
+          "Where audience size, consent and platform rules allow, we can give eligible site visitors, or people who engaged with your content, a relevant next message. It reflects what they did, not the same ad repeated to everyone. This works well for considered purchases such as property, healthcare and education, where people compare for days or weeks.",
         tags: ["Eligible visitors", "Engaged audiences", "Consent & platform rules"],
       },
       {
@@ -289,7 +297,7 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
         kicker: "Account diagnosis",
         title: "Your existing campaigns need a clearer diagnosis",
         description:
-          "If spend is producing activity but not enough meaningful outcomes, we review the account, creative, offer, destination and follow-up together. The first fix may not be a new audience or a bigger budget.",
+          "If your spend is producing activity but not enough meaningful outcomes, we review your account, creative, offer, destination and follow-up together. The first fix may not be a new audience or a bigger budget. We also review campaigns managed by another agency in Hyderabad or elsewhere.",
         tags: ["Account", "Creative", "Offer", "Destination", "Follow-up"],
       },
     ],
@@ -299,43 +307,43 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
   /* ───────────── 5 · HOW WE WORK ───────────── */
   process: {
     eyebrow: "How we work",
-    h2: "A clear process, from account review to the next decision",
+    h2: "A clear process, from account review to your next decision",
     cta: { label: "Discuss Your Campaign Requirements" },
     steps: [
       {
         phase: "Discover",
-        title: "Understand the business and offer",
+        title: "We understand your business and offer",
         chips: ["Audience", "Offer", "Sales process", "Service area"],
         description:
-          "Clarify who you want to reach, what you're offering, how your sales process works, your service area and the outcome the campaign should support.",
+          "We clarify who you want to reach, what you're offering, how your sales process works, which parts of Hyderabad and Secunderabad you serve and the outcome your campaign should support.",
       },
       {
         phase: "Audit",
-        title: "Review the account and conversion path",
+        title: "We review your account and conversion path",
         chips: ["Account history", "Campaign structure", "Creative", "Destination pages", "Tracking"],
         description:
-          "Where access and data allow, review account history, campaign structure, creative, destination pages and tracking setup.",
+          "Where access and data allow, we review your account history, campaign structure, creative, destination pages and tracking setup, and list what is helping and what is holding results back.",
       },
       {
         phase: "Plan",
-        title: "Agree the strategy and measurement plan",
+        title: "We agree the strategy and measurement plan with you",
         chips: ["Conversion goal", "First tests", "Reporting", "Measurement limits"],
         description:
-          "Choose the initial campaign approach, define the conversion goal, and agree the first tests, reporting expectations and any known measurement limits.",
+          "We choose the initial campaign approach, define your conversion goal, and agree the first tests, reporting expectations and any known measurement limits.",
       },
       {
         phase: "Launch",
-        title: "Prepare and launch",
+        title: "We prepare and launch",
         chips: ["Ad copy", "Creative", "Campaign setup", "Conversion path"],
         description:
-          "Prepare or coordinate the agreed ad copy and creative, configure campaigns and check the conversion path before launch. Production deliverables are confirmed in scope.",
+          "We prepare or coordinate the agreed ad copy and creative, configure your campaigns and check the conversion path before launch. Production deliverables are confirmed in scope.",
       },
       {
         phase: "Improve",
-        title: "Monitor, learn and improve",
+        title: "We monitor, learn and improve",
         chips: ["Delivery", "Spend", "Conversion signals", "Creative performance"],
         description:
-          "Review delivery, spend, conversion signals and creative performance in context, and prioritise changes based on evidence rather than change for its own sake.",
+          "We review delivery, spend, conversion signals and creative performance in context, and prioritise changes based on evidence rather than change for its own sake.",
       },
     ],
   },
@@ -345,9 +353,9 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
     eyebrow: "Measurement and optimisation",
     h2: "Know what your campaign is producing, and what the data can't tell you",
     body: [
-      "Platform metrics are useful, but they aren't the full business picture. We agree on the actions that matter, such as a completed enquiry, a booked appointment or a purchase, and review how reliable the data behind them is.",
-      "If you can share dependable lead or sales feedback, we can weigh lead relevance alongside lead volume. We also look at the destination experience: does the page continue the ad's message, answer the questions a customer is likely to have and make the next action easy?",
-      "Tracking options depend on your website, access, consent requirements and existing integrations, so Pixel, Conversions API or CRM work is scoped to your actual setup.",
+      "Platform metrics are useful, but they aren't your full business picture. We agree with you on the actions that matter, such as a completed enquiry, a booked appointment or a purchase, and review how reliable the data behind them is.",
+      "If you can share dependable lead or sales feedback, we can weigh lead relevance alongside lead volume. We also look at your destination experience: does the page continue the ad's message, answer the questions your customer is likely to have, load quickly on a mobile connection and make the next action easy?",
+      "Tracking options depend on your website, access, consent requirements and existing integrations, so we scope Pixel, Conversions API or CRM work to your actual setup.",
     ],
     layers: [
       {
@@ -369,77 +377,77 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
         items: ["Lead relevance", "Sales feedback"],
       },
     ],
-    outcomesLabel: "The result is a clearer basis for decisions",
+    outcomesLabel: "You get a clearer basis for decisions",
     outcomes: [
       "What changed",
       "What we learned",
       "What remains uncertain",
       "What to test next",
     ],
-    caution: "No tracking method can guarantee perfect attribution.",
+    caution: "No tracking method can guarantee perfect attribution, and we'll tell you where the gaps are.",
   },
 
   /* ───────────── 7 · WHY BIXELTEK ───────────── */
   why: {
-  eyebrow: "Why Bixeltek",
-  h2: "Paid social, connected to the rest of your digital growth",
-  intro:
-    "Bixeltek works across web development, performance marketing, search and automation. That matters when a campaign's next constraint sits outside Ads Manager: on a landing page, in conversion measurement or in the process that handles new enquiries.",
-  capabilities: ["Web development", "Performance marketing", "Search", "Automation"],
-  principles: [
-    {
-      icon: "target",
-      title: "We start with the business objective",
-      description:
-        "The plan begins with the action your business needs, then connects audience, message and measurement to it.",
-    },
-    {
-      icon: "eye",
-      title: "We look beyond platform activity",
-      description:
-        "Reach, clicks and cost per lead are useful signals. Where reliable data exists, we also consider what those actions mean for your business and sales process.",
-    },
-    {
-      icon: "link",
-      title: "We connect the ad to the customer journey",
-      description:
-        "When the destination experience needs attention, Bixeltek's web and digital capabilities can help create a more coherent journey from ad to enquiry or purchase.",
-    },
-    {
-      icon: "file",
-      title: "We make scope and evidence clear",
-      description:
-        "Our recommendations explain what to change and why. Deliverables, dependencies and measurement limits are discussed openly, not hidden behind broad promises.",
-    },
-  ],
-  closingNote:
-    "Bixeltek is based in Hyderabad and works with businesses across India and international markets. We don't promise a fixed number of leads, sales or return on ad spend; outcomes depend on the offer, market, budget, creative, customer journey and follow-up.",
-
-  proof: {
-    disclaimer:
-      "Screens are from live accounts we manage and illustrate our reporting. They are examples, not a promise of results; outcomes depend on the offer, market, budget, creative, website and follow-up.",
-    shots: [
+    eyebrow: "Why Bixeltek",
+    h2: "Paid social, connected to the rest of your digital growth",
+    intro:
+      "We work across web development, performance marketing, search and automation. That matters when your campaign's next constraint sits outside Ads Manager: on a landing page, in conversion measurement or in the process that handles new enquiries. As a Hyderabad performance marketing team, we can fix those problems with you instead of handing you a list.",
+    capabilities: ["Web development", "Performance marketing", "Search", "Automation"],
+    principles: [
       {
-        src: resultsOverviewImg.src,
-        alt: "Meta Ads Manager results view showing purchases, cost per purchase and spend",
-        label: "Results overview",
-        caption: "Purchases, cost per purchase, spend and ROAS for the period",
+        icon: "target",
+        title: "We start with your business objective",
+        description:
+          "Our plan begins with the action your business needs, then connects audience, message and measurement to it.",
       },
       {
-        src: campaignListImg.src,
-        alt: "Meta Ads Manager campaign list with purchases, cost per purchase and spend per campaign",
-        label: "Campaign view",
-        caption: "Every campaign with its purchases, cost and spend",
+        icon: "eye",
+        title: "We look beyond platform activity",
+        description:
+          "Reach, clicks and cost per lead are useful signals. Where reliable data exists, we also consider what those actions mean for your business and sales process.",
       },
       {
-        src: resultsDetailImg.src,
-        alt: "Meta Ads Manager detailed results with ROAS, reach and impressions",
-        label: "Detailed results",
-        caption: "Reach, impressions and ROAS beside the headline metrics",
+        icon: "link",
+        title: "We connect your ad to the customer journey",
+        description:
+          "When your destination experience needs attention, our web and digital capabilities can help create a more coherent journey from ad to enquiry or purchase.",
+      },
+      {
+        icon: "file",
+        title: "We make scope and evidence clear",
+        description:
+          "Our recommendations explain what to change and why. We discuss deliverables, dependencies and measurement limits openly with you, not hide them behind broad promises.",
       },
     ],
+    closingNote:
+      "We're based in Hyderabad and work with businesses across India and international markets. We don't promise a fixed number of leads, sales or return on ad spend; outcomes depend on your offer, market, budget, creative, customer journey and follow-up.",
+
+    proof: {
+      disclaimer:
+        "These screens are from live accounts we manage and illustrate our reporting. They are examples, not a promise of results; outcomes depend on your offer, market, budget, creative, website and follow-up.",
+      shots: [
+        {
+          src: resultsOverviewImg.src,
+          alt: "Meta Ads Manager results view showing purchases, cost per purchase and spend",
+          label: "Results overview",
+          caption: "Purchases, cost per purchase, spend and ROAS for the period",
+        },
+        {
+          src: campaignListImg.src,
+          alt: "Meta Ads Manager campaign list with purchases, cost per purchase and spend per campaign",
+          label: "Campaign view",
+          caption: "Every campaign with its purchases, cost and spend",
+        },
+        {
+          src: resultsDetailImg.src,
+          alt: "Meta Ads Manager detailed results with ROAS, reach and impressions",
+          label: "Detailed results",
+          caption: "Reach, impressions and ROAS beside the headline metrics",
+        },
+      ],
+    },
   },
-},
 
   /* ───────────── TESTIMONIALS (new – not in doc) ───────────── */
   testimonials: {
@@ -489,27 +497,39 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
     items: [
       {
         title: "Google Ads Management",
-        description: "Reach people who are actively searching for your products and services.",
-        href: "https://bixeltek.com/services/google-ads",
-        verified: false, // VERIFY against live site
+        description: "Reach people in Hyderabad who are actively searching for your products and services.",
+        href: "/google-ads-agency-hyderabad",
+        verified: true,
       },
       {
         title: "SEO Services",
         description: "Build organic search visibility among people researching and comparing options.",
-        href: "https://bixeltek.com/services/seo",
-        verified: false, // VERIFY
+        href: "/seo-agency-hyderabad",
+        verified: true,
+      },
+      {
+        title: "Mobile App Development",
+        description: "Build native or cross-platform mobile apps that keep repeat customers engaged beyond the ad.",
+        href: "/india/hyderabad/mobile-app-development",
+        verified: true,
       },
       {
         title: "Web Design & Development",
-        description: "Improve the page experience that turns campaign visits into enquiries or purchases.",
-        href: "https://bixeltek.com/services/web-design",
-        verified: false, // VERIFY
+        description: "Improve the page experience that turns your campaign visits into enquiries or purchases.",
+        href: "/web-design-services-hyderabad",
+        verified: true,
       },
       {
-        title: "Automation & Analytics",
-        description: "Connect the measurement and workflows that help your team handle enquiries.",
-        href: "#", // PLACEHOLDER – doc says "confirm the relevant service destination before publishing"
-        verified: false,
+        title: "Ecommerce Development",
+        description: "Build fast, conversion-ready online stores and checkouts built for paid traffic.",
+        href: "/india/hyderabad/ecommerce-development",
+        verified: true,
+      },
+      {
+        title: "Automation",
+        description: "Connect Meta leads to WhatsApp, CRM routing and automated follow-up so enquiries never go cold.",
+        href: "/services/automation",
+        verified: true,
       },
     ],
   },
@@ -517,57 +537,67 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
   /* ───────────── 9 · FAQ (external section) ───────────── */
   faq: {
     eyebrow: "FAQ",
-    h2: "Frequently asked questions",
+    h2: "Meta Ads in Hyderabad: frequently asked questions",
     items: [
       {
         question: "What is included in Meta Ads management?",
         answer:
-          "The agreed scope may include strategy, account setup or review, campaign management, audience and offer testing, ad copy, creative direction, performance monitoring and reporting. Creative production, landing-page development, tracking implementation and CRM integrations are confirmed for each engagement.",
+          "Your agreed scope may include strategy, account setup or review, campaign management, audience and offer testing, ad copy, creative direction, performance monitoring and reporting. We confirm creative production, landing-page development, tracking implementation and CRM integrations with you for each engagement.",
       },
       {
         question: "Are Meta Ads the same as Facebook Ads?",
         answer:
-          "Meta Ads is the broader term for advertising across Meta's platforms, including Facebook and Instagram. The placements we use depend on the campaign objective, audience, creative and performance data.",
+          "Meta Ads is the broader term for advertising across Meta's platforms, including Facebook and Instagram. Whether we use Facebook, Instagram or both depends on your campaign objective, audience, creative and performance data.",
       },
       {
-        question: "Are Meta Ads suitable for lead generation?",
+        question: "Are Meta Ads suitable for lead generation in Hyderabad?",
         answer:
-          "They can be, when the offer, audience, creative and follow-up process align. Leads can come through instant forms, website forms, calls or another agreed path. We consider lead relevance and your team's ability to respond, not just submission volume.",
+          "They can be, when your offer, audience, creative and follow-up process align. Leads can come through instant forms, website forms, calls or another agreed path. We consider lead relevance and your team's ability to respond, not just submission volume.",
+      },
+      {
+        question: "Can you target specific areas like HITEC City, Gachibowli or Secunderabad?",
+        answer:
+          "Yes. Meta lets us define a catchment around a location, and we choose it based on where your customers realistically live, work or travel from. For a clinic, that may be a tight radius; for an online brand, it may be all of Hyderabad or beyond. We'll recommend the approach after we understand your service area.",
+      },
+      {
+        question: "Can you run ads in Telugu, Hindi or English?",
+        answer:
+          "Yes. We can plan messaging in the language your audience is most likely to respond to, and test language and creative angles against each other. You'll confirm any copy before it goes live.",
       },
       {
         question: "Should we use instant forms or a website landing page?",
         answer:
-          "It depends on the offer and how much context a prospect needs. Instant forms reduce friction; a landing page can explain a more considered service and answer questions before the enquiry. Where volume allows, we compare both on lead quality and reliable conversion data.",
+          "It depends on your offer and how much context a prospect needs. Instant forms reduce friction; a landing page can explain a more considered service and answer questions before the enquiry. Where volume allows, we compare both on lead quality and reliable conversion data.",
       },
       {
         question: "Do we need Meta Pixel or Conversions API?",
         answer:
-          "Not every account needs the same setup. These tools can help measure website events, but what you need depends on your site, event definitions, consent handling, access and integrations. Any implementation should be reviewed and tested, and none guarantees perfect attribution.",
+          "Not every account needs the same setup. These tools can help measure website events, but what you need depends on your site, event definitions, consent handling, access and integrations. We review and test any implementation, and none guarantees perfect attribution.",
       },
       {
         question: "How much budget do we need?",
         answer:
-          "There's no single budget that suits every business. It depends on your offer, market, expected conversion costs, sales economics, creative needs and how much data is needed to make useful decisions. We recommend agreeing a realistic test budget and review plan before launch.",
+          "There's no single budget that suits every business. It depends on your offer, market, expected conversion costs, sales economics, creative needs and how much data is needed to make useful decisions. We recommend agreeing a realistic test budget and review plan with you before launch.",
       },
       {
         question: "How long does it take to see results?",
         answer:
-          "Delivery and engagement signals may appear early, but reliable conclusions about lead quality or sales usually take longer. Timing depends on the objective, budget, conversion volume, buying cycle, tracking quality and follow-up. We don't promise a fixed timeline.",
+          "Delivery and engagement signals may appear early, but reliable conclusions about lead quality or sales usually take longer. Timing depends on your objective, budget, conversion volume, buying cycle, tracking quality and follow-up. We don't promise a fixed timeline.",
       },
       {
         question: "Can you review campaigns managed by another agency?",
         answer:
-          "Yes. With the necessary account access and history, we can review objectives, structure, creative, tracking, destination pages and business outcomes before recommending priorities.",
+          "Yes. With the necessary account access and history, we can review your objectives, structure, creative, tracking, destination pages and business outcomes before recommending priorities.",
       },
       {
         question: "Can Meta Ads work alongside Google Ads and SEO?",
         answer:
-          "Yes. Each channel plays a different role: Meta can introduce an offer or reconnect with eligible audiences, Google Ads can reach people actively searching, and SEO builds organic visibility over time. We assess their contribution in the context of the customer journey and your measurement.",
+          "Yes. Each channel plays a different role: Meta can introduce your offer or reconnect with eligible audiences, Google Ads can reach people actively searching, and SEO builds organic visibility over time. We assess their contribution in the context of your customer journey and measurement.",
       },
       {
         question: "Do you guarantee leads, sales or ROAS?",
         answer:
-          "No. No responsible campaign plan can guarantee a specific number of leads, sales or return on ad spend. Results depend on the offer, market, competition, budget, creative, website experience, measurement and follow-up. We focus on clear objectives, transparent reporting and evidence-led improvement.",
+          "No. No responsible campaign plan can guarantee a specific number of leads, sales or return on ad spend. Results depend on your offer, market, competition, budget, creative, website experience, measurement and follow-up. We focus on clear objectives, transparent reporting and evidence-led improvement.",
       },
     ],
   },
@@ -576,7 +606,7 @@ export const hyderabadMetaAds: MetaAdsCityPageData = {
   finalCta: {
     eyebrow: "Let's talk",
     h2: "Let's identify what your Meta Ads need next",
-    body: "Tell us what you're trying to achieve, what you're running today and where you're seeing friction. We'll talk through the practical priorities and the scope that makes sense for your business, whether you're launching a campaign, reviewing an account or trying to understand lead quality.",
+    body: "Tell us what you're trying to achieve, what you're running today and where you're seeing friction. We'll talk through the practical priorities and the scope that makes sense for your Hyderabad business, whether you're launching a campaign, reviewing an account or trying to understand lead quality.",
     cta: { label: "Discuss Your Meta Ads" },
     footerLine: "Bixeltek · Hyderabad, India · Facebook and Instagram advertising",
   },

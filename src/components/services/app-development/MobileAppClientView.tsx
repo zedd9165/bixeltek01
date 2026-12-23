@@ -23,7 +23,7 @@ import {
 import AppSystemsSection from "@/components/services/app-development/AppSystemsSection";
 
 // Layout & Trust Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";

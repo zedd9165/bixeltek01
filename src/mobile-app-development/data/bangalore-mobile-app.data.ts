@@ -61,7 +61,7 @@ const data: PageData = {
 
   breadcrumb: [
     { label: 'Home', href: '/' },
-    { label: 'Bangalore', href: '/bangalore' },
+    { label: 'Bangalore', href: '/india/bangalore' },
     {
       label: 'Mobile App Development',
       href: '/india/bangalore/mobile-app-development',
@@ -525,7 +525,7 @@ const data: PageData = {
       heading: 'Working remotely with businesses across',
       city: 'Bangalore',
       areas: ['Koramangala', 'Indiranagar', 'HSR Layout', 'Whitefield', 'Electronic City'],
-      link: { label: 'our Bangalore services', href: '/bangalore' },
+      link: { label: 'our Bangalore services', href: '/india/bangalore' },
       mapImage: bangaloreMapImg.src,
     },
     cta: {
@@ -580,25 +580,11 @@ const data: PageData = {
       'If your app also needs a customer website, an admin portal or connected business workflows, these services cover the parts that may sit alongside the mobile product.',
     cards: [
       {
-        title: 'Web Application Development',
-        description:
-          'Build the browser-based platform or admin dashboard your team uses to manage the app.',
-        linkText: 'Explore Web Application Development',
-        destination: '/services/custom-app-development/web-application-development',
-      },
-      {
         title: 'Web Design & Development',
         description:
           'Give prospective customers a clear place to understand your product, compare its value and find your app.',
         linkText: 'Explore Web Design & Development',
         destination: '/bangalore/website-design-company',
-      },
-      {
-        title: 'SEO Services',
-        description:
-          'Help people discover your product when they search for the problem it addresses.',
-        linkText: 'Explore SEO Services',
-        destination: '/bangalore/seo-services',
       },
       {
         title: 'Google Ads Management',
@@ -608,18 +594,25 @@ const data: PageData = {
         destination: '/bangalore/google-ads-management',
       },
       {
+        title: 'Meta Ads Management',
+        description:
+          'Run paid social campaigns on Facebook and Instagram to introduce your app and drive user acquisition.',
+        linkText: 'Explore Meta Ads Management',
+        destination: '/india/bangalore/meta-ads',
+      },
+      {
+        title: 'SEO Services',
+        description:
+          'Help people discover your product when they search for the problem it addresses.',
+        linkText: 'Explore SEO Services',
+        destination: '/bangalore/seo-services',
+      },
+      {
         title: 'Ecommerce Development',
         description:
           'Connect your mobile shopping experience with the storefront, catalogue, inventory and checkout.',
         linkText: 'Explore Ecommerce Development',
         destination: '/services/ecommerce-development',
-      },
-      {
-        title: 'CRM & Workflow Automation',
-        description:
-          'Route app enquiries, registrations and customer activity into your CRM and internal processes.',
-        linkText: 'Explore CRM & Workflow Automation',
-        destination: '/services/automate',
       },
     ],
   },

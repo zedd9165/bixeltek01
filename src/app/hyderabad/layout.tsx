@@ -1,7 +1,6 @@
 import React, { ReactNode } from 'react';
-import { Header } from '@/sections/Header';
 import { Footer } from '@/sections/Footer';
-import { Whiteheader } from '@/components/Whiteheader';
+import { Header } from '@/components/navbar/Header';
 import { Toaster } from 'react-hot-toast';
 import PageTransition from "@/components/PageLoader";
 import TransitionProvider from "@/components/TransitionProvider";
@@ -16,7 +15,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     
     return (
         <>
-                <Whiteheader />
+                <Header />
                 <SmoothScrollProvider>
                 <main className="min-h-screen bg-black">{children}</main>
                 </SmoothScrollProvider>

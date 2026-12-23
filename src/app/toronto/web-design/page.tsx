@@ -290,7 +290,7 @@ export default function page() {
             secondaryCTA={{
                 text: 'Speak With a Web Design Expert',
                 variant: 'secondary',
-                action: { type: 'link', href: 'mailto:zee@bixeltek.com' },
+                action: { type: 'link', href: 'mailto:hello@bixeltek.com' },
             }}
             />
             <MovingBlob />
@@ -327,7 +327,7 @@ export default function page() {
         steps={steps}
         cta={{
         text: 'Talk To Our Web Design Specialist',
-        href: 'mailto:zee@bixeltek.com',
+        href: 'mailto:hello@bixeltek.com',
       }}
       footerText="From discovery to launch, we audit, strategize, design, develop, integrate content, optimize SEO, test thoroughly, and provide ongoing support"
 

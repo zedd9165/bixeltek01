@@ -176,6 +176,20 @@ export default function PillarCapabilities({
                     >
                       {c.label}
                     </span>
+
+                    <div className="sr-only">
+                      <p>{c.description}</p>
+                      <ul>
+                        {c.items.map((it) => (
+                          <li key={it}>{it}</li>
+                        ))}
+                      </ul>
+                      {c.links?.map((l) => (
+                        <Link key={l.href} href={l.href}>
+                          {l.label}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                 )}
 

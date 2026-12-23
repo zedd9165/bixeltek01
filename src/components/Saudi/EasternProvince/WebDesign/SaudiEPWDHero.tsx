@@ -65,7 +65,7 @@ export default function HeroWebDesignSEO() {
           >
             Get a Free Website Audit
           </button>
-          <a href="mailto:zee@bixeltek.com">
+          <a href="mailto:hello@bixeltek.com">
             <div className="p-[1px] rounded-full bg-gradient-to-r from-green-400 via-green-600 to-green-800 inline-block">
               <button className="px-8 flex gap-2 py-3 bg-black rounded-full text-white font-semibold shadow-lg transition w-full h-full">
                 Talk to a Web Design Expert <ChevronRight />

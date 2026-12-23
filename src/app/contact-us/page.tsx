@@ -15,13 +15,14 @@ export const metadata = {
 };
 import React from 'react'
 import { ContactSection } from '@/components/ContactPageForm'
+import { BookingModalProvider } from '@/components/Common/BookingModalContext'
 
 export default function ContactPage() {
     return (
-        <>
+        <BookingModalProvider>
             <section>
                 <ContactSection />
             </section>
-        </>
+        </BookingModalProvider>
     )
 }

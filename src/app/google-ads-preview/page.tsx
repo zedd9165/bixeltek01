@@ -43,7 +43,7 @@ import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA
 import overviewImg from "@/assets/Google Ads Dashboard.png";
 import whyChooseImg from "@/assets/google-ads-dentists-reporting-dashboard.webp";
 
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 

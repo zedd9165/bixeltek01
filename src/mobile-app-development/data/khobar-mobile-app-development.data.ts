@@ -88,8 +88,8 @@ const data: PageData = {
       href: '/',
     },
     {
-      label: 'Eastern Province',
-      href: '/saudi-arabia/eastern-province',
+      label: 'Al Khobar',
+      href: '/saudi-arabia/al-khobar',
     },
     {
       label: 'Mobile App Development',
@@ -515,8 +515,8 @@ const data: PageData = {
         'Al Hizam Al Dhahabi',
       ],
       link: {
-        label: 'our Eastern Province services',
-        href: '/saudi-arabia/eastern-province',
+        label: 'our Al Khobar services',
+        href: '/saudi-arabia/al-khobar',
       },
       mapImage: khobarMapImg.src,
     },
@@ -571,10 +571,16 @@ const data: PageData = {
     intro: 'Launching is the start. These services support how customers discover the app, pay inside it and come back to it.',
     cards: [
       {
-        title: 'Social Media in the Eastern Province',
-        description: 'Introduce the app and keep customers engaged.',
-        linkText: 'Explore Social Media',
-        destination: '/saudi-arabia/eastern-province/social-media-management',
+        title: 'Web Design in the Eastern Province',
+        description: 'A landing page with clear links to both stores.',
+        linkText: 'Explore Web Design',
+        destination: '/saudi-arabia/eastern-province/web-design-services',
+      },
+      {
+        title: 'Google Ads in the Eastern Province',
+        description: 'Reach people actively searching for what your app offers.',
+        linkText: 'Explore Google Ads',
+        destination: '/saudi-arabia/eastern-province/google-ads-management',
       },
       {
         title: 'Meta Ads Management',
@@ -583,28 +589,16 @@ const data: PageData = {
         destination: '/services/meta-ads',
       },
       {
-        title: 'Web Design in the Eastern Province',
-        description: 'A landing page with clear links to both stores.',
-        linkText: 'Explore Web Design',
-        destination: '/saudi-arabia/eastern-province/web-design-services',
-      },
-      {
         title: 'SEO Services in the Eastern Province',
         description: 'Help local searchers discover your brand.',
         linkText: 'Explore SEO',
         destination: '/saudi-arabia/eastern-province/seo-services',
       },
       {
-        title: 'Payment Gateway Integration',
-        description: 'Plan checkout across your app and website.',
-        linkText: 'Explore Payment Integration',
-        destination: '/payment-gateway-integrations',
-      },
-      {
-        title: 'Analytics & Tracking',
-        description: 'See where users arrive and where they drop off.',
-        linkText: 'Explore Analytics',
-        destination: '/services/analytics-tracking',
+        title: 'Ecommerce Development',
+        description: 'Connect your mobile app with an online store, catalogue, and checkout.',
+        linkText: 'Explore Ecommerce Development',
+        destination: '/services/ecommerce-development',
       },
     ],
   },

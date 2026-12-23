@@ -120,7 +120,7 @@ const SocialMediaHowItWorks = () => {
                 {/* CTA Button on Last Step */}
                 {idx === steps.length - 1 && (
                   <div className="mt-auto absolute -bottom-[20px] flex justify-center w-full">
-                    <a href="mailto:zee@bixeltek.com">
+                    <a href="mailto:hello@bixeltek.com">
                       <button className="px-7 py-3 rounded-2xl bg-gradient-to-tr from-blue-600 via-blue-700 to-blue-950 hover:from-blue-950 hover:via-blue-700 hover:to-blue-600 text-white font-semibold text-sm shadow-lg transition">
                         Book a Free Strategy Call
                       </button>

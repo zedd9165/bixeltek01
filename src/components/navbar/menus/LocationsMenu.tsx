@@ -12,13 +12,22 @@ export const LocationsMenu = () => {
       <div className="grid grid-cols-5 gap-4">
         {locationRegions.map((region) => (
           <div key={region.id} className="bg-gray-50 rounded-xl p-4 flex flex-col">
-            <Link href={region.viewAllLink} className="flex items-center justify-between mb-3 group">
-              <span className="flex items-center gap-2 text-xs font-semibold tracking-wide text-black uppercase">
-                <span className="text-base leading-none">{region.icon}</span>
-                {region.title}
-              </span>
-              <HiChevronRight className="text-gray-400 group-hover:text-[#670ef7] transition shrink-0" />
-            </Link>
+            {region.viewAllLink ? (
+              <Link href={region.viewAllLink} className="flex items-center justify-between mb-3 group">
+                <span className="flex items-center gap-2 text-xs font-semibold tracking-wide text-black uppercase">
+                  <span className="text-base leading-none">{region.icon}</span>
+                  {region.title}
+                </span>
+                <HiChevronRight className="text-gray-400 group-hover:text-[#670ef7] transition shrink-0" />
+              </Link>
+            ) : (
+              <div className="flex items-center justify-between mb-3">
+                <span className="flex items-center gap-2 text-xs font-semibold tracking-wide text-black uppercase">
+                  <span className="text-base leading-none">{region.icon}</span>
+                  {region.title}
+                </span>
+              </div>
+            )}
 
             <ul className="space-y-1 flex-1">
               {region.cities.map((city) => (
@@ -34,14 +43,16 @@ export const LocationsMenu = () => {
               ))}
             </ul>
 
-            <div className="pt-3 mt-2 border-t border-gray-200">
-              <Link
-                href={region.viewAllLink}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[#670ef7] hover:text-black transition"
-              >
-                {region.viewAllLabel} →
-              </Link>
-            </div>
+            {region.viewAllLink && region.viewAllLabel && (
+              <div className="pt-3 mt-2 border-t border-gray-200">
+                <Link
+                  href={region.viewAllLink}
+                  className="inline-flex items-center gap-1 text-xs font-medium text-[#670ef7] hover:text-black transition"
+                >
+                  {region.viewAllLabel} →
+                </Link>
+              </div>
+            )}
           </div>
         ))}
 
@@ -53,16 +64,18 @@ export const LocationsMenu = () => {
           <h4 className="font-semibold text-black text-sm leading-snug mb-1">{locationsFeatured.title}</h4>
           <p className="text-gray-500 text-xs leading-relaxed mb-3">{locationsFeatured.desc}</p>
 
-          <div className="relative flex-1 min-h-[80px] mb-3">
+          <div className={`relative flex-1 min-h-[80px] ${locationsFeatured.ctaLink && locationsFeatured.ctaLabel ? "mb-3" : ""}`}>
             <WorldMapDots />
           </div>
 
-          <Link
-            href={locationsFeatured.ctaLink}
-            className="inline-flex items-center gap-1 text-sm font-semibold text-[#670ef7] hover:text-black transition"
-          >
-            {locationsFeatured.ctaLabel} →
-          </Link>
+          {locationsFeatured.ctaLink && locationsFeatured.ctaLabel && (
+            <Link
+              href={locationsFeatured.ctaLink}
+              className="inline-flex items-center gap-1 text-sm font-semibold text-[#670ef7] hover:text-black transition"
+            >
+              {locationsFeatured.ctaLabel} →
+            </Link>
+          )}
         </div>
       </div>
     </MegaMenuShell>

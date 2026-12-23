@@ -282,7 +282,7 @@ export default function page() {
       secondaryCTA={{
         text: "Speak With an SEO Specialist",
         variant: "secondary",
-        action: {type:'link', href:"mailto:zee@bixeltek.com"}
+        action: {type:'link', href:"mailto:hello@bixeltek.com"}
       }}
       />
       <MovingBlob />
@@ -318,7 +318,7 @@ export default function page() {
         steps={steps}
         cta={{
         text: ' Talk To Our SEO Specialist',
-        href: 'mailto:zee@bixeltek.com',
+        href: 'mailto:hello@bixeltek.com',
       }}
       footerText="This structured approach ensures your SEO campaigns deliver not just rankings — but measurable, compounding business growth."
 

@@ -21,8 +21,8 @@ export interface FeaturedCardData {
   badge?: string;
   title: string;
   desc: string;
-  ctaLabel: string;
-  ctaLink: string;
+  ctaLabel?: string;
+  ctaLink?: string;
   image?: StaticImageData | string;
   icon?: ReactNode;
 }
@@ -32,7 +32,8 @@ export interface FooterBarData {
   title: string;
   desc: string;
   ctaLabel: string;
-  ctaLink: string;
+  ctaLink?: string;
+  ctaAction?: "booking";
   viewAllLabel?: string;
   viewAllLink?: string;
 }
@@ -47,6 +48,6 @@ export interface LocationRegion {
   title: string;
   icon?: ReactNode;
   cities: LocationCity[];
-  viewAllLabel: string;
-  viewAllLink: string;
+  viewAllLabel?: string;
+  viewAllLink?: string;
 }

@@ -10,6 +10,7 @@ const config: Config = {
     "./src/data/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/mobile-app-development/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/ecommerce-development/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/country-page/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   theme: {   
     container: {

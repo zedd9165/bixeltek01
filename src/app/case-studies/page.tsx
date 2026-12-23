@@ -1,24 +1,29 @@
 export const metadata = {
-  title: "Case Studies | Digital Marketing & Web Development Results | Bixeltek",
+  title: "Case Studies & Client Results | Bixeltek",
   description:
-    "Explore real-world case studies where Bixeltek delivered high-performance websites, custom ecommerce stores, and profitable Google Ads & SEO campaigns.",
-  keywords:
-    "Digital marketing case studies, Google Ads results, SEO case study, Bixeltek success stories, Ecommerce case study, Web development case studies, OMA Computers, MF Printing, Rooted Tree Services, Bin Hindi, TumbleWash",
+    "Explore real-world case studies where Bixeltek delivered custom websites, ecommerce platforms, SEO growth, and measurable Google Ads campaigns.",
   openGraph: {
-    title: "Case Studies | Digital Marketing & Web Development Results | Bixeltek",
+    title: "Case Studies & Client Results | Bixeltek",
     description:
-      "Explore real-world case studies where Bixeltek delivered high-performance websites, custom ecommerce stores, and profitable Google Ads & SEO campaigns.",
+      "Explore real-world case studies where Bixeltek delivered custom websites, ecommerce platforms, SEO growth, and measurable Google Ads campaigns.",
     type: "website",
     url: "https://bixeltek.com/case-studies",
+    images: [
+      {
+        url: "https://bixeltek.com/BIXELTEKLOGO.png",
+        width: 1200,
+        height: 630,
+        alt: "Bixeltek Case Studies",
+      },
+    ],
   },
   alternates: {
     canonical: "https://bixeltek.com/case-studies",
   },
 };
 
-import React from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
+import React, { Suspense } from 'react';
+import CaseStudiesGrid, { type CaseStudyItem } from './CaseStudiesGrid';
 
 // Assets
 import omaImg from '@/assets/oma-casestudy.png';
@@ -35,8 +40,9 @@ import sacImg from '@/assets/sac-casestudy.png';
 import laungry from '@/assets/Denver-Commercial-Laundry-with-Free-Delivery-97beb6c9.jpeg';
 import heroimgdm from '@/assets/atikah-akhtar-XJptUS8nbhs-unsplash.jpg';
 import heroimgbike from '@/assets/angry-_-kat-4ORysIjH-mY-unsplash.jpg';
+import enterpriseWorkforceImg from '@/assets/web-and-mobile-overview.jpg';
 
-const casestudies = [
+const casestudies: CaseStudyItem[] = [
   {
     id: 1,
     title: "Building a WooCommerce Store for a 2,000+ Product Computer Catalogue",
@@ -44,6 +50,7 @@ const casestudies = [
       "How Bixeltek brought OMA Computer Systems' product range online with a structured catalogue, product discovery tools and a scalable WordPress ecommerce foundation.",
     image: omaImg,
     link: "/case-studies/oma-computers-ecommerce-website-case-study",
+    services: ["ecommerce", "web-development"],
   },
   {
     id: 2,
@@ -52,6 +59,7 @@ const casestudies = [
       "How Bixeltek built a custom website for MF Printing International and launched Google Ads campaigns that began attracting customers within the first 2–3 days.",
     image: mfPrintImg,
     link: "/case-studies/mf-printing-international-website-google-ads-case-study",
+    services: ["google-ads", "web-development"],
   },
   {
     id: 3,
@@ -60,6 +68,7 @@ const casestudies = [
       "How Bixeltek built the Rooted Tree Services website and focused Google Ads on relevant local demand across Toronto and the Greater Toronto Area.",
     image: rootedTreeImg,
     link: "/case-studies/rooted-tree-services-case-study",
+    services: ["google-ads", "web-development"],
   },
   {
     id: 4,
@@ -68,6 +77,7 @@ const casestudies = [
       "How Bixeltek organized Cloud Upskill's technical training portfolio into a clearer digital experience with course information, learner-support content and direct enquiry paths.",
     image: cloudUpskillImg,
     link: "/case-studies/cloud-upskill-wordpress-website-case-study",
+    services: ["web-development"],
   },
   {
     id: 5,
@@ -76,6 +86,7 @@ const casestudies = [
       "How Bixeltek built city-specific landing pages, applied CRO principles, and migrated a live Nuxt 2 website to Nuxt 4 while addressing hydration and architecture needs.",
     image: petGroomingImg,
     link: "/case-studies/pet-grooming-website-usa-case-study",
+    services: ["seo", "web-development"],
   },
   {
     id: 6,
@@ -84,6 +95,7 @@ const casestudies = [
       "How Bixeltek analysed Bin Hindi's website, identified UX friction and ineffective CTA placement, and rebuilt the experience with conversion rate optimization at its core.",
     image: binHindiImg,
     link: "/case-studies/bin-hindi-website-cro-case-study",
+    services: ["web-development"],
   },
   {
     id: 7,
@@ -92,6 +104,7 @@ const casestudies = [
       "How Bixeltek rebuilt the website with Next.js and Tailwind CSS, created reusable service pages, connected enquiry forms with Nodemailer, and resolved PDPL page indexation.",
     image: innovwayzImg,
     link: "/case-studies/innovwayz-website-case-study",
+    services: ["web-development", "seo"],
   },
   {
     id: 8,
@@ -100,6 +113,7 @@ const casestudies = [
       "How Bixeltek rebuilt Promenade Dental’s practice website with Next.js and Tailwind CSS, created a scalable service-page system, and improved patient appointment journeys.",
     image: promenadeImg,
     link: "/case-studies/promenade-dental-website-rebuild-case-study",
+    services: ["web-development"],
   },
   {
     id: 9,
@@ -108,6 +122,7 @@ const casestudies = [
       "Discover how we engineered a custom Medusa ecommerce platform for Guerr Clothing and scaled customer acquisition with a 3X return on ad spend.",
     image: guerr,
     link: "/case-studies/guerr-clothing-case-study",
+    services: ["ecommerce", "web-development", "google-ads"],
   },
   {
     id: 10,
@@ -116,6 +131,7 @@ const casestudies = [
       "How search visibility, conversion optimisation and behaviour-led improvements helped an established practice develop a measurable Invisalign acquisition channel.",
     image: heroimginvisalign,
     link: "/case-studies/invisalign-dental-marketing-case-study",
+    services: ["seo", "google-ads", "web-development"],
   },
   {
     id: 11,
@@ -124,6 +140,7 @@ const casestudies = [
       "How Bixeltek built a WordPress website for Scorpion Arabia with clearer specialist service pages, stronger capability information, and conversion-focused paths to technical proposals.",
     image: sacImg,
     link: "/case-studies/scorpion-arabia-enterprise-website-case-study",
+    services: ["web-development"],
   },
   {
     id: 12,
@@ -132,6 +149,7 @@ const casestudies = [
       "Discover how we boosted monthly calls to 477+ and slashed customer acquisition costs in half for laundry brand TumbleWash.",
     image: laungry,
     link: "/case-studies/Tumblewash-Casestudy",
+    services: ["google-ads"],
   },
   {
     id: 13,
@@ -140,6 +158,7 @@ const casestudies = [
       "How Bixeltek Helped a Dental Clinic Dominate Google Search and Attract High-Value Patients.",
     image: heroimgdm,
     link: "/case-studies/digital-marketing-for-dentists-case-study",
+    services: ["google-ads", "seo"],
   },
   {
     id: 14,
@@ -148,6 +167,16 @@ const casestudies = [
       "Discover how a trusted bike mechanic in Hyderabad gained 340+ leads in just 30 days using smart digital marketing strategies.",
     image: heroimgbike,
     link: "/case-studies/google-ads-case-study-bike-repair-hyderabad",
+    services: ["google-ads"],
+  },
+  {
+    id: 15,
+    title: "Engineering an Enterprise Workforce Platform for Seamless Employee Management",
+    description:
+      "How Bixeltek engineered an integrated enterprise workforce platform featuring bilingual Flutter mobile applications, a React HR admin portal, and secure Node.js backend APIs.",
+    image: enterpriseWorkforceImg,
+    link: "/case-studies/enterprise-workforce-management-platform-app",
+    services: ["mobile-apps", "web-development"],
   },
 ];
 
@@ -164,51 +193,15 @@ export default function CasestudyPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {casestudies.map((study) => (
-            <Link
-              key={study.id}
-              href={study.link}
-              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-purple-400 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-purple-200 hover:shadow-[0_20px_40px_-12px_rgba(103,14,247,0.25)] focus:outline-hidden focus-visible:ring-2 focus-visible:ring-[#670ef7]"
-            >
-              {/* Image */}
-              <div className="relative overflow-hidden pt-[50%] sm:pt-[70%]">
-                <Image
-                  src={study.image}
-                  alt={study.title}
-                  className="absolute start-0 top-0 size-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105 group-focus:scale-105"
-                />
-              </div>
-
-              {/* Content */}
-              <div className="flex flex-1 flex-col p-6">
-                <h3 className="text-xl font-semibold text-gray-900 transition-colors group-hover:text-[#670ef7] font-sofiasanscondensed md:text-2xl">
-                  {study.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-gray-600 md:text-base font-poppins">
-                  {study.description}
-                </p>
-                <p className="mt-auto inline-flex items-center gap-x-1 pt-5 text-sm font-semibold text-[#670ef7]">
-                  Read more
-                  <svg
-                    className="size-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="m9 18 6-6-6-6" />
-                  </svg>
-                </p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <Suspense
+          fallback={
+            <div className="py-12 text-center text-gray-500 font-poppins">
+              Loading case studies...
+            </div>
+          }
+        >
+          <CaseStudiesGrid casestudies={casestudies} />
+        </Suspense>
       </div>
     </>
   );

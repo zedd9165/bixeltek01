@@ -6,7 +6,9 @@ import { Footer } from "@/sections/Footer";
 import HeroGrowthSystem from "./HeroGrowthSystem";
 import GrowthJourney from "./GrowthJourney";
 import ServicesEditorial from "./ServicesEditorial";
-import ClientTrustMarquee from "./ClientLogo";
+//@ts-ignore
+import "@/mobile-app-development/theme.css";
+import ClientPartners from "@/country-page/sections/ClientPartners";
 import FeaturedCaseStudy from "./FeaturedCaseStudy";
 import TestimonialsEditorial from "./TestimonialsEditorial";
 import IndustrySelector from "./IndustrySelector";
@@ -21,7 +23,7 @@ import { MicrosoftBooking } from "../DentalMarketing/Variant_C/Microsoft_Booking
 import WhyBixeltek from "./WhyBixeltek";
 import Solutions from "./Solutions";
 import ProofPointsBar from "./ProofPointsBar";
-import { Whiteheader } from "../Whiteheader";
+import { Header } from "@/components/navbar/Header";
 
 export const Home2View: React.FC = () => {
   const [isAuditModalOpen, setIsAuditModalOpen] = useState(false);
@@ -53,12 +55,11 @@ export const Home2View: React.FC = () => {
     <div className="relative min-h-screen bg-[#070709] text-white selection:bg-[#670ef7] selection:text-white font-sans antialiased overflow-x-hidden">
       {/* Main Homepage Flow */}
       <main id="main-content" className="relative w-full">
-        <Whiteheader/>
+        <Header/>
         <HeroGrowthSystem 
           onOpenAudit={handleOpenAudit} 
           onOpenBooking={handleOpenBooking} 
         />
-        <ClientTrustMarquee />
         <GrowthJourney />
         <Solutions />
         <ServicesEditorial />
@@ -69,6 +70,7 @@ export const Home2View: React.FC = () => {
         <WhyBixeltek />
         <TechnologiesEcosystem />
         <GrowthAudit onOpenAudit={handleOpenAudit} />
+        <ClientPartners />
         <FAQAccordion />
         <FinalCTA onOpenAudit={handleOpenAudit} />
       </main>

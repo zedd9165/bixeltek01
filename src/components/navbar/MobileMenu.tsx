@@ -15,11 +15,12 @@ import { aboutColumns } from "@/data/navigation/about";
 interface MobileMenuProps {
   isOpen: boolean;
   onClose: () => void;
+  onTalkClick?: () => void;
 }
 
 type SectionKey = "services" | "industries" | "locations" | "caseStudies" | "insights" | "about";
 
-export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
+export const MobileMenu = ({ isOpen, onClose, onTalkClick }: MobileMenuProps) => {
   const [openSection, setOpenSection] = useState<SectionKey | null>(null);
 
   const toggleSection = (key: SectionKey) => setOpenSection(openSection === key ? null : key);
@@ -29,7 +30,7 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
       initial={{ x: "100%" }}
       animate={{ x: isOpen ? 0 : "100%" }}
       transition={{ type: "spring", stiffness: 80, damping: 15 }}
-      className="fixed top-0 right-0 h-full w-full bg-black shadow-lg p-6 z-50 min-[1500px]:hidden overflow-y-auto overscroll-contain"
+      className="fixed top-0 right-0 h-full w-full bg-black shadow-lg p-6 z-50 min-[1280px]:hidden overflow-y-auto overscroll-contain"
     >
       <button className="absolute top-4 right-4 text-white text-3xl" onClick={onClose} aria-label="Close menu">
         <HiX />
@@ -167,11 +168,24 @@ export const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
         </Link>
 
         <div className="pt-6">
-          <Link href="/get-a-proposal" onClick={onClose}>
-            <button className="w-full bg-gradient-to-t from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-medium text-sm py-3 px-4 rounded-lg">
+          {onTalkClick ? (
+            <button
+              type="button"
+              onClick={() => {
+                onClose();
+                onTalkClick();
+              }}
+              className="w-full bg-gradient-to-t from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-medium text-sm py-3 px-4 rounded-lg"
+            >
               Get a Proposal
             </button>
-          </Link>
+          ) : (
+            <Link href="/get-a-proposal" onClick={onClose}>
+              <button className="w-full bg-gradient-to-t from-[#4a208a] to-[#13012e] border border-[#8a45f2] text-white font-medium text-sm py-3 px-4 rounded-lg">
+                Get a Proposal
+              </button>
+            </Link>
+          )}
         </div>
       </nav>
     </motion.div>

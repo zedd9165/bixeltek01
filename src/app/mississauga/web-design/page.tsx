@@ -187,7 +187,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
             />
@@ -213,7 +213,7 @@ export default function page() {
             steps={steps}
             cta={{
                 text:'Talk To A Web Design Expert',
-                href:'mailto:zee@bixeltek.com'
+                href:'mailto:hello@bixeltek.com'
             }}
             footerText='This structured web design process ensures your website performs optimally, converts visitors into customers, and grows with your Mississauga business.'
             />

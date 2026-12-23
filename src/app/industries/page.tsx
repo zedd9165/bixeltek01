@@ -1,8 +1,10 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { BookingModalProvider } from '@/components/Common/BookingModalContext';
+//@ts-ignore
+import '@/mobile-app-development/theme.css';
 import { PillarHero } from '@/components/industries/PillarHero';
-import ClientTrustMarquee from '@/components/Home2/ClientLogo';
+import ClientPartners from '@/country-page/sections/ClientPartners';
 import { PillarBento } from '@/components/industries/PillarBento';
 import { PillarDirectory } from '@/components/industries/PillarDirectory';
 import { PillarProcess } from '@/components/industries/PillarProcess';
@@ -12,19 +14,27 @@ import ServiceFinalCTA, { TechStackItem } from '@/components/services/common/Ser
 import { Target, ShieldCheck, PhoneCall, LineChart } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Industries We Serve | 28+ Specialized Digital Growth Solutions | Bixeltek',
+  title: 'Industries We Serve | Digital Transformation | Bixeltek',
   description:
-    'Explore Bixeltek’s bespoke digital marketing, local SEO, and conversion infrastructure engineered across 28+ specialized industries—from healthcare and home services to B2B, technology, and retail.',
+    'Industry-focused web development, ERP/CRM integrations, SEO, and Google Ads for pharma, healthcare, oil & gas, manufacturing, and B2B.',
   alternates: {
     canonical: 'https://bixeltek.com/industries',
   },
   openGraph: {
-    title: 'Industries We Serve | 28+ Specialized Digital Growth Solutions | Bixeltek',
+    title: 'Industries We Serve | Digital Transformation | Bixeltek',
     description:
-      'Bespoke SEO, Google Ads, high-converting websites, and revenue attribution engineered for 28+ specialized verticals.',
+      'Industry-focused web development, ERP/CRM integrations, SEO, and Google Ads for pharma, healthcare, oil & gas, manufacturing, and B2B.',
     url: 'https://bixeltek.com/industries',
     siteName: 'Bixeltek',
     type: 'website',
+    images: [
+      {
+        url: 'https://bixeltek.com/BIXELTEKLOGO.png',
+        width: 1200,
+        height: 630,
+        alt: 'Bixeltek Industries',
+      },
+    ],
   },
 };
 
@@ -94,9 +104,6 @@ export default function IndustriesPage() {
         {/* Dynamic Glassmorphism Hero */}
         <PillarHero />
 
-        {/* Client Trust Marquee */}
-        <ClientTrustMarquee />
-
         {/* Category-Wise Full Image Industry Cards Directory */}
         <PillarDirectory />
 
@@ -105,6 +112,9 @@ export default function IndustriesPage() {
 
         {/* Proof Points Metric Bar */}
         <ProofPointsBar />
+
+        {/* Client Partners Marquee */}
+        <ClientPartners />
 
         {/* Industry FAQs */}
         <ServiceFAQ

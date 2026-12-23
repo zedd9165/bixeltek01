@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import {Header} from '@/sections/Header';
+import { Header } from '@/components/navbar/Header';
 import {Footer} from '@/sections/Footer';
 import Head from 'next/head';
 

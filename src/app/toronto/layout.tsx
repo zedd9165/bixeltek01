@@ -18,7 +18,7 @@ export const metadata = {
 
 
 import React, { ReactNode } from 'react';
-import { Whiteheader } from '@/components/Whiteheader';
+import { Header } from '@/components/navbar/Header';
 import {Footer} from '@/sections/Footer';
 
 interface LayoutProps {
@@ -29,7 +29,7 @@ interface LayoutProps {
 const Layout: React.FC<LayoutProps> = ({ children }) => {
   return (
     <>
-      <Whiteheader />
+      <Header />
       <main className="min-h-screen overflow-hidden">{children}</main>
       <Footer />
     </>

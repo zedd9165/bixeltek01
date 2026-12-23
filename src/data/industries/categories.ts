@@ -3,7 +3,6 @@ import type { StaticImageData } from 'next/image';
 // Industry Overview Assets
 import dentalImg from '@/assets/dental-clinic.jpg';
 import medicalImg from '@/assets/medical-clinics-overview.jpg';
-import aestheticImg from '@/assets/aesthetic-overview.jpg';
 import physiotherapyImg from '@/assets/physiotherapy-overview.jpg';
 import pharmaImg from '@/assets/pharma-healthcare-overview.jpg';
 import roofingImg from '@/assets/roofing-overview.jpg';
@@ -75,15 +74,6 @@ export const industryCategoryGroups: IndustryCategoryGroup[] = [
         tags: ["Specialist Pages", "Patient Discovery", "Call Attribution"],
         link: "/industries/medical-clinics",
         image: medicalImg,
-      },
-      {
-        slug: "aesthetic-clinics",
-        name: "Aesthetic Clinics",
-        headline: "Help More Clients Discover, Trust & Choose Your Clinic",
-        description: "Turn considered treatment evaluations into scheduled consultations with procedure guides, practitioner proof, and transparent pricing.",
-        tags: ["Treatment Funnels", "Consultation Booking", "High-LTV Acquisition"],
-        link: "/industries/aesthetic-clinics",
-        image: aestheticImg,
       },
       {
         slug: "physiotherapy-clinics",

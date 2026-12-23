@@ -14,6 +14,7 @@ export const metadata = {
 
 export const dynamic = "force-dynamic";
 export const revalidate = 900; // 15-minute cache timer
+import React, { Suspense } from 'react';
 import { client } from '@/lib/graphql-client';
 import { GET_ALL_POSTS, GET_ALL_CATEGORIES_WITH_COUNT } from '@/lib/queries';
 import { BlogPageUI } from '@/components/BlogPage';
@@ -67,5 +68,15 @@ export default async function BlogPage() {
 
   const categories = categoriesData.categories.nodes;
 
-  return <BlogPageUI allPosts={posts} categories={categories} />;
+  return (
+    <Suspense
+      fallback={
+        <div className="py-40 text-center text-neutral-500 font-poppins">
+          Loading blogs...
+        </div>
+      }
+    >
+      <BlogPageUI allPosts={posts} categories={categories} />
+    </Suspense>
+  );
 }

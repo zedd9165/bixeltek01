@@ -42,6 +42,7 @@ import TechnologiesSection, {
   TechnologyItem,
 } from "@/components/services/common/ServiceTechnologySection";
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
+import { BuildDeliveryAndInclusions } from "@/components/pillar";
 
 // Assets
 import webdevCorporateImg from "@/assets/webdev-corporate-image.jpg";
@@ -49,7 +50,7 @@ import whyChooseImg from "@/assets/campaign-creators-gMsnXqILjp4-unsplash.jpg";
 import weboverview from '@/assets/webdev-overview.webp'
 
 // Global Layout & Trust Shell Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 
@@ -295,6 +296,46 @@ export default function WebDesignPreviewPage() {
 
       {/* 16 Process */}
       <WebDesignProcessPreview />
+
+      {/* 16b Delivery Timelines, Standard Inclusions & Hosting */}
+      <BuildDeliveryAndInclusions
+        timelines={[
+          {
+            duration: "14 days",
+            scope: "Five-page custom-coded website",
+            details: "Fast Next.js/React business site with custom UI, forms, tracking, and technical SEO setup.",
+          },
+          {
+            duration: "21+ days",
+            scope: "WordPress business website",
+            details: "Custom WordPress theme, editorial templates, CRM/form integration, and speed hardening.",
+          },
+          {
+            duration: "45 days",
+            scope: "Full ecommerce store",
+            details: "Shopify, WooCommerce, or headless commerce store with catalogue, checkout, and payment gateways.",
+          },
+        ]}
+        inclusions={[
+          {
+            title: "SSL & Secure Build",
+            description: "HTTPS certificate setup, clean code, security headers, and spam-protected forms included.",
+          },
+          {
+            title: "Image Gallery & Optimization",
+            description: "Responsive image galleries and compressed media tested on real mobile devices.",
+          },
+          {
+            title: "30 Days of Bug Fixes",
+            description: "Post-launch monitoring and up to 30 days of bug fixes included after go-live.",
+          },
+          {
+            title: "Domain & Email in Your Name",
+            description: "Your domain, business email, and code repository are registered in your name with full ownership.",
+          },
+        ]}
+        hostingNote="Hosting is billed as a separate cost, and is free for the first year on custom-coded lite sites. Ongoing managed hosting, domain renewals, and monthly updates can be added separately."
+      />
 
       {/* 17 Investment */}
       <WebDesignInvestmentPreview />

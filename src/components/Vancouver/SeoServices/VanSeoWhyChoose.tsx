@@ -44,7 +44,7 @@ export default function SeoChooseVancSection() {
                             alt="Google Partner Badge"
                             className="w-auto h-20" />
                     </a>
-                    <a href="mailto:zee@bixltek.com">
+                    <a href="mailto:hello@bixeltek.com">
                         <button className="px-6 py-3 mt-5 rounded-full bg-blue-600 hover:bg-blue-800 text-gray-100 font-medium transition">
                             Get Free Proposal
                         </button>

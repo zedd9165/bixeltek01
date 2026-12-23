@@ -50,7 +50,9 @@ export const servicesColumns: NavColumn[] = [
       { name: "Mobile App Development", link: "/services/custom-app-development/mobile-app-development" },
       { name: "Flutter", link: "/services/custom-app-development/mobile-app-development/flutter" },
       { name: "React Native", link: "/services/custom-app-development/mobile-app-development/react-native" },
-      { name: "Automation & CRM", link: "/services/automation" },
+      { name: "Automation", link: "/services/automation" },
+      { name: "ERP & CRM Integrations", link: "/services/erp-crm-integrations" },
+      { name: "Security & Infrastructure", link: "/services/security-infrastructure" },
       { name: "WhatsApp Automation", link: "/services/automation/whatsapp-marketing" },
       { name: "AI Automation", link: "/services/automation/ai-automation" },
     ],
@@ -60,7 +62,6 @@ export const servicesColumns: NavColumn[] = [
     title: "Creative & Brand",
     icon: <AiOutlinePicture size={20} />,
     items: [
-      { name: "Branding", link: "/services/branding" },
       { name: "Graphic Design", link: "/services/graphic-design" },
       { name: "Content Creation", link: "/services/content-creation" },
     ],
@@ -71,8 +72,6 @@ export const servicesFeatured: FeaturedCardData = {
   badge: "FEATURED",
   title: "Digital Growth Audit",
   desc: "Get a personalized strategy to scale your business.",
-  ctaLabel: "Get Your Audit",
-  ctaLink: "/audit",
   icon: <HiOutlineSparkles size={22} />,
 };
 
@@ -81,7 +80,7 @@ export const servicesFooter: FooterBarData = {
   title: "Not sure what you need?",
   desc: "Get a Digital Growth Audit and discover the right strategy for your business.",
   ctaLabel: "Get Your Audit",
-  ctaLink: "/audit",
+  ctaAction: "booking",
   viewAllLabel: "View All Services",
   viewAllLink: "/services",
 };

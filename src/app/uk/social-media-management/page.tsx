@@ -241,7 +241,7 @@ export default function Page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
             />
@@ -266,7 +266,7 @@ export default function Page() {
             steps={steps}
             cta={{
                 text:'Talk to a social media specialist',
-                href:'mailto:zee@bixeltek.com'
+                href:'mailto:hello@bixeltek.com'
             }}
             footerText='This structured process ensures your social media campaigns run efficiently, adapt quickly, and deliver consistent ROI for Uk & Irish businesses.'
             />

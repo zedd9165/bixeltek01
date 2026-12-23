@@ -2,7 +2,7 @@
 
 import React, { ReactNode } from 'react';
 import Script from 'next/script';
-import { Header } from '@/sections/Header';
+import { Header } from '@/components/navbar/Header';
 import { Footer } from '@/sections/Footer';
 
 interface LayoutProps {

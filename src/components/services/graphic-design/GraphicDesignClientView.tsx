@@ -23,7 +23,7 @@ import {
 import type { TechStackItem } from "@/components/services/common/ServiceFinalCTA";
 
 // Global Layout & Trust Shell Components
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
 import { Footer } from "@/sections/Footer";
 import { graphicDesignBusinessMarkets } from "@/data/service/graphic-design";

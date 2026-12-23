@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { SiGoogleads, SiInstagram } from "react-icons/si";
+import { SiGoogleads } from "react-icons/si";
 import { TbDeviceImacSearch } from "react-icons/tb";
 import { IoLogoReact } from "react-icons/io5";
 import { AiOutlineShoppingCart, AiOutlineTool } from "react-icons/ai";
@@ -19,7 +19,6 @@ export const caseStudiesByService: (NavLink & { icon: ReactNode })[] = [
   { name: "Web Development", link: "/case-studies?service=web-development", icon: <IoLogoReact size={16} /> },
   { name: "Ecommerce", link: "/case-studies?service=ecommerce", icon: <AiOutlineShoppingCart size={16} /> },
   { name: "Mobile Apps", link: "/case-studies?service=mobile-apps", icon: <AiOutlineTool size={16} /> },
-  { name: "Automation", link: "/case-studies?service=automation", icon: <SiInstagram size={16} /> },
 ];
 
 export const caseStudiesExploreMore = {

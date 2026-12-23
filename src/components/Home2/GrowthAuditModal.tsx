@@ -9,6 +9,11 @@ import { toast } from 'react-hot-toast';
 interface GrowthAuditModalProps {
   isOpen: boolean;
   onClose: () => void;
+  eyebrow?: string;
+  title?: string;
+  description?: string;
+  submitLabel?: string;
+  formType?: string;
 }
 
 const SERVICE_OPTIONS = [
@@ -107,7 +112,15 @@ function DarkSelect({
   );
 }
 
-export default function GrowthAuditModal({ isOpen, onClose }: GrowthAuditModalProps) {
+export default function GrowthAuditModal({
+  isOpen,
+  onClose,
+  eyebrow = 'Business Growth Audit',
+  title = 'Get a Business Digital Growth Audit',
+  description = "We'll review your website, search visibility, advertising, and conversion touchpoints. No obligation. No generic 50-page report.",
+  submitLabel = 'Get My Free Growth Audit',
+  formType = 'Free Growth Audit Request (Home-2)',
+}: GrowthAuditModalProps) {
   const router = useRouter();
   const [formData, setFormData] = useState(initialFormState);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -161,7 +174,7 @@ export default function GrowthAuditModal({ isOpen, onClose }: GrowthAuditModalPr
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
-          formType: 'Free Growth Audit Request (Home-2)',
+          formType,
         }),
       });
 
@@ -222,13 +235,13 @@ export default function GrowthAuditModal({ isOpen, onClose }: GrowthAuditModalPr
             <div>
               <div className="mb-6 pr-6">
                 <span className="text-xs uppercase tracking-widest text-[#8c45ff] font-semibold">
-                  Business Growth Audit
+                  {eyebrow}
                 </span>
                 <h2 id="audit-modal-title" className="text-2xl sm:text-3xl font-bold tracking-tight mt-1">
-                  Get a Business Digital Growth Audit
+                  {title}
                 </h2>
                 <p className="text-gray-400 text-sm mt-2 leading-relaxed">
-                  We&apos;ll review your website, search visibility, advertising, and conversion touchpoints. No obligation. No generic 50-page report.
+                  {description}
                 </p>
               </div>
 
@@ -380,7 +393,7 @@ export default function GrowthAuditModal({ isOpen, onClose }: GrowthAuditModalPr
                     rows={4}
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell us what's not working today\u2026"
+                    placeholder="Tell us what's not working today..."
                     className="w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-lg text-sm text-white placeholder-gray-500 focus:outline-none focus:border-[#670ef7] transition resize-none"
                   />
                 </div>
@@ -390,7 +403,7 @@ export default function GrowthAuditModal({ isOpen, onClose }: GrowthAuditModalPr
                   disabled={isSubmitting}
                   className="w-full mt-2 py-3.5 px-6 rounded-lg bg-white text-black hover:bg-[#670ef7] hover:text-white font-semibold text-sm transition-all duration-300 shadow-lg disabled:opacity-50"
                 >
-                  {isSubmitting ? 'Submitting...' : 'Get My Free Growth Audit'}
+                  {isSubmitting ? 'Submitting...' : submitLabel}
                 </button>
 
                 <p className="text-[11px] text-gray-500 text-center mt-3">

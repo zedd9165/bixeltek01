@@ -44,8 +44,9 @@ import heroImg from '@/assets/google-ads-hero.png'
 import overviewImg from "@/assets/google-ads-overview.jpg";
 import whyChooseImg from "@/assets/why-choose-bixeltek-for-google-ads.png";
 
-import { Header } from "@/sections/Header";
+import { Header } from "@/components/navbar/Header";
 import ClientTrustMarquee from "@/components/Home2/ClientLogo";
+import ProofPointsBar from "@/components/Home2/ProofPointsBar";
 import { Footer } from "@/sections/Footer";
 
 // Icons for Technologies Ecosystem & Final CTA Stack
@@ -223,6 +224,61 @@ export default function GoogleAdsPreviewPage() {
         imageAlt="What is Google Ads - Intent Search Acquisition by Bixeltek"
         direction="left"
       />
+
+      {/* 04b Results From Accounts We Manage */}
+      <div id="results" className="scroll-mt-24">
+        <ProofPointsBar
+          eyebrow="RESULTS FROM ACCOUNTS WE MANAGE"
+          heading={
+            <>
+              Verified Google Ads <br /> client results
+            </>
+          }
+          description="Permitted client snapshots across healthcare, local services, and ecommerce—alongside our Google Partner tenure since 2023."
+          items={[
+            {
+              iconName: "award",
+              num: "g1",
+              value: "2023",
+              label: "Google Partner Since 2023",
+              badgeText: "CERTIFIED • $1M+ AD SPEND • ",
+              detail: "Google Partner agency managing $1M+ in yearly ad spend across 5+ markets.",
+              phase: "PARTNER",
+              accent: true,
+            },
+            {
+              iconName: "target",
+              num: "g2",
+              value: "212",
+              label: "Canadian Dental Calls (30d)",
+              badgeText: "ACTUAL RESULT • 72 LEADS • ",
+              detail: "212 phone calls and 72 new patient leads in a published 30-day snapshot.",
+              phase: "DENTAL",
+              accent: false,
+            },
+            {
+              iconName: "trending",
+              num: "g3",
+              value: "436%",
+              label: "TumbleWash ROAS",
+              badgeText: "ACTUAL RESULT • 477+ CALLS • ",
+              detail: "436% ROAS and 477+ tracked calls for TumbleWash in Gurgaon.",
+              phase: "LOCAL",
+              accent: false,
+            },
+            {
+              iconName: "layers",
+              num: "g4",
+              value: "340+",
+              label: "Eazy Bike Repairs Leads",
+              badgeText: "ACTUAL RESULT • HYDERABAD • ",
+              detail: "340+ local service leads rebuilt after Google Ads account recovery.",
+              phase: "RECOVERY",
+              accent: false,
+            },
+          ]}
+        />
+      </div>
 
       {/* 05 Problem Section (Shared Common Component) */}
       <ServiceProblemSection

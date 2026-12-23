@@ -64,7 +64,7 @@ export default function GMissSection2() {
                     </p>
 
                     <motion.div>
-                        <Link href={"mailto:zee@bixeltek.com"}>
+                        <Link href={"mailto:hello@bixeltek.com"}>
                             <button className="px-7 py-3 rounded-2xl bg-blue-600 text-white font-semibold text-sm shadow-lg hover:bg-blue-700 transition">
                                 Talk With Our Google Ads Expert
                             </button>

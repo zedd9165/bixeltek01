@@ -2,8 +2,10 @@
 
 import React from "react";
 import type { MetaAdsCityPageData } from "@/data/meta-ads-city/types";
+//@ts-ignore
+import "@/mobile-app-development/theme.css";
 import { MetaAdsCityTemplate } from "@/components/meta-ads-city";
-import ClientTrustMarquee from "@/components/Home2/ClientLogo";
+import ClientPartners from "@/country-page/sections/ClientPartners";
 import {
   ServiceRelatedServices,
   ServiceFAQ,
@@ -60,16 +62,19 @@ const hyderabadFinalCtaTools: TechStackItem[] = [
 
 export interface MetaAdsCityClientPageProps {
   data: MetaAdsCityPageData;
+  country?: string;
 }
 
 export default function MetaAdsCityClientPage({
   data,
+  country,
 }: MetaAdsCityClientPageProps) {
   return (
     <MetaAdsCityTemplate
       data={data}
+      country={country}
       external={{
-        logoStrip: <ClientTrustMarquee />,
+        logoStrip: <ClientPartners />,
         related: (
           <ServiceRelatedServices
             eyebrow={data.related.eyebrow}
@@ -81,7 +86,7 @@ export default function MetaAdsCityClientPage({
               linkText: `Explore ${item.title}`,
               destination: item.href,
             }))}
-            gridCols={4}
+            gridCols={3}
           />
         ),
         faq: (

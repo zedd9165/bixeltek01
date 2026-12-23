@@ -67,8 +67,8 @@ export default function HeroRiyadhSocial() {
 
                         {/* Middle images */}
                         <span className="hidden relative md:flex -gap-4">
-                            <Image src={textimg} alt="Card 1" className="w-12 md:w-24 z-10 -rotate-12 rounded-lg shadow" />
-                            <Image src={textimg} alt="Card 2" className="w-12 md:w-24 rotate-12 z-20 rounded-lg shadow" />
+                            <Image src={textimg} alt="Social media campaign preview" className="w-12 md:w-24 z-10 -rotate-12 rounded-lg shadow" />
+                            <Image src={textimg} alt="Riyadh social media ad creative" className="w-12 md:w-24 rotate-12 z-20 rounded-lg shadow" />
                         </span>
 
                         <span>in Riyadh That</span>
@@ -122,7 +122,7 @@ export default function HeroRiyadhSocial() {
                         >
                             Get My Free Social Audit
                         </button>
-                        <a href="mailto:zee@bixeltek.com">
+                        <a href="mailto:hello@bixeltek.com">
                             <button className="px-6 py-3 rounded-full border border-black text-black font-medium hover:bg-green-600 hover:text-white hover:border-green-600 transition">
                                 Talk to a Strategist
                             </button>

@@ -101,7 +101,7 @@ export default function ServiceWhyChooseUs({
 
                 <div className="absolute top-5 right-5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-[11px] font-poppins font-medium text-white shadow-md">
                   <Sparkles className="w-3 h-3 text-amber-400" />
-                  <span>5+ Yrs Field Proof</span>
+                  <span>Active Since 2021</span>
                 </div>
               </div>
             </div>

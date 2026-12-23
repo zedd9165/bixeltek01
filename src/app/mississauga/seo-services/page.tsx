@@ -246,7 +246,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
             />
@@ -270,7 +270,7 @@ export default function page() {
         steps={steps}
         cta={{
         text: 'Talk To A SEO Specialist',
-        href: 'mailto:zee@bixeltek.com',
+        href: 'mailto:hello@bixeltek.com',
       }}
       footerText="This structured approach ensures your SEO campaign builds steadily, adapts to changes, and delivers long-term growth for Mississauga businesses."
 

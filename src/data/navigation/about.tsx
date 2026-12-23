@@ -12,9 +12,9 @@ export const aboutColumns: NavColumn[] = [
     icon: <HiOutlineInformationCircle size={20} />,
     items: [
       { name: "About Bixeltek", link: "/about-us" },
-      { name: "Our Team", link: "/about-us/team" },
-      { name: "Certifications & Partnerships", link: "/about-us/certifications" },
-      { name: "Careers", link: "/careers" },
+      { name: "Our Team", link: "#" },
+      { name: "Certifications & Partnerships", link: "#" },
+      { name: "Careers", link: "#" },
     ],
   },
 ];
@@ -30,5 +30,5 @@ export const aboutFeatured: FeaturedCardData = {
 export const aboutImageCard = {
   image: aboutMenuImage,
   alt: "The Bixeltek team at work",
-  ctaLink: "/about-us/team",
+  ctaLink: "#",
 };

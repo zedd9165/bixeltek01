@@ -60,7 +60,7 @@ export default function AudienceReachSection() {
 
       {/* CTA Button */}
       <div className="mt-14">
-        <a href="mailto:zee@bixeltek.com">
+        <a href="mailto:hello@bixeltek.com">
           <button className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-full transition shadow-lg">
             Get A Free Quote Now
           </button>

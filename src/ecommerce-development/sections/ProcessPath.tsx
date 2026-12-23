@@ -51,14 +51,8 @@ export default function ProcessPath({ data, onBook }: { data: ProcessData; onBoo
       <div aria-hidden className="pointer-events-none absolute -right-32 top-10 h-80 w-80 rounded-full bg-[#F47B4F]/10 blur-3xl" />
       <div aria-hidden className="pointer-events-none absolute -left-32 bottom-10 h-80 w-80 rounded-full bg-[#E2457A]/10 blur-3xl" />
 
-      {/* header: title left, note + CTA right (like the reference board) */}
-      <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-        <SectionHead eyebrow={data.eyebrow} title={data.h2} className="max-w-2xl" />
-        <Reveal delay={0.1} className="max-w-sm lg:text-right">
-          {data.intro && <p className="text-base leading-relaxed text-bx-muted">{data.intro}</p>}
-          <div className="mt-5 lg:flex lg:justify-end"><BookButton label={data.cta.label} source={data.cta.source} onBook={onBook} variant="ink" /></div>
-        </Reveal>
-      </div>
+      {/* centered header */}
+      <SectionHead eyebrow={data.eyebrow} title={data.h2} intro={data.intro} align="center" className='max-w-3xl' />
 
       <ol className="mx-auto mt-16 grid max-w-md grid-cols-1 md:max-w-none md:grid-cols-2 md:gap-x-10 md:gap-y-14 lg:mt-20 lg:grid-cols-3 lg:gap-x-20 lg:gap-y-10">
         {steps.map((s, i) => {

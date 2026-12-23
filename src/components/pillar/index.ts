@@ -12,3 +12,5 @@ export { default as PillarWhy } from "./PillarWhy";
 export { default as PillarRelated } from "./PillarRelated";
 export { default as PillarFinalCTA } from "./PillarFinalCTA";
 export { default as PillarModalProvider, usePillarModal } from "./PillarModalProvider";
+export { default as BuildDeliveryAndInclusions } from "./BuildDeliveryAndInclusions";
+export { default as AutomateExampleWorkflows } from "./AutomateExampleWorkflows";

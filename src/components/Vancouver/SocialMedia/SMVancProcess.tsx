@@ -116,7 +116,7 @@ const SocialMediaProcessVancouver = () => {
 
                 {idx === steps.length - 1 && (
                   <div className="mt-auto absolute -bottom-[20px] flex justify-center w-full">
-                    <a href={"mailto:zee@bixeltek.com"}>
+                    <a href={"mailto:hello@bixeltek.com"}>
                       <button className="px-7 py-3 rounded-2xl bg-blue-600 text-white font-semibold text-sm shadow-lg hover:bg-blue-700 transition">
                         Talk to a Social Media Expert
                       </button>

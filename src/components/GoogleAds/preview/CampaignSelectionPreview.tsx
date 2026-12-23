@@ -78,6 +78,21 @@ export default function CampaignSelectionPreview() {
           </p>
         </div>
 
+        {/* All 5 campaign types in DOM for initial load readability */}
+        <div className="sr-only">
+          {campaignSelectionPreviewData.cards.map((card, idx) => (
+            <div key={card.title}>
+              <h3>{card.title}</h3>
+              <p>{card.description}</p>
+              {idx === 0 && (
+                <p>
+                  We also manage Google Local Services Ads (LSAs) for eligible US and Canada service businesses.
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+
         {/* Tabbed Interactive Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Channel Selector Bar (Tabs) */}

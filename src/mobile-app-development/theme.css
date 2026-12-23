@@ -20,6 +20,14 @@
   --bx-tint: 247 252 249;         /* #F7FCF9 — subtle green section tint */
   --bx-pink: 52 211 153;          /* #34D399 — emerald accent */
 }
+.bx-city-page [data-ca-red="true"] {
+  --bx-primary: 216 6 33;         /* #D80621 — Canadian red */
+  --bx-primary-deep: 168 4 25;    /* #A80419 — deeper Canadian red */
+  --bx-primary-soft: 254 236 238; /* #FEECEE — soft rose tint */
+  --bx-line: 249 214 218;         /* #F9D6DA — subtle red border */
+  --bx-tint: 255 247 248;         /* #FFF7F8 — subtle red section tint */
+  --bx-pink: 248 113 113;         /* #F87171 — soft red accent */
+}
 .bx-grid-bg {
   background-image: linear-gradient(to right, rgb(var(--bx-primary) / .07) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(var(--bx-primary) / .07) 1px, transparent 1px);

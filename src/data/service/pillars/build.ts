@@ -465,61 +465,61 @@ export const buildCapabilities: BuildCapability[] = [
 
 export const buildIntegrationSection = {
   eyebrow:
-    "BUILT TO WORK TOGETHER",
+    "SYSTEM INTEGRATIONS",
 
   h2:
-    "Your Website, Store, App and Business Systems Don't Have to Operate in Isolation",
+    "ERP, CRM, Payment and API Integrations Built Into Your Foundation",
 
   intro:
-    "The strongest digital foundations are usually connected. A customer may discover your business through search, visit your website, submit an enquiry, enter your CRM and later receive a follow-up. An ecommerce customer may move from a storefront to payment, fulfilment, communication and reporting systems.",
+    "Instead of managing disconnected tools and manual spreadsheets, we connect your website, store, and apps directly to the systems your operations depend on—including ERPNext, SAP, Oracle NetSuite, CRMs, payment gateways, and WhatsApp.",
 
   points: [
     {
       title:
-        "Web & Content",
+        "ERPNext, SAP & Oracle NetSuite",
 
       description:
-        "Your website, landing pages and blog share one content system, so a change is made once and appears everywhere.",
+        "Sync product catalogues, inventory levels, invoices, and B2B order status between your store or portal and your ERP.",
     },
 
     {
       title:
-        "Ecommerce & Commerce",
+        "CRM & Lead Routing",
 
       description:
-        "Your store connects products, payments, stock and orders, so staff do not re-enter data between tools.",
+        "Every form submission and enquiry creates a CRM record in HubSpot, Zoho, or your custom CRM and alerts the right person.",
     },
 
     {
       title:
-        "Mobile & Applications",
+        "Payment Gateways & Checkout",
 
       description:
-        "Your app works with your website and backend through APIs, instead of becoming another separate system.",
+        "Connect mada, Apple Pay, Tabby, Tamara, Stripe, Razorpay, and UPI with clean webhook verification and order status updates.",
     },
 
     {
       title:
-        "Customer Journeys",
+        "Multi-Channel Content APIs",
 
       description:
-        "A form submission creates a CRM record, alerts the right person and sends the customer an automatic reply.",
+        "Manage structured content once in Strapi or WordPress and deliver it cleanly across websites, landing pages, and apps.",
     },
 
     {
       title:
-        "Business Operations",
+        "Internal Dashboards & Portals",
 
       description:
-        "Internal tools and dashboards replace spreadsheets and manual updates, so your team sees what is happening in one place.",
+        "Replace manual spreadsheet handoffs with custom dashboards and partner portals backed by live operational data.",
     },
 
     {
       title:
-        "Data & Integrations",
+        "Webhooks & WhatsApp Workflows",
 
       description:
-        "We connect the tools you already use (CRM, payments, analytics, WhatsApp) through APIs and webhooks.",
+        "Trigger automatic WhatsApp confirmations, shipping notifications, and internal alerts the moment a customer acts.",
     },
   ] as BuildIntegrationPoint[],
 };
@@ -973,13 +973,58 @@ export const buildStartingPointSteps = [
 ];
 
 export const buildStats = {
-  heading: "A track record you can check",
+  heading: "Build-specific track record since 2021",
   stats: [
-    { value: "100+", label: "Projects delivered" },
-    { value: "6+", label: "Industries served" },
-    { value: "4.9/5", label: "Average client rating" },
-    { value: "2021", label: "Building since" },
+    { value: "230+", label: "Websites & stores built since 2021" },
+    { value: "14 days", label: "Five-page custom-coded site delivery" },
+    { value: "21+ days", label: "WordPress business site delivery" },
+    { value: "45 days", label: "Full ecommerce store delivery" },
   ],
+};
+
+export const buildDeliveryData = {
+  timelines: [
+    {
+      duration: "14 days",
+      scope: "Five-page custom-coded website",
+      details: "Fast Next.js/React build with custom UI, responsive layouts, forms, tracking, and technical SEO setup.",
+    },
+    {
+      duration: "21+ days",
+      scope: "WordPress website",
+      details: "Custom theme or block architecture, editorial templates, CRM/form integration, and speed optimization.",
+    },
+    {
+      duration: "45 days",
+      scope: "Ecommerce store",
+      details: "Shopify, WooCommerce, or custom/headless store with catalogue setup, mada/Apple Pay/UPI/Stripe checkout, and shipping rules.",
+    },
+    {
+      duration: "Scoped",
+      scope: "Web apps, mobile apps & ERP/CRM integrations",
+      details: "Milestone-based delivery for portals, Flutter/React Native apps, and ERPNext, SAP, or Oracle NetSuite integrations.",
+    },
+  ],
+  inclusions: [
+    {
+      title: "SSL & Secure Build",
+      description: "HTTPS configuration, clean code, security headers, and spam-protected forms from day one.",
+    },
+    {
+      title: "Image Gallery & Media Optimization",
+      description: "Compressed, responsive image galleries and fast-loading assets tested on real mobile devices.",
+    },
+    {
+      title: "Up to 30 Days of Bug Fixes",
+      description: "Post-launch monitoring and up to 30 days of bug fixes included after go-live at no extra cost.",
+    },
+    {
+      title: "Domain & Email in Your Name",
+      description: "Your domain, business email, code repository, and hosting accounts are registered in your name with full ownership.",
+    },
+  ],
+  hostingNote:
+    "Initial server setup, deployment, and launch verification are included with every build. Ongoing managed hosting, third-party server/domain renewals, security patching, backups, and monthly feature iterations are billed separately or via an optional maintenance plan.",
 };
 
 export const buildEngagement = {
@@ -1017,41 +1062,48 @@ export const buildEngagement = {
 export const buildPlatformComparison = {
   eyebrow: "PLATFORM SELECTION",
   h2: "Which Platform Fits Your Project?",
-  intro: "There is no single best platform. This is how we usually choose.",
+  intro: "There is no single best platform. This is how we usually choose—click any platform to view its dedicated service page.",
   rows: [
     {
       need: "A content-led business website that your team edits often",
       platform: "WordPress",
-      reason: "Familiar editing, large plugin ecosystem, quick to launch.",
+      href: "/services/web-design/wordpress",
+      reason: "Familiar editing, large plugin ecosystem, quick to launch (21+ days).",
     },
     {
       need: "A fast, fully custom website with strict performance goals",
       platform: "Custom-coded (Next.js)",
-      reason: "Full control over design and speed, no plugin overhead.",
+      href: "/custom-coded-websites",
+      reason: "Full control over design and speed, no plugin overhead (14 days for 5 pages).",
     },
     {
       need: "Structured content used across a website and apps",
       platform: "Strapi (headless CMS)",
+      href: "/services/web-design/strapi",
       reason: "Content is managed once and delivered to every front end.",
     },
     {
       need: "An online store with a standard catalogue and a quick launch",
       platform: "Shopify",
-      reason: "Managed hosting and a large app ecosystem.",
+      href: "/services/ecommerce-development/shopify",
+      reason: "Managed hosting and a large app ecosystem (45 days).",
     },
     {
       need: "A store tied to WordPress content or needing flexible customization",
       platform: "WooCommerce",
+      href: "/services/ecommerce-development/woocommerce",
       reason: "Integrates with WordPress and is open source.",
     },
     {
       need: "Unusual catalogue, B2B pricing or custom checkout logic",
-      platform: "Custom or headless commerce (for example Medusa)",
-      reason: "Full control over checkout and business rules.",
+      platform: "Custom or headless commerce (Medusa)",
+      href: "/services/ecommerce-development",
+      reason: "Full control over checkout, payment gateways, and ERP rules.",
     },
     {
       need: "A mobile app",
-      platform: "Native or cross-platform",
+      platform: "Native or cross-platform (Flutter / React Native)",
+      href: "/services/custom-app-development/mobile-app-development",
       reason: "Depends on features, budget and the devices you must support.",
     },
   ],

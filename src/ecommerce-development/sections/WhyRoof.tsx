@@ -6,10 +6,10 @@
 
 import { motion } from "framer-motion";
 import { Award, BadgeCheck } from "lucide-react";
-import type { WhyData } from "../types";
+import type { WhyRoofData } from "../types";
 import { PlaceholderTag, Reveal, Section, SectionHead, toneAt, cx } from "./_shared";
 
-export default function WhyRoof({ data }: { data: WhyData }) {
+export default function WhyRoof({ data }: { data: WhyRoofData }) {
   // Unverified numbers never ship: placeholders render in dev only.
   const stats = data.trustStats.filter((s) => !s.placeholder || process.env.NODE_ENV !== "production");
   return (

@@ -204,7 +204,7 @@ export default function page() {
                     variant: 'secondary',
                     action: {
                     type: 'link',
-                    href: 'mailto:zee@bixeltek.com',
+                    href: 'mailto:hello@bixeltek.com',
                     },
                 }}
                 backgroundImage={heroBg}      
@@ -232,7 +232,7 @@ export default function page() {
         steps={steps}
         cta={{
             text:'Book a Free Strategy Call',
-            href:'mailto:zee@bixeltek.com',
+            href:'mailto:hello@bixeltek.com',
             bg:' bg-gradient-to-tr from-green-500 via-green-700 to-green-950 hover:bg-gradient-to-tr hover:from-green-950 hover:via-green-700 hover:to-green-500 text-white'
         }}
         footerText='Each step is documented and transparent — so you always know what’s being executed and why. Our focus is maximizing conversions from every scroll.'

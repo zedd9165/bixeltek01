@@ -77,7 +77,7 @@ export default function HeroEasternProvinceSEO() {
             >
               Get a Free SEO Audit
             </button>
-             <a href='mailto:zee@bixeltek.com'>
+             <a href='mailto:hello@bixeltek.com'>
                         <div className="p-[1px] rounded-full bg-gradient-to-r from-green-500 via-green-700 to-green-950 inline-block">
                             <button className="px-8 flex gap-2 py-3 bg-black rounded-full text-white font-semibold shadow-lg transition w-full h-full">
                                  Talk to an SEO Specialist <ChevronRight />

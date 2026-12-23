@@ -27,7 +27,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Schema */}
+        {/* Schema & Favicon */}
+        <link rel="icon" href="/favicon.ico" />
         <meta name="msvalidate.01" content="827242EBFB3A5992CD1F4EB3CE579626" />
         <Script id="bixeltek-schema" type="application/ld+json">
           {JSON.stringify({
@@ -39,7 +40,8 @@ export default function RootLayout({
                 "name": "Bixeltek",
                 "url": "https://bixeltek.com",
                 "logo": "https://bixeltek.com/BIXELTEKLOGO.png",
-                "description": "Bixeltek is a Google Partner certified digital marketing agency offering Google Ads, SEO, Web Design, and Meta Ads marketing across India, Canada, USA, UAE, and Saudi Arabia.",
+                "foundingDate": "2021",
+                "description": "Bixeltek is a Digital Transformation and Growth Company and Google Partner active since 2021, delivering web and mobile app development, ERP and CRM integrations, security and infrastructure, and Google Ads and SEO across Saudi Arabia, Germany, the USA, the UAE, Canada, and India.",
                 "sameAs": [
                   "https://www.facebook.com/bixeltek",
                   "https://www.instagram.com/bixeltek",
@@ -52,7 +54,7 @@ export default function RootLayout({
                     "telephone": "+91-9100032301",
                     "contactType": "customer support",
                     "availableLanguage": ["English", "Hindi", "Telugu"],
-                    "areaServed": ["IN", "AE", "SA"]
+                    "areaServed": ["IN", "AE", "SA", "DE"]
                   },
                   {
                     "@type": "ContactPoint",
@@ -61,12 +63,7 @@ export default function RootLayout({
                     "availableLanguage": ["English"],
                     "areaServed": ["CA", "US"]
                   }
-                ],
-                "aggregateRating": {
-                  "@type": "AggregateRating",
-                  "ratingValue": "5.0",
-                  "reviewCount": "5"
-                }
+                ]
               },
               {
                 "@type": "LocalBusiness",
@@ -100,11 +97,6 @@ export default function RootLayout({
                   ],
                   "opens": "10:00",
                   "closes": "19:00"
-                },
-                "aggregateRating": {
-                  "@type": "AggregateRating",
-                  "ratingValue": "5.0",
-                  "reviewCount": "5"
                 },
                 "founder": {
                   "@type": "Person",
@@ -142,6 +134,22 @@ export default function RootLayout({
                       "name": "Meta Ads / Social Media Marketing",
                       "description": "ROI-driven Meta Ads campaigns (Facebook & Instagram) with targeted audience segmentation, creative design, and performance tracking to increase brand awareness and conversions."
                     }
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "ERP & CRM Integrations",
+                      "description": "Custom API middleware and bidirectional integrations connecting SAP, Oracle NetSuite, ERPNext, CRMs, and ecommerce platforms."
+                    }
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Security & Infrastructure",
+                      "description": "Managed cloud hosting, 24/7 monitoring, server hardening, automated backups, and ongoing maintenance."
+                    }
                   }
                 ]
               }
@@ -178,18 +186,6 @@ export default function RootLayout({
           src="https://kit.fontawesome.com/d836a1d31c.js"
           crossOrigin="anonymous"
           strategy="lazyOnload"
-        />
-        <Script
-          id="fb-pixel"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              !function(f,b,e,v,n,t,s){...}(window,document,'script',
-              'https://connect.facebook.net/en_US/fbevents.js');
-              fbq('init', 'YOUR_PIXEL_ID');
-              fbq('track', 'PageView');
-            `
-          }}
         />
         {/* Google Tag Manager (noscript) - BODY */}
         <noscript>

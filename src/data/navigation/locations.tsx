@@ -9,12 +9,12 @@ export const locationRegions: LocationRegion[] = [
     title: "India",
     icon: <span>🇮🇳</span>,
     cities: [
-      { name: "Hyderabad", link: "/hyderabad" },
-      { name: "Bangalore", link: "/bangalore" },
-      { name: "Chennai", link: "/chennai" },
-      { name: "Delhi", link: "/delhi" },
-      { name: "Mumbai", link: "/mumbai" },
-      { name: "Pune", link: "/pune" },
+      { name: "Hyderabad", link: "/india/hyderabad" },
+      { name: "Bangalore", link: "/india/bangalore" },
+      { name: "Chennai", link: "/india/chennai" },
+      { name: "Delhi", link: "/india/delhi" },
+      { name: "Mumbai", link: "/india/mumbai" },
+      { name: "Pune", link: "/india/pune" },
     ],
     viewAllLabel: "View All India Locations",
     viewAllLink: "/india",
@@ -25,9 +25,9 @@ export const locationRegions: LocationRegion[] = [
     icon: <span>🇸🇦</span>,
     cities: [
       { name: "Riyadh", link: "/saudi-arabia/riyadh" },
-      { name: "Jeddah", link: "/saudi-arabia/jeddah" },
       { name: "Dammam", link: "/saudi-arabia/dammam" },
-      { name: "Eastern Province", link: "/saudi-arabia/eastern-province" },
+      { name: "Khobar", link: "/saudi-arabia/al-khobar" },
+      { name: "Jeddah", link: "/saudi-arabia/jeddah" },
     ],
     viewAllLabel: "View All Saudi Locations",
     viewAllLink: "/saudi-arabia",
@@ -37,9 +37,9 @@ export const locationRegions: LocationRegion[] = [
     title: "Canada",
     icon: <span>🇨🇦</span>,
     cities: [
-      { name: "Toronto", link: "/toronto" },
-      { name: "Mississauga", link: "/mississauga" },
-      { name: "Vancouver", link: "/vancouver" },
+      { name: "Toronto", link: "/canada/toronto" },
+      { name: "Mississauga", link: "/canada/mississauga" },
+      { name: "Vancouver", link: "/canada/vancouver" },
     ],
     viewAllLabel: "View All Canada Locations",
     viewAllLink: "/canada",
@@ -50,19 +50,17 @@ export const locationRegions: LocationRegion[] = [
     icon: <HiOutlineGlobeAlt size={18} />,
     cities: [
       { name: "UAE", link: "/uae" },
-      { name: "United States", link: "/united-states" },
-      { name: "United Kingdom & Ireland", link: "/uk" },
+      { name: "United States", link: "/usa" },
+      { name: "United Kingdom", link: "/uk" },
+      { name: "Ireland", link: "/ireland" },
+      { name: "Germany", link: "/germany" },
     ],
-    viewAllLabel: "View All Locations",
-    viewAllLink: "/locations",
   },
 ];
 
 export const locationsFeatured: FeaturedCardData = {
   title: "Local Expertise, Global Reach",
   desc: "We have teams across multiple regions to serve you better.",
-  ctaLabel: "Our Global Presence",
-  ctaLink: "/locations",
   icon: <FaMapMarkerAlt size={20} />,
 };
 
@@ -71,6 +69,5 @@ export const locationsFooter: FooterBarData = {
   title: "Looking for a local team?",
   desc: "Get in touch with our regional experts and start your project today.",
   ctaLabel: "Get a Proposal",
-  ctaLink: "/get-a-proposal",
-
+  ctaAction: "booking",
 };

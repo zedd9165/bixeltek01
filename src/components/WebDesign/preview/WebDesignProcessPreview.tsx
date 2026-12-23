@@ -456,6 +456,16 @@ export default function WebDesignProcessPreview() {
               <SiteMockup stage={stage} />
             </div>
 
+            {/* All 6 stage descriptions in DOM for initial load readability */}
+            <div className="sr-only">
+              {stages.map((s) => (
+                <div key={s.stageNumber}>
+                  <h4>{s.title}</h4>
+                  <p>{s.description}</p>
+                </div>
+              ))}
+            </div>
+
             <div className="">
               <div className="min-h-[220px]" aria-live="polite">
                 <AnimatePresence mode="wait">

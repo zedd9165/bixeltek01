@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useMemo, useRef } from 'react';
+import { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import { useSearchParams, useRouter } from 'next/navigation';
 import { RiArrowRightSLine, RiArrowLeftSLine } from 'react-icons/ri';
 
 type Post = {
@@ -35,10 +36,27 @@ function getPageNumbers(current: number, total: number): (number | 'ellipsis')[]
 }
 
 export function BlogPageUI({ allPosts, categories }: { allPosts: Post[]; categories: Category[] }) {
+  const searchParams = useSearchParams();
+  const router = useRouter();
+  const categoryParam = searchParams.get('category');
+
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [currentPage, setCurrentPage] = useState(1);
   const gridTopRef = useRef<HTMLDivElement>(null);
+
+  // Only activate a category filter when matching posts exist; otherwise fall back to showing all blogs
+  const selectedCategory = useMemo(() => {
+    if (!categoryParam) return null;
+    const normalized = categoryParam.toLowerCase();
+    const hasMatchingPosts = allPosts.some(post =>
+      post.categories?.nodes?.some(cat => cat.slug.toLowerCase() === normalized)
+    );
+    return hasMatchingPosts ? normalized : null;
+  }, [categoryParam, allPosts]);
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [selectedCategory]);
 
   const filteredPosts = useMemo(() => {
     return allPosts.filter(post => {
@@ -49,7 +67,7 @@ export function BlogPageUI({ allPosts, categories }: { allPosts: Post[]; categor
       if (!selectedCategory) return matchSearch;
 
       const matchCategory = post.categories?.nodes?.some(
-        cat => cat.slug.toLowerCase() === selectedCategory.toLowerCase()
+        cat => cat.slug.toLowerCase() === selectedCategory
       );
 
       return matchSearch && matchCategory;
@@ -84,8 +102,12 @@ export function BlogPageUI({ allPosts, categories }: { allPosts: Post[]; categor
   };
 
   const handleCategory = (slug: string | null) => {
-    setSelectedCategory(slug);
     setCurrentPage(1);
+    if (slug) {
+      router.replace(`/blog?category=${encodeURIComponent(slug)}`, { scroll: false });
+    } else {
+      router.replace('/blog', { scroll: false });
+    }
   };
 
   return (
@@ -125,7 +147,7 @@ export function BlogPageUI({ allPosts, categories }: { allPosts: Post[]; categor
                 key={cat.slug}
                 onClick={() => handleCategory(cat.slug)}
                 className={`flex justify-between px-3 py-2 rounded-md cursor-pointer font-poppins transition-colors ${
-                  selectedCategory === cat.slug
+                  selectedCategory === cat.slug.toLowerCase()
                     ? 'bg-purple-100 text-purple-700 font-medium'
                     : 'hover:bg-neutral-100 text-neutral-700'
                 }`}

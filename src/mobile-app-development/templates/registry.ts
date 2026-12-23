@@ -15,17 +15,17 @@ export const TEMPLATES: Record<string, Template> = {
   /** Decision-heavy services (apps, software, platforms): the full flow. */
   'consult-build': {
     id: 'consult-build', label: 'Consult + Build (full)',
-    order: ['hero', 'slot:logos', 'appTypes', 'why', 'services', 'route', 'timing', 'slot:techStack', 'process', 'launch', 'proof', 'connected', 'faq', 'finalCta'],
+    order: ['hero', 'appTypes', 'why', 'services', 'route', 'timing', 'slot:techStack', 'process', 'launch', 'proof', 'slot:logos', 'connected', 'faq', 'finalCta'],
   },
   /** Bangalore mobile app page: problem-led + situation-led + engagement + partner checklist + cost/timeline. */
   'bangalore-consult': {
     id: 'bangalore-consult', label: 'Bangalore Consult + Build',
-    order: ['hero', 'trust', 'slot:logos', 'projectRisks', 'appFit', 'services', 'route', 'engagement', 'partnerChecklist', 'process', 'costTimeline', 'proof', 'connected', 'faq', 'finalCta'],
+    order: ['hero', 'trust', 'projectRisks', 'appFit', 'services', 'route', 'engagement', 'partnerChecklist', 'process', 'costTimeline', 'proof', 'slot:logos', 'connected', 'faq', 'finalCta'],
   },
   /** Lean variant for simpler services (e.g. city SEO / ads pages): fewer steps, proof earlier. */
   'lean-growth': {
     id: 'lean-growth', label: 'Lean Growth',
-    order: ['hero', 'trust', 'slot:logos', 'services', 'proof', 'process', 'why', 'slot:industries', 'faq', 'finalCta'],
+    order: ['hero', 'trust', 'services', 'proof', 'process', 'why', 'slot:industries', 'slot:logos', 'faq', 'finalCta'],
   },
 }
 export const DEFAULT_TEMPLATE = 'consult-build'

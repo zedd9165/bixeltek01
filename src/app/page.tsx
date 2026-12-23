@@ -172,34 +172,19 @@ import { Metadata } from "next";
 import { Home2View } from "@/components/Home2/Home2View";
 
 export const metadata: Metadata = {
-  title: "Digital Transformation & Growth Agency | Bixeltek",
+  title: "Digital Transformation & Growth Company | Bixeltek",
 
   description:
-    "Bixeltek helps businesses modernize how they attract customers, sell online and operate digitally — bringing strategy, marketing and technology together to drive sustainable business growth.",
-
-  keywords: [
-    "digital transformation",
-    "digital growth",
-    "digital transformation agency",
-    "digital growth agency",
-    "digital strategy",
-    "SEO services",
-    "Google Ads",
-    "website development",
-    "ecommerce development",
-    "mobile app development",
-    "AI automation",
-    "Bixeltek",
-  ],
+    "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
 
   alternates: {
     canonical: "https://bixeltek.com/",
   },
 
   openGraph: {
-    title: "Digital Transformation & Growth Agency | Bixeltek",
+    title: "Digital Transformation & Growth Company | Bixeltek",
     description:
-      "We help businesses modernize how they attract customers, sell online and operate digitally — bringing strategy, marketing and technology together to drive business growth.",
+      "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
     siteName: "Bixeltek",
     type: "website",
     url: "https://bixeltek.com/",
@@ -208,16 +193,16 @@ export const metadata: Metadata = {
         url: "https://bixeltek.com/BIXELTEKLOGO.png",
         width: 1200,
         height: 630,
-        alt: "Bixeltek - Digital Transformation & Growth Agency",
+        alt: "Bixeltek - Digital Transformation & Growth Company",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Digital Transformation & Growth Agency | Bixeltek",
+    title: "Digital Transformation & Growth Company | Bixeltek",
     description:
-      "We help businesses modernize how they attract customers, sell online and operate digitally — bringing strategy, marketing and technology together to drive business growth.",
+      "Digital transformation and growth company since 2021. Web and mobile apps, ERP/CRM integrations, security, Google Ads, and SEO across 5+ countries.",
     images: ["https://bixeltek.com/BIXELTEKLOGO.png"],
   },
 };

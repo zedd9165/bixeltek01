@@ -86,8 +86,8 @@ const data: PageData = {
       href: '/',
     },
     {
-      label: 'Eastern Province',
-      href: '/saudi-arabia/eastern-province',
+      label: 'Dammam',
+      href: '/saudi-arabia/dammam',
     },
     {
       label: 'Mobile App Development',
@@ -513,8 +513,8 @@ const data: PageData = {
         'Al Badiyah',
       ],
       link: {
-        label: 'our Eastern Province services',
-        href: '/saudi-arabia/eastern-province',
+        label: 'our Dammam services',
+        href: '/saudi-arabia/dammam',
       },
       mapImage: dammamMapImg.src,
     },
@@ -569,28 +569,10 @@ const data: PageData = {
     intro: 'Your app may need a back office, a website and a way to reach buyers. These services cover each.',
     cards: [
       {
-        title: 'Web Application Development',
-        description: 'A dispatch, reporting or customer portal linked to the app.',
-        linkText: 'Explore Web Applications',
-        destination: '/services/custom-app-development/web-applications',
-      },
-      {
-        title: 'CRM & Workflow Automation',
-        description: 'Move requests from the app into your team’s follow-up process.',
-        linkText: 'Explore Automation',
-        destination: '/services/automation',
-      },
-      {
         title: 'Web Design in the Eastern Province',
         description: 'Present your services and explain who the app is for.',
         linkText: 'Explore Web Design',
         destination: '/saudi-arabia/eastern-province/web-design-services',
-      },
-      {
-        title: 'SEO Services in the Eastern Province',
-        description: 'Help buyers find your business through search.',
-        linkText: 'Explore SEO',
-        destination: '/saudi-arabia/eastern-province/seo-services',
       },
       {
         title: 'Google Ads in the Eastern Province',
@@ -599,10 +581,22 @@ const data: PageData = {
         destination: '/saudi-arabia/eastern-province/google-ads-management',
       },
       {
-        title: 'Social Media in the Eastern Province',
-        description: 'Keep customers informed about your service and app.',
-        linkText: 'Explore Social Media',
-        destination: '/saudi-arabia/eastern-province/social-media-management',
+        title: 'Meta Ads Management',
+        description: 'Run paid social campaigns on Facebook and Instagram to introduce your app and reach buyers.',
+        linkText: 'Explore Meta Ads Management',
+        destination: '/services/meta-ads',
+      },
+      {
+        title: 'SEO Services in the Eastern Province',
+        description: 'Help buyers find your business through search.',
+        linkText: 'Explore SEO',
+        destination: '/saudi-arabia/eastern-province/seo-services',
+      },
+      {
+        title: 'Ecommerce Development',
+        description: 'Connect your mobile app with an online storefront, catalogue, and order checkout.',
+        linkText: 'Explore Ecommerce Development',
+        destination: '/services/ecommerce-development',
       },
     ],
   },

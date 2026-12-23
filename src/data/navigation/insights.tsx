@@ -7,11 +7,11 @@ export const insightsColumns: NavColumn[] = [
     title: "Marketing",
     icon: <HiOutlineSpeakerphone size={20} />,
     items: [
-      { name: "Google Ads", link: "/blog/category/google-ads" },
-      { name: "SEO", link: "/blog/category/seo" },
-      { name: "Social Media", link: "/blog/category/social-media" },
-      { name: "Analytics", link: "/blog/category/analytics" },
-      { name: "Branding", link: "/blog/category/branding" },
+      { name: "Google Ads", link: "/blog?category=google-ads-ppc" },
+      { name: "SEO", link: "/blog?category=seo-blogs-bixeltek" },
+      { name: "Social Media", link: "/blog?category=meta-ads" },
+      { name: "Analytics", link: "/blog?category=analytics" },
+      { name: "Branding", link: "/blog?category=branding" },
     ],
   },
   {
@@ -19,10 +19,10 @@ export const insightsColumns: NavColumn[] = [
     title: "Technology",
     icon: <HiOutlineCode size={20} />,
     items: [
-      { name: "Web Development", link: "/blog/category/web-development" },
-      { name: "Ecommerce", link: "/blog/category/ecommerce" },
-      { name: "Mobile Apps", link: "/blog/category/mobile-apps" },
-      { name: "Automation & AI", link: "/blog/category/automation-ai" },
+      { name: "Web Development", link: "/blog?category=web-dev-bixeltek" },
+      { name: "Ecommerce", link: "/blog?category=ecom-dev" },
+      { name: "Mobile Apps", link: "/blog?category=mobile-apps" },
+      { name: "Automation & AI", link: "/blog?category=crm-workflow-automation" },
     ],
   },
   {
@@ -30,10 +30,10 @@ export const insightsColumns: NavColumn[] = [
     title: "Resources",
     icon: <HiOutlineBookOpen size={20} />,
     items: [
-      { name: "Guides & Resources", link: "/blog/category/guides" },
-      { name: "Checklists", link: "/blog/category/checklists" },
-      { name: "Research & Benchmarks", link: "/blog/category/research" },
-      { name: "Tools & Templates", link: "/blog/category/tools-templates" },
+      { name: "Guides & Resources", link: "/blog?category=guides-resources" },
+      { name: "Checklists", link: "/blog?category=checklists" },
+      { name: "Research & Benchmarks", link: "/blog?category=research-benchmarks" },
+      { name: "Tools & Templates", link: "/blog?category=tools-templates" },
     ],
   },
 ];
@@ -51,7 +51,7 @@ export const insightsFooter: FooterBarData = {
   title: "Stay updated",
   desc: "Get the latest insights, tips and trends delivered to your inbox.",
   ctaLabel: "Subscribe",
-  ctaLink: "/newsletter",
+  ctaLink: "#",
   viewAllLabel: "View All Insights",
   viewAllLink: "/blog",
 };

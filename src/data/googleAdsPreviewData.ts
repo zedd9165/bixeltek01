@@ -124,17 +124,18 @@ export const pageNavigationData = {
 };
 
 export const heroPreviewData = {
-  eyebrow: "GOOGLE ADS MANAGEMENT · GOOGLE PARTNER AGENCY",
-  h1: "Google Ads Management That Turns Search Intent Into Customers",
-  p1: "We help reach people looking for what you sell or Offer, give them a clear reason to choose you, and measure what happens after they click. Bixeltek connects Google Ads strategy, landing pages and conversion tracking to help your business generate qualified enquiries and sales.",
-  p2: "Whether you are launching your first campaign or improving an existing account, we build the approach around your market, budget and customer acquisition goals.",
+  eyebrow: "GOOGLE PARTNER SINCE 2023 · $1M+ YEARLY AD SPEND MANAGED",
+  h1: "Google Ads Management Services From a Google Partner Agency",
+  p1: "Bixeltek has been a certified Google Partner since 2023, managing over $1M+ in yearly ad spend across India, Canada, the USA, the UAE, and Saudi Arabia. We connect Search, Performance Max, Shopping, YouTube, Remarketing, and Local Services Ads (for US & Canada) with conversion-ready landing pages and server-side tracking.",
+  p2: "Whether you are launching your first campaign or fixing an underperforming account, we structure budgets, bidding, and negative keywords around qualified leads and profitable sales—not vanity clicks.",
   primaryButtonText: "Get a Free Google Ads Audit",
   primaryButtonHref: "#google-ads-review",
   secondaryLinkText: "Explore Our Results",
   secondaryLinkHref: "#results",
   trustStrip: [
-    "Businesses Across India, Canada, the USA & Saudi Arabia",
-    "Campaigns, Websites & Measurement",
+    "Google Partner Since 2023",
+    "$1M+ Yearly Ad Spend Managed",
+    "India · Canada · USA · UAE · Saudi Arabia",
   ],
 };
 
@@ -398,17 +399,17 @@ export const budgetFeesPreviewData = {
     {
       title: "Advertising Budget",
       description:
-        "This is the amount allocated to Google for advertising. We assess demand, competition and likely click costs alongside the conversion journey to recommend a practical starting budget and explain the assumptions behind it.",
+        "Paid directly to Google. Minimum sensible starting budgets depend on market CPCs—typically ₹40,000+/mo in India, $1,500+/mo in the US & Canada, and SAR 5,000+/mo in Saudi Arabia.",
     },
     {
       title: "Management Fee",
       description:
-        "This covers the agreed strategy, campaign management, optimisation and reporting. Pricing reflects the scope, markets, account complexity and support required. Your proposal sets out the fee and included services.",
+        "Covers strategy, weekly query pruning, bid optimization, and Looker Studio reporting. Structured as a flat monthly retainer or tiered spend fee based on account complexity and markets.",
     },
     {
       title: "Setup & Supporting Work",
       description:
-        "Campaign builds, landing pages, tracking repairs, product-feed work or CRM integrations may require a separate implementation scope. These costs are identified before approval so the ongoing engagement is clear.",
+        "New account architecture, dedicated landing pages, server-side GTM tracking, product-feed work, or CRM integrations are scoped separately upfront so ongoing management stays transparent.",
     },
   ],
   supportingParagraph:
@@ -435,7 +436,7 @@ export const businessMarketsPreviewData = {
       ],
       image: dentalImg,
       imageAlt: "Dental & healthcare practice Google Ads campaign",
-      link: "#google-ads-review",
+      link: "/industries/dental-practices",
       linkText: "Dental Industry Ads →",
     },
     {
@@ -450,7 +451,7 @@ export const businessMarketsPreviewData = {
       ],
       image: localImg,
       imageAlt: "Local service business advertising across target territories",
-      link: "#google-ads-review",
+      link: "/local-seo",
       linkText: "Local Services Ads →",
     },
     {
@@ -465,7 +466,7 @@ export const businessMarketsPreviewData = {
       ],
       image: ecommerceImg,
       imageAlt: "Ecommerce Google Shopping and Performance Max campaign management",
-      link: "#google-ads-review",
+      link: "/services/ecommerce-development",
       linkText: "Retail & Ecommerce Ads →",
     },
     {
@@ -480,8 +481,8 @@ export const businessMarketsPreviewData = {
       ],
       image: corporateLegalImg,
       imageAlt: "B2B lead generation and search intent capture",
-      link: "#google-ads-review",
-      linkText: "B2B Consulting Ads →",
+      link: "/industries/legal",
+      linkText: "B2B & Legal Ads →",
     },
     {
       title: "Roofing & Home Contractors",
@@ -495,8 +496,8 @@ export const businessMarketsPreviewData = {
       ],
       image: roofingImg,
       imageAlt: "Roofing and contractor Google Ads acquisition campaigns",
-      link: "#google-ads-review",
-      linkText: "Roofing Industry Ads →",
+      link: "/industries/hvac",
+      linkText: "Contractor Industry Ads →",
     },
     {
       title: "Real Estate & Construction",
@@ -510,7 +511,7 @@ export const businessMarketsPreviewData = {
       ],
       image: realEstateImg,
       imageAlt: "Real estate and construction digital advertising",
-      link: "#google-ads-review",
+      link: "/industries/real-estate",
       linkText: "Real Estate Ads →",
     },
     {
@@ -525,7 +526,7 @@ export const businessMarketsPreviewData = {
       ],
       image: b2bImg,
       imageAlt: "Enterprise technology and SaaS search advertising",
-      link: "#google-ads-review",
+      link: "/industries/technology-saas",
       linkText: "Tech & SaaS Ads →",
     },
     {
@@ -540,7 +541,7 @@ export const businessMarketsPreviewData = {
       ],
       image: carImg,
       imageAlt: "Automotive dealership and service center advertising",
-      link: "#google-ads-review",
+      link: "/industries/automotive",
       linkText: "Automotive Ads →",
     },
   ],
@@ -691,9 +692,9 @@ export const googleAdsWhyChooseData = {
 
 export const googleAdsRelatedServicesData = {
   eyebrow: "CONNECTED GROWTH SOLUTIONS",
-  h2: "Our Expertise That Compliments Your Google Ads Performance",
+  h2: "Our Expertise That Complements Your Google Ads Performance",
   intro:
-    "Paid search thrives when backed by strong organic authority, high-converting web experiences, and relentless conversion rate optimization. Explore our connected digital solutions engineered to scale your business.",
+    "Paid search thrives when backed by strong organic authority, Meta retargeting, server-side analytics, and conversion-focused landing pages. Explore our connected solutions.",
   cards: [
     {
       title: "Web Design & Development",
@@ -710,16 +711,30 @@ export const googleAdsRelatedServicesData = {
       destination: "/services/seo-services",
     },
     {
-      title: "Analytics & CRO Services",
+      title: "Meta Ads Management",
       description:
-        "Optimize the complete post-click experience with deep user behavior analytics, A/B testing, and conversion rate optimization that lower acquisition costs.",
-      linkText: "Explore CRO & Analytics",
+        "Pair high-intent Google Search with Instagram and Facebook retargeting and demand generation campaigns.",
+      linkText: "Explore Meta Ads",
+      destination: "/services/meta-ads",
+    },
+    {
+      title: "Analytics & Tracking",
+      description:
+        "GA4, server-side GTM, call tracking, and offline CRM conversion imports so Google Ads bids on real revenue.",
+      linkText: "Explore Analytics & Tracking",
+      destination: "/services/analytics-tracking",
+    },
+    {
+      title: "Conversion Rate Optimization",
+      description:
+        "Optimize the post-click experience with user behavior analytics, A/B testing, and form improvements that lower cost per lead.",
+      linkText: "Explore CRO Services",
       destination: "/services/conversion-rate-optimization",
     },
     {
       title: "Ecommerce Web Solutions",
       description:
-        "Custom Shopify, WooCommerce, and headless ecommerce platforms built for seamless product discovery, checkout optimization, and Google Shopping synergy.",
+        "Custom Shopify, WooCommerce, and headless ecommerce platforms built for product discovery, checkout optimization, and Google Shopping synergy.",
       linkText: "Explore Ecommerce",
       destination: "/services/ecommerce-development",
     },
